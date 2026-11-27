@@ -101,7 +101,7 @@ Se usan exclusivamente las series «Dato base». Las tablas utilizadas carecen d
 | `muy_envejecido` | Muy envejecido | `pct_65_mas` ≥ 30 % | Clasificación municipal con ADRH. Corte ≈ 1,5 veces la proporción nacional de 65 años o más (20,4 %, INE, Censo Anual a 1-1-2024; referencia pendiente de verificar) |
 | `lejos_hospital_p90` | Entre los más alejados de un hospital (10 %) | `dist_hospital_km` ≥ P90 provincial | Percentil de distancias válidas de los 103 municipios, sin redondeo previo |
 | `lejos_instituto_p90` | Entre los más alejados de un instituto (10 %) | `dist_instituto_km` ≥ P90 provincial | Percentil de distancias válidas de los 103 municipios, sin redondeo previo |
-| `espacio_natural_relevante` | Red Natura 2000 ≥ 25 % del término | `pct_red_natura` ≥ 25 % | Heurística propia. Media de los 103 municipios: 25,0 % (simple); 23,3 % de la superficie provincial estÃ¡ en Red Natura 2000 (datos DERA, 27-11-2026) |
+| `espacio_natural_relevante` | Red Natura 2000 ≥ 25 % del término | `pct_red_natura` ≥ 25 % | Heurística propia. Media de los 103 municipios: 25,0 % (simple); 23,3 % de la superficie provincial está en Red Natura 2000 (datos DERA, 27-11-2026) |
 
 El art. 3.a de la Ley 45/2007 define un ámbito agregado delimitado por la administración competente. Aquí se aplican sus umbrales a cada municipio. Las referencias de densidad de las Directrices de la Comisión sobre ayudas regionales (2021/C 153/01) se usan con fines descriptivos. Ninguna de las dos constituye una designación oficial municipal. [Directrices de la Comisión Europea](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:52021XC0429(01)).
 
@@ -148,7 +148,7 @@ Los criterios de despoblación, ruralidad, Red Natura, envejecimiento y baja den
 
 El encaje es una heurística sin calibración probabilística. Su base es 0,8 para **CUMPLE**, 0,4 para **CASI CUMPLE**, 0,2 para **SIN DATOS** y 0 para **NO CUMPLE**. Se añaden 0,05 por criterio favorable hasta un máximo de 0,2 y se limita el resultado a [0, 1].
 
-El importe de referencia es el máximo por beneficiario del tramo de población aplicable. Si hay varios importes posibles o el tramo queda indeterminado, se toma el menor. Sin importe por beneficiario, el importe de referencia y el valor esperado quedan vacíos. El valor esperado es el importe de referencia multiplicado por el encaje. El ranking prioriza abiertas, próximas, sin datos y cerradas. Dentro de cada grupo ordena por valor esperado descendente, con valores vacíos al final, y por encaje descendente en los empates.
+El importe de referencia es el máximo por beneficiario del tramo de población aplicable. Si hay varios importes posibles o el tramo queda indeterminado, se toma el menor. Sin importe por beneficiario, el importe de referencia y la prioridad quedan vacíos. **Prioridad = importe de referencia × grado de cumplimiento (encaje)**. Sirve para ordenar y no es una previsión de ingresos. El ranking prioriza abiertas, próximas, sin datos y cerradas. Dentro de cada grupo ordena por prioridad descendente, con valores vacíos al final, y por encaje descendente en los empates.
 
 La cifra principal de la portada suma una vez el presupuesto total de cada convocatoria analizada en los últimos 12 meses con al menos un municipio en **CUMPLE** o **CASI CUMPLE** y con presupuesto válido. El importe de las convocatorias abiertas o próximas se calcula aparte. El recuento de convocatorias revisadas suma las candidatas de los tres ámbitos antes del filtrado.
 

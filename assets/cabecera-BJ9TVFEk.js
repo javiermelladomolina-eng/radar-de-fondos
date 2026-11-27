@@ -1,0 +1,7 @@
+import{i,p as r}from"./tema-ClLoiGf1.js";const n=a=>`<i data-lucide="${a}" class="rf-icono rf-icono--sm" aria-hidden="true"></i>`,l="rf-boton rf-boton--secundario",p={C:["Cumple","cumple","circle-check"],A:["Casi cumple","casi","triangle-alert"],N:["No cumple","no","octagon-x"],S:["Sin datos","sindatos","circle-dashed"]},d=(a,s)=>{const[e,t,o]=p[a];return`<span class="rf-estado rf-estado--${t}">${s??n(o)}${e}</span>`},m=`
+      <details class="app-tema">
+        <summary class="${l}" aria-label="Tema"><span class="app-tema-icono"></span><span class="app-accion-texto">Tema</span></summary>
+        <div class="app-tema-opciones" role="group" aria-label="Tema">
+        ${[["light","Claro","sun"],["dark","Oscuro","moon"],["auto","Sistema","monitor"]].map(([a,s,e])=>`<button class="rf-boton rf-boton--fantasma" data-tema="${a}">${n(e)}${s}<span class="app-tema-check">${n("check")}</span></button>`).join("")}
+        </div>
+      </details>`;function f(a){const s=a.querySelector("summary"),e=a.querySelector(".app-tema-icono");i(o=>{e.innerHTML=n({light:"sun",dark:"moon",auto:"monitor"}[o]);const c="Tema: "+{light:"claro",dark:"oscuro",auto:"sistema"}[o];s.setAttribute("aria-label",c),s.title=c,r(e)});const t=()=>{a.open=!1,s.focus()};a.querySelectorAll("button").forEach(o=>{o.addEventListener("click",t)}),a.addEventListener("keydown",o=>{a.open&&o.key==="Escape"&&t()}),document.addEventListener("click",o=>{a.open&&!a.contains(o.target)&&(a.open=!1)}),r(a)}export{f as a,l as b,d as c,p as e,n as i,m as s};

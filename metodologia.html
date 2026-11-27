@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metodología de Radar de Fondos · Radar de Fondos</title>
+  <link rel="icon" href="./favicon.svg">
+  <script type="module" crossorigin src="./assets/tema-ClLoiGf1.js"></script>
+  <script type="module" crossorigin src="./assets/cabecera-BJ9TVFEk.js"></script>
+  <script type="module" crossorigin src="./assets/documento-D1TumNlE.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/tema-BFaaTR_Y.css">
+  <link rel="stylesheet" crossorigin href="./assets/cabecera-DP0sC7Kz.css">
+</head>
+<body>
+  <a class="rf-saltar" href="#contenido">Saltar al contenido</a>
+  <header class="app-cabecera rf-cabecera-documento">
+    <a class="app-marca" href="./"><img src="./marca/simbolo.svg" alt="">Radar de Fondos</a>
+    <nav class="app-vistas" aria-label="Vistas del radar">
+      <a href="./radar.html">Radar</a>
+      <a href="./diputacion.html">Vista Diputación</a>
+    </nav>
+    <div class="app-acciones" id="tema"></div>
+  </header>
+  <main class="rf-documento" id="contenido" tabindex="-1">
+<h1 class="rf-h1" id="metodología-de-radar-de-fondos">Metodología de Radar de Fondos</h1>
+<h2 class="rf-h2" id="índice">Índice</h2>
+<ol>
+<li><a href="#1-objeto-y-ámbito">Objeto y ámbito</a></li>
+<li><a href="#2-fuentes-y-sistemas-de-referencia">Fuentes y sistemas de referencia</a></li>
+<li><a href="#3-indicadores-de-población">Indicadores de población</a></li>
+<li><a href="#4-ficha-territorial">Ficha territorial</a></li>
+<li><a href="#5-etiquetas-y-sensibilidad">Etiquetas y sensibilidad</a></li>
+<li><a href="#6-lector-de-convocatorias">Lector de convocatorias</a></li>
+<li><a href="#7-emparejador">Emparejador</a></li>
+<li><a href="#8-control-de-calidad">Control de calidad</a></li>
+<li><a href="#9-limitaciones">Limitaciones</a></li>
+<li><a href="#10-trabajo-futuro">Trabajo futuro</a></li>
+<li><a href="#11-referencias">Referencias</a></li>
+</ol>
+<h2 class="rf-h2" id="1-objeto-y-ámbito">1. Objeto y ámbito</h2>
+<p>Radar de Fondos cruza requisitos de convocatorias públicas con indicadores territoriales para apoyar la revisión de oportunidades. El piloto abarca 103 municipios de Málaga y convocatorias de ámbito estatal, autonómico andaluz y provincial. La unidad de evaluación es la pareja municipio–convocatoria. El encaje y el semáforo describen el resultado de los criterios que se han podido extraer y comprobar.</p>
+<h2 class="rf-h2" id="2-fuentes-y-sistemas-de-referencia">2. Fuentes y sistemas de referencia</h2>
+<ul>
+<li><strong>Unidad de análisis:</strong> el municipio (término municipal), identificado por el código INE de 5 dígitos (2 de provincia y 3 de municipio).</li>
+<li><strong>Población:</strong> INE, Estadística del Padrón continuo, tabla 2882 («Población por municipios y sexo», Málaga). Cifras a 1 de enero, años 2015-2025, todas de tipo «Definitivo». La descarga queda registrada en <code>data/raw/registro.csv</code>.</li>
+<li><strong>Límites municipales:</strong> Instituto Geográfico Nacional (IGN), servicio WFS «Unidades administrativas» (INSPIRE AU), licencia CC BY 4.0. El código INE son los 5 últimos dígitos de <code>nationalCode</code> (34 + CCAA + provincia + INE).</li>
+<li><strong>Sistemas de referencia:</strong><ul>
+<li>Los límites llegan en ETRS89 geográficas (EPSG:4258).</li>
+<li>Áreas y distancias se calculan en ETRS89 / UTM 30N (EPSG:25830).</li>
+<li>La web usa EPSG:4326. Entre ETRS89 y WGS84 la diferencia es del orden de un metro, despreciable a escala municipal.</li>
+</ul>
+</li>
+<li><strong>Geometría para la web.</strong> La simplificación de cobertura (<code>shapely.coverage_simplify</code>) conserva los bordes compartidos. La tolerancia de 40 m en EPSG:25830 está pensada para la vista provincial (zoom ≤ 11). La superficie y la densidad se calculan con la geometría completa.</li>
+</ul>
+<h2 class="rf-h2" id="3-indicadores-de-población">3. Indicadores de población</h2>
+<p>Notación: P(t) es la población total a 1 de enero del año t. El último año disponible (T) es 2025.</p>
+<div class="rf-tabla-documento"><table>
+<thead>
+<tr>
+<th>Indicador</th>
+<th>Fórmula</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Población total, hombres y mujeres</td>
+<td>P(T), H(T), M(T)</td>
+<td>Padrón a 1 de enero de 2025</td>
+</tr>
+<tr>
+<td>Variación a 5 años (%)</td>
+<td>(P(T) − P(T−5)) / P(T−5) × 100</td>
+<td>2020 → 2025</td>
+</tr>
+<tr>
+<td>Variación a 10 años (%)</td>
+<td>(P(T) − P(T−10)) / P(T−10) × 100</td>
+<td>2015 → 2025</td>
+</tr>
+<tr>
+<td>Tendencia (% anual)</td>
+<td>b / media(P) × 100, donde b es la pendiente de la recta de mínimos cuadrados P(t) = a + b·t</td>
+<td>Usa al menos 5 años comparables. <code>anyos_tendencia</code> cuenta los años usados en el ajuste</td>
+</tr>
+<tr>
+<td>Clase de tendencia</td>
+<td>Estable si la magnitud de la pendiente es inferior a 0,5 % anual. Con 0,5 % o más, Descenso o Crecimiento según el signo si R² ≥ 0,5. Con R² &lt; 0,5, No concluyente</td>
+<td>R² mide la proporción de la variación que explica la recta. Para una serie constante se registra R² = 1</td>
+</tr>
+<tr>
+<td>Años seguidos perdiendo población</td>
+<td>Número de variaciones interanuales negativas consecutivas que terminan en T</td>
+<td>La racha se corta al encontrar un año sin variación válida</td>
+</tr>
+<tr>
+<td>Años con pérdida</td>
+<td>Número de pares de años consecutivos con datos en los que P(t) &lt; P(t−1)</td>
+<td><code>anyos_observados</code> cuenta todas las variaciones interanuales válidas</td>
+</tr>
+<tr>
+<td>Tramo de tamaño</td>
+<td>&lt;500 · 500-1.000 · 1.000-5.000 · 5.000-20.000 · 20.000-50.000 · &gt;50.000 hab.</td>
+<td>Se incluye el límite inferior de cada tramo. 50.000 pertenece a 20.000-50.000 y el último tramo exige más de 50.000</td>
+</tr>
+<tr>
+<td>Superficie (km²)</td>
+<td>Área del polígono en EPSG:25830 / 10⁶</td>
+<td>Geometría completa del IGN</td>
+</tr>
+<tr>
+<td>Densidad (hab./km²)</td>
+<td>P(T) / superficie</td>
+<td></td>
+</tr>
+<tr>
+<td>Índice de masculinidad</td>
+<td>H(T) / M(T) × 100</td>
+<td>Hombres por cada 100 mujeres</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los tramos de tamaño, el corte de 500 hab., el 30 % de envejecimiento y el 25 % de Red Natura son convenciones descriptivas propias, no normativas; su efecto se muestra en el análisis de sensibilidad.</p>
+<p><strong>Alerta «a revisar».</strong> Se activa cuando |P(t) / P(t−1) − 1| &gt; 20 % en algún año. La alerta no corrige ni elimina el dato: lo marca para revisarlo a mano, porque puede deberse a una segregación municipal, a depuraciones del padrón o a errores.</p>
+<p><strong>Umbral de tendencia.</strong> ±0,5 % anual es un criterio heurístico propio, equivalente aproximadamente a ±5 % en diez años. La sección 5 recoge la sensibilidad a este umbral.</p>
+<p><strong>Datos que faltan.</strong> El indicador queda vacío y <code>sin_datos</code> recoge el motivo bajo el nombre de cada indicador. <code>notas</code> reúne los motivos y las alertas para lectura. La verificación exige un motivo por cada indicador obligatorio vacío.</p>
+<p><strong>Ruptura de Ronda (29084).</strong> Hasta 2015, su serie incluye la población de Montecorto (29903) y Serrato (29904), cuyo primer padrón propio es de 2016 según el INE (tabla 2882). La serie completa se conserva para su consulta. Los indicadores temporales y las alertas de Ronda se calculan desde 2016. La variación a diez años queda vacía para los tres municipios en la ventana 2015-2025.</p>
+<p><strong>Fiabilidad.</strong> <code>fiabilidad_baja</code> se activa si el último padrón tiene menos de 500 habitantes. En estos municipios, pocos cambios de población pueden causar variaciones porcentuales grandes.</p>
+<h2 class="rf-h2" id="4-ficha-territorial">4. Ficha territorial</h2>
+<div class="rf-tabla-documento"><table>
+<thead>
+<tr>
+<th>Indicador</th>
+<th>Cálculo</th>
+<th>Fuente y año</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Renta neta media por persona y por hogar, y renta mediana por unidad de consumo</td>
+<td>Cifras directas en euros</td>
+<td>INE ADRH, operación 353, tabla 31106. Último año disponible en la descarga utilizada, 2024 en la descarga de referencia</td>
+</tr>
+<tr>
+<td>Edad media, porcentajes de menores de 18 y de personas de 65 y más, tamaño medio del hogar y porcentaje de hogares unipersonales</td>
+<td>Cifras directas en años, personas por hogar o porcentaje, según el indicador</td>
+<td>INE ADRH, tabla 31114. Último año disponible en la descarga utilizada, 2024 en la descarga de referencia</td>
+</tr>
+<tr>
+<td>Evolución de renta por persona y población de 65 y más</td>
+<td>Diez valores anuales consecutivos hasta el último año de cada tabla, con huecos si falta la cifra</td>
+<td>INE ADRH, tablas 31106 y 31114, 2015–2024 en la descarga de referencia</td>
+</tr>
+<tr>
+<td>Índice de envejecimiento ADRH (variante)</td>
+<td>100 × porcentaje de 65 y más / porcentaje de menores de 18. Unidad: personas de 65 y más por cada 100 menores de 18</td>
+<td>INE ADRH, tabla 31114, año de demografía</td>
+</tr>
+<tr>
+<td>Tasa de dependencia ADRH (variante)</td>
+<td>100 × (porcentaje de menores de 18 + porcentaje de 65 y más) / porcentaje de 18 a 64. Unidad: menores de 18 y mayores de 64 por cada 100 personas de 18 a 64</td>
+<td>INE ADRH, tabla 31114, año de demografía</td>
+</tr>
+<tr>
+<td>Cabecera municipal</td>
+<td>Núcleo con nivel «Cabecera municipal», por código INE. Centroide de la geometría puntual y coordenadas en EPSG:25830 y EPSG:4326</td>
+<td>IECA DERA, descarga del 27-11-2026</td>
+</tr>
+<tr>
+<td>Proximidad a un punto de atención primaria (centro de salud o consultorio), un instituto, una farmacia, un hospital y un hospital o CAE</td>
+<td>Distancia euclídea mínima desde la cabecera en EPSG:25830, en km. Solo el JSON de la web redondea a dos decimales. Para hospital se filtra el nombre por «HOSPITAL», sin distinguir mayúsculas. Para hospital o centro de consultas externas (CAE) se usa toda la capa. Se guarda el nombre del punto de atención primaria, del instituto y del hospital más cercanos</td>
+<td>IECA DERA, descarga del 27-11-2026</td>
+</tr>
+<tr>
+<td>Altitud aproximada de la cabecera</td>
+<td>Cota de la celda del MDT que contiene la cabecera, redondeada a metros. Malla geográfica ETRS89 (EPSG:4258, interpretada como EPSG:4326 por rasterio en la descarga de referencia), con resolución de 0,0018° (≈ 200 m en latitud y ≈ 160 m en longitud). Se exige una cota finita, respetando la máscara y el valor NoData si existen. La descarga de referencia carece de NoData declarado, por lo que se descartan las cotas inferiores a −100 m como salvaguarda</td>
+<td>IGN MDT200, descarga del 27-11-2026</td>
+</tr>
+<tr>
+<td>Porcentaje municipal en Red Natura 2000 y en espacios naturales protegidos</td>
+<td>100 × superficie de intersección con el municipio / superficie municipal completa en EPSG:25830. Se unen ZEC, LIC y ZEPA para Red Natura y se unen los polígonos ENP para el otro porcentaje</td>
+<td>IECA DERA e IGN para el límite municipal. DERA descargado el 27-11-2026</td>
+</tr>
+<tr>
+<td>Figuras de protección ENP</td>
+<td>Valores distintos del campo <code>figura</code> que cubren una superficie positiva del municipio</td>
+<td>IECA DERA, descarga del 27-11-2026</td>
+</tr>
+</tbody>
+</table></div>
+<p>DERA y el MDT se identifican por la fecha de descarga. La información disponible para esta fase no indica un año de referencia único para esas capas.</p>
+<p>Los dos índices de edad son variantes ADRH. La tabla municipal ofrece el grupo de menores de 18 años, por lo que se usa ese corte en lugar de 16. La dependencia toma como edad activa potencial de 18 a 64 años, calculada por diferencia hasta el 100 %. Si falta un porcentaje o el denominador no es positivo, el índice correspondiente queda vacío.</p>
+<p>Se usan exclusivamente las series «Dato base». Las tablas utilizadas carecen de serie provincial. Se registra el método de comparación para cada indicador y se usan municipios con cifras y pesos válidos del mismo año.</p>
+<ul>
+<li>La renta neta media por persona, la edad media y los porcentajes de población menor de 18 y de 65 y más se ponderan por población ADRH (<code>poblacion_adrh</code>).</li>
+<li>La renta neta media por hogar y el porcentaje de hogares unipersonales se ponderan por hogares estimados, calculados como población ADRH dividida por el tamaño medio del hogar.</li>
+<li>El tamaño medio provincial del hogar se estima dividiendo la suma de población ADRH por la suma de hogares estimados.</li>
+<li>La renta mediana provincial por unidad de consumo queda vacía porque requiere conocer la distribución provincial de la renta por unidad de consumo.</li>
+<li>Los índices provinciales de envejecimiento y dependencia se calculan a partir de los porcentajes provinciales ponderados.</li>
+</ul>
+<h2 class="rf-h2" id="5-etiquetas-y-sensibilidad">5. Etiquetas y sensibilidad</h2>
+<div class="rf-tabla-documento"><table>
+<thead>
+<tr>
+<th>Clave</th>
+<th>Etiqueta</th>
+<th>Regla</th>
+<th>Base</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>medio_rural_ley45</code></td>
+<td>Rural según criterios de la Ley 45/2007 (aproximación municipal)</td>
+<td>Población &lt; 30.000 y densidad &lt; 100 hab./km²</td>
+<td>Ley 45/2007, art. 3.a</td>
+</tr>
+<tr>
+<td><code>municipio_rural_pequeno</code></td>
+<td>Pequeño municipio rural (aproximación, Ley 45/2007)</td>
+<td><code>medio_rural_ley45</code> y población &lt; 5.000</td>
+<td>Ley 45/2007, art. 3.c</td>
+</tr>
+<tr>
+<td><code>baja_densidad</code></td>
+<td>Baja densidad</td>
+<td>Densidad &lt; 12,5 hab./km²</td>
+<td>Referencia descriptiva para NUTS 3, Directrices 2021/C 153/01</td>
+</tr>
+<tr>
+<td><code>muy_baja_densidad</code></td>
+<td>Muy baja densidad</td>
+<td>Densidad &lt; 8 hab./km²</td>
+<td>Referencia descriptiva para NUTS 2, Directrices 2021/C 153/01</td>
+</tr>
+<tr>
+<td><code>perdida_sostenida</code></td>
+<td>Pequeño municipio con pérdida sostenida</td>
+<td>Población &lt; 5.000, tendencia «Descenso» y (racha ≥ 3 años o variación a diez años ≤ −5 %)</td>
+<td>Heurística propia con corte de población coherente con la Ley 45/2007, art. 3.c</td>
+</tr>
+<tr>
+<td><code>muy_envejecido</code></td>
+<td>Muy envejecido</td>
+<td><code>pct_65_mas</code> ≥ 30 %</td>
+<td>Clasificación municipal con ADRH. Umbral heurístico fijo</td>
+</tr>
+<tr>
+<td><code>lejos_hospital_p90</code></td>
+<td>Entre los más alejados de un hospital (10 %)</td>
+<td><code>dist_hospital_km</code> ≥ P90 provincial</td>
+<td>Cuantil 0,90 de las distancias municipales válidas, con interpolación lineal y sin redondeo previo</td>
+</tr>
+<tr>
+<td><code>lejos_instituto_p90</code></td>
+<td>Entre los más alejados de un instituto (10 %)</td>
+<td><code>dist_instituto_km</code> ≥ P90 provincial</td>
+<td>Cuantil 0,90 de las distancias municipales válidas, con interpolación lineal y sin redondeo previo</td>
+</tr>
+<tr>
+<td><code>espacio_natural_relevante</code></td>
+<td>Red Natura 2000 ≥ 25 % del término</td>
+<td><code>pct_red_natura</code> ≥ 25 %</td>
+<td>Umbral heurístico fijo</td>
+</tr>
+</tbody>
+</table></div>
+<p>El art. 3.a de la Ley 45/2007 define un ámbito agregado delimitado por la administración competente. Las comunidades autónomas designan las zonas rurales oficiales conforme al artículo 10 de la Ley 45/2007. Aquí se aplican sus umbrales a cada municipio. Las referencias de densidad de las Directrices de la Comisión sobre ayudas regionales (2021/C 153/01) se usan con fines descriptivos. Ninguna de las dos constituye una designación oficial municipal. <a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:52021XC0429(01)">Directrices de la Comisión Europea</a>.</p>
+<p>Las etiquetas se evalúan por separado. Si falta un dato necesario para decidir, la bandera queda vacía con su motivo en <code>sin_datos</code>. La pérdida sostenida se descarta en cuanto falla un criterio necesario. La atención primaria se mantiene como indicador de proximidad. Los cortes P90 se guardan en <code>cortes_etiquetas</code> para la leyenda e incluyen los empates en el corte.</p>
+<p>Los recuentos con umbrales alternativos figuran en el <a href="https://github.com/javiermelladomolina-eng/radar-de-fondos/blob/HEAD/docs/SENSIBILIDAD_ETIQUETAS.md">análisis de sensibilidad</a>.</p>
+<p>La sensibilidad se estudia cambiando un umbral o un conjunto explícito de parámetros y contando las banderas verdaderas. Los casos sin datos quedan fuera del numerador. En tendencia, pasar de ±0,5 a ±1,0 % anual con el filtro de R² reduce los descensos de 17 a 7. Para muy envejecido, los cortes del 25 %, 30 % y 35 % producen 35, 13 y 1 municipios. Para lejanía, P80 da 21 y P90 da 11, tanto en hospital como en instituto. Son resultados descriptivos de los 103 municipios del GeoPackage de referencia. <a href="https://github.com/javiermelladomolina-eng/radar-de-fondos/blob/HEAD/docs/SENSIBILIDAD_ETIQUETAS.md">Análisis de sensibilidad</a>.</p>
+<h2 class="rf-h2" id="6-lector-de-convocatorias">6. Lector de convocatorias</h2>
+<p>La búsqueda de la BDNS cubre los últimos 12 meses y reúne convocatorias estatales, de la Junta de Andalucía y de la Diputación de Málaga. La fecha y los límites de cada búsqueda se conservan en la salida. La web muestra las fichas abiertas, próximas o cerradas en los últimos 12 meses.</p>
+<p>La BDNS clasifica a los ayuntamientos como «personas jurídicas que no desarrollan actividad económica». El lector exige esa categoría y una mención a entidades locales en el título, la finalidad o las bases. Excluye las concesiones directas y las convocatorias cuya lista de regiones no incluye España, el sur de España (<code>ES6</code>), Andalucía o Málaga. Si la lista está vacía, la convocatoria pasa el filtro geográfico.</p>
+<p>El lector usa reglas sobre los campos de la BDNS y el texto de los PDF y DOCX. Recompone palabras partidas al final de línea y unifica los espacios. Cada requisito conserva una cita del texto normalizado, su fuente y, en los PDF, su página. La confianza alta corresponde a los campos estructurados o a un umbral con el número, la unidad y una entidad local en la misma frase. La media indica una coincidencia textual. La baja se aplica a los criterios territoriales que aparecen solo en el título y a los plazos de texto libre sin fechas. </p>
+<p>Los PDF escaneados requieren OCR y el lector actual carece de esa función. Los archivos <code>.doc</code> antiguos y otros formatos no compatibles quedan registrados en los avisos. Las reglas pueden pasar por alto requisitos con redacción atípica o recoger menciones que no sean condiciones de la ayuda. Con un plazo parcial se marca como próxima o cerrada si la fecha disponible lo demuestra. Con ambas fechas válidas, el intervalo incluye sus extremos. Cuando faltan ambas fechas y la BDNS declara el plazo abierto, se conserva ese estado. Los demás casos quedan sin datos. La ficha enlaza a la convocatoria oficial para revisar las condiciones.</p>
+<h3 id="lectura-asistida-por-ia">Lectura asistida por IA</h3>
+<p>Un modelo de lenguaje (Codex, OpenAI) realizó una lectura asistida de 35 convocatorias el 27-11-2026. Se lanza manualmente y queda fuera del procesamiento diario.</p>
+<p>Cada requisito asistido debe aportar una cita que figure en la sección indicada del texto local. El programa admite diferencias de espacios durante la búsqueda, recupera el fragmento literal original y descarta los requisitos cuya cita no encuentra. La comprobación verifica el respaldo textual. La interpretación del requisito sigue necesitando revisión.</p>
+<p>Codex (OpenAI) preparó también el conjunto de 20 convocatorias anotadas, por lo que la evaluación no es independiente: las métricas miden la concordancia con una anotación del mismo sistema y, con n = 20 (13 aptas), no deben leerse como exactitud real.</p>
+<h3 id="validación">Validación</h3>
+<p>La inclusión se mide por convocatoria. La extracción se mide por requisito. Los importes y umbrales de población se comparan por tipo y valor exactos. Los criterios y puntuaciones territoriales se comparan por presencia. Un requisito esperado de una convocatoria apta excluida cuenta como falso negativo. Precisión = VP / (VP + FP), exhaustividad = VP / (VP + FN) y F1 = 2 × precisión × exhaustividad / (precisión + exhaustividad). VP, FP y FN son los verdaderos positivos, falsos positivos y falsos negativos.</p>
+<div class="rf-tabla-documento"><table>
+<thead>
+<tr>
+<th>Evaluación</th>
+<th style="text-align: right;">Precisión</th>
+<th style="text-align: right;">Exhaustividad</th>
+<th style="text-align: right;">F1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inclusión, ambos lectores</td>
+<td style="text-align: right;">88,9 %</td>
+<td style="text-align: right;">61,5 %</td>
+<td style="text-align: right;">72,7 %</td>
+</tr>
+<tr>
+<td>Extracción, solo reglas</td>
+<td style="text-align: right;">64,3 %</td>
+<td style="text-align: right;">31,0 %</td>
+<td style="text-align: right;">41,9 %</td>
+</tr>
+<tr>
+<td>Extracción, reglas e IA</td>
+<td style="text-align: right;">67,9 %</td>
+<td style="text-align: right;">65,5 %</td>
+<td style="text-align: right;">66,7 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>En extracción se agregan los aciertos y errores de todos los tipos antes de calcular cada métrica. El informe de evaluación detalla los errores por convocatoria. <a href="https://github.com/javiermelladomolina-eng/radar-de-fondos/blob/HEAD/docs/PRECISION_LECTOR.md">Resultados del lector</a>.</p>
+<h2 class="rf-h2" id="7-emparejador">7. Emparejador</h2>
+<p>El motor cruza los municipios de Málaga con las fichas de la BDNS e ignora los requisitos sustituidos. Las convocatorias marcadas por la lectura asistida como no aptas para entidades locales se listan aparte con su aviso.</p>
+<p>El semáforo comprueba población y ámbito. Un incumplimiento da <strong>NO CUMPLE</strong>, seguido en orden de prioridad por <strong>CASI CUMPLE</strong>, <strong>SIN DATOS</strong> y <strong>CUMPLE</strong>. Las regiones de la BDNS son destinos alternativos. Un ámbito ambiguo queda en <strong>SIN DATOS</strong>. Si faltan requisitos de población, el resultado favorable remite a las bases.</p>
+<p>El máximo respeta el carácter inclusivo o estricto del límite. El mínimo se evalúa con P ≥ umbral. Se marca <strong>CASI CUMPLE</strong> hasta un 10 % por encima del máximo o un 10 % por debajo del mínimo. Si el municipio queda más lejos del mínimo, se suman hasta tres vecinos colindantes, de menor a mayor población y, en caso de empate, por código INE. Se consideran el contacto entre polígonos y la intersección de sus bordes en EPSG:25830. Si el grupo alcanza el mínimo, se indican los vecinos y la población conjunta. Esta comprobación geométrica carece de información sobre si las bases permiten agrupaciones.</p>
+<p>Los criterios de despoblación, ruralidad, Red Natura, envejecimiento y baja densidad se evalúan con las etiquetas municipales correspondientes. Montaña y costa quedan en <strong>SIN DATOS</strong> por falta de capas. Se aplican los umbrales de población del baremo cuando pueden vincularse con la puntuación citada. Estos criterios aportan encaje. El semáforo depende de los requisitos de elegibilidad.</p>
+<p>El encaje es una heurística sin calibración probabilística. Su base es 0,8 para <strong>CUMPLE</strong>, 0,4 para <strong>CASI CUMPLE</strong>, 0,2 para <strong>SIN DATOS</strong> y 0 para <strong>NO CUMPLE</strong>. Si B es la base y F el número de evaluaciones favorables, encaje = mín(1, B + 0,05 × mín(4, F)), redondeado a dos decimales.</p>
+<p>El importe de referencia es el menor máximo por beneficiario entre los tramos aplicables. Si ningún tramo se identifica como aplicable se toma el menor de todos los importes por beneficiario extraídos. Sin importe por beneficiario, el importe de referencia y la prioridad quedan vacíos. <strong>Prioridad = importe de referencia × grado de cumplimiento (encaje)</strong>. Sirve para ordenar y no es una previsión de ingresos. El ranking prioriza abiertas, próximas, sin datos y cerradas. Dentro de cada grupo ordena por prioridad descendente, con valores vacíos al final, y por encaje descendente en los empates.</p>
+<p>La cifra principal de la portada suma una vez el presupuesto total de cada convocatoria analizada en los últimos 12 meses con al menos un municipio en <strong>CUMPLE</strong> o <strong>CASI CUMPLE</strong> y con presupuesto válido. La suma usa las convocatorias emparejables del catálogo y deja fuera los presupuestos dudosos. Es el presupuesto total de las convocatorias, no el importe que correspondería a los municipios malagueños, y no equivale a financiación obtenible. El importe de las abiertas o próximas se calcula aparte. El recuento de convocatorias candidatas suma los resultados de los tres ámbitos antes del filtrado.</p>
+<h3 id="representación-cartográfica">Representación cartográfica</h3>
+<p>Las coropletas de indicadores representan valores relativos, como tasas, porcentajes, densidad o renta por persona. Los recuentos absolutos de oportunidades se muestran en el radar con símbolos proporcionales. La paleta secuencial de azules (<code>seq</code>) y la divergente de terracota a azul con centro neutro (<code>div</code>) están diseñadas para distinguirse con daltonismo. El semáforo combina color, icono y texto. La leyenda temática del radar indica fuente, año y fecha de descarga.</p>
+<p>El navegador calcula los cortes de las cinco clases mediante cuantiles, excluyendo los valores que faltan. Para la variación de población, el cero ocupa la clase central y las medianas de los valores negativos y positivos separan las dos clases de cada lado. Las oportunidades suman las convocatorias con <strong>CUMPLE</strong> o <strong>CASI CUMPLE</strong>. El radio se interpola entre 4 px (recuento 0) y 15,4 px (máximo provincial) sobre la raíz cuadrada del recuento. Los municipios con recuento cero quedan sin círculo y los valores ausentes se marcan con trama. La Vista Diputación colorea cada municipio por su semáforo en la convocatoria elegida.</p>
+<p>En la portada, el tinte indica el número de convocatorias en <strong>CUMPLE</strong> o <strong>CASI CUMPLE</strong>. Los terciles se calculan sobre todos los recuentos municipales disponibles y los cortes repetidos se fusionan. La leyenda muestra los intervalos resultantes. Los cinco municipios con mayor recuento se destacan con puntos del mismo tamaño y pulso, con desempate por código INE.</p>
+<p>El one-pager divide cada recuento por el total de convocatorias evaluadas y agrupa los porcentajes con cortes fijos en el 75 %, el 85 % y el 100 %.</p>
+<h2 class="rf-h2" id="8-control-de-calidad">8. Control de calidad</h2>
+<ul>
+<li>103 municipios, con código INE único y de formato <code>29ddd</code>, y geometrías válidas y no vacías.</li>
+<li>La suma de la población municipal coincide con el total provincial en todos los años y para cada sexo.</li>
+<li>Los indicadores están dentro de rangos lógicos (por ejemplo, índice de masculinidad entre 70 y 160, y densidad entre 0,1 y 20.000 hab./km²).</li>
+<li>El padrón contiene 11 años consecutivos y la serie provincial cubre todo ese periodo.</li>
+<li>Los archivos JSON y GeoJSON son válidos. La cobertura web está en EPSG:4326, se comprueba con Shapely y su superficie en EPSG:25830 difiere menos de un 0,5 % de la del GeoPackage.</li>
+</ul>
+<p>Superficie provincial calculada con los datos descargados el 26-11-2026: 7.307 km².</p>
+<p>La verificación también comprueba el esquema de las convocatorias y los emparejamientos, el respaldo textual, la coherencia del encaje, la compilación web, los informes y la página única del one-pager. Las pruebas automatizadas se ejecutan con el entorno virtual del proyecto.</p>
+<h3 id="reproducibilidad">Reproducibilidad</h3>
+<ol>
+<li>Preparar el entorno con <code>python tareas.py instalar</code>. El mínimo es Python 3.11. <a href="https://github.com/javiermelladomolina-eng/radar-de-fondos/blob/HEAD/requirements.txt">Requisitos</a>.</li>
+<li>Conservar los ficheros originales y el registro <code>data/raw/registro.csv</code>. Usar la misma ventana BDNS y las mismas extracciones asistidas de <code>data/processed/extraccion_ia/</code>. <code>python tareas.py datos</code> usa la caché y puede obtener una descarga posterior. Para comparar la ejecución, registrar la fecha de proceso, que interviene en la clasificación del plazo.</li>
+<li>Ejecutar <code>python -m radar.sensibilidad</code> y <code>python -m radar.evaluar_lector</code> desde el entorno virtual. Ejecutar <code>python tareas.py onepager</code>, <code>python tareas.py verificar</code> y <code>python tareas.py test</code>.</li>
+<li>Generar la página de metodología con <code>python tareas.py metodologia</code>. Consultar el resultado con <code>python tareas.py web</code>. Para el diagnóstico de Atajate, ejecutar <code>python tareas.py informe MUNICIPIO=29021</code>.</li>
+</ol>
+<p>Versiones declaradas en <code>requirements.txt</code>: requests ≥ 2.32, pandas ≥ 2.2, pyarrow ≥ 17, geopandas ≥ 1.0, shapely ≥ 2.1, pyproj ≥ 3.6, pytest ≥ 8.3, ruff ≥ 0.8, playwright ≥ 1.49, rasterio ≥ 1.4, pypdf ≥ 5, pypdfium2 ≥ 5 y &lt; 6, pillow ≥ 10 python-docx ≥ 1.1 y markdown ≥ 3.5. Son restricciones de instalación. Para repetir una ejecución con el mismo entorno, conservar también las versiones instaladas.</p>
+<div class="rf-tabla-documento"><table>
+<thead>
+<tr>
+<th>Descarga de referencia</th>
+<th>Fecha</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>INE Padrón, 2015–2025, e IGN límites, vigentes a la descarga</td>
+<td>26/11/2026</td>
+</tr>
+<tr>
+<td>INE ADRH, 2015–2024, IECA DERA e IGN MDT200</td>
+<td>27/11/2026</td>
+</tr>
+<tr>
+<td>BDNS, ventana 2025–2026</td>
+<td>27/11/2026</td>
+</tr>
+</tbody>
+</table></div>
+<p>Las fechas de DERA y MDT200 identifican la descarga. El catálogo carece de un año único para esas capas. <a href="https://github.com/javiermelladomolina-eng/radar-de-fondos/blob/HEAD/docs/FUENTES.md">Registro de fuentes</a>.</p>
+<h2 class="rf-h2" id="9-limitaciones">9. Limitaciones</h2>
+<ul>
+<li><strong>Depuraciones del padrón.</strong> La caducidad de inscripciones de extranjeros no comunitarios puede causar bajas administrativas.</li>
+<li><strong>Pandemia.</strong> La ventana 2020-2025 incluye la pandemia de COVID-19.</li>
+<li><strong>Falacia ecológica.</strong> Los resultados de un municipio no permiten deducir las características de sus habitantes individuales.</li>
+<li><strong>Padrón ≠ población real.</strong> El padrón recoge personas empadronadas. En municipios turísticos de la Costa del Sol, la población estacional y la residente no empadronada pueden ser relevantes y no se cuantifican aquí.</li>
+<li><strong>Alerta de Parauta (2018).</strong> La variación de ese año supera el 20 % interanual; no se ha contrastado con la estadística de Variaciones Residenciales del INE y se mantiene marcada «a revisar».</li>
+<li><strong>Secreto estadístico.</strong> Algunas cifras del ADRH no se publican en municipios pequeños y quedan vacías con su motivo en <code>sin_datos</code>; los promedios provinciales se calculan solo con los municipios que tienen dato válido.</li>
+<li>
+<p><strong>Problema de la unidad espacial modificable (MAUP) y forma del término.</strong> Los indicadores municipales ocultan la diversidad interna de municipios grandes como Málaga, Antequera o Ronda. En términos extensos con núcleos dispersos, la densidad del conjunto puede resultar engañosamente baja respecto a la de los núcleos habitados.</p>
+</li>
+<li>
+<p>Las distancias se miden en línea recta. Estimar el acceso real requiere tiempos por carretera, un trabajo futuro previsto sin servicios de pago. El rectángulo de búsqueda de servicios (latitud 36,0 a 37,6 y longitud −6,0 a −3,4) incluye provincias vecinas.</p>
+</li>
+<li>Para institutos se incluyen solo los públicos con código DERA <code>I.E.S.</code>. Quedan fuera los centros concertados y privados con ESO (<code>C.D.P.</code>) y las secciones de educación secundaria.</li>
+</ul>
+<p>Codex (OpenAI) preparó también el conjunto de 20 convocatorias anotadas, por lo que la evaluación no es independiente: las métricas miden la concordancia con una anotación del mismo sistema y, con n = 20 (13 aptas), no deben leerse como exactitud real.</p>
+<p>Las reglas pueden omitir condiciones con redacción atípica, confundir alternativas o extraer una mención como requisito. La comprobación de las citas confirma su presencia en el texto. La validez del criterio extraído, las condiciones restantes y el derecho a presentar una solicitud se comprueban en las bases oficiales.</p>
+<h2 class="rf-h2" id="10-trabajo-futuro">10. Trabajo futuro</h2>
+<ul>
+<li>Contrastar la anotación del lector con una revisión independiente y ampliar la muestra con convocatorias con requisitos de población mínima y documentos escaneados.</li>
+<li>Incorporar OCR y evaluar su efecto sobre la exactitud de las citas.</li>
+<li>Estimar tiempos por carretera. Verificar la cobertura y las descargas de inundabilidad de la cabecera (SNCZI, retorno de 100 años), zonas de montaña o desfavorecidas, y desgloses de menores de 16, mayores de 79 e índice de masculinidad por edad.</li>
+<li>Validar fuentes y filtros territoriales antes de incorporar nuevas provincias mediante <code>PROVINCIA</code>.</li>
+</ul>
+<h2 class="rf-h2" id="11-referencias">11. Referencias</h2>
+<ul>
+<li>Ley 45/2007, de 13 de diciembre, para el desarrollo sostenible del medio rural. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-21493#a3">Artículo 3</a>, <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2007-21493#a10">artículo 10</a>.</li>
+<li>Comisión Europea, Directrices sobre las ayudas estatales de finalidad regional, 2021/C 153/01. <a href="https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:52021XC0429(01)">EUR-Lex</a>.</li>
+<li>INE, Estadística del Padrón continuo, población por municipios y sexo, Málaga. <a href="https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/2882?nult=11&amp;tip=AM">Tabla 2882</a>.</li>
+<li>INE, Atlas de distribución de renta de los hogares, operación 353. <a href="https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/31106?nult=10&amp;tip=AM">Renta, tabla 31106</a>, <a href="https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/31114?nult=10&amp;tip=AM">demografía, tabla 31114</a>.</li>
+<li>IGN, unidades administrativas INSPIRE y Modelo Digital del Terreno MDT200. <a href="https://www.ign.es/wfs-inspire/unidades-administrativas">WFS</a>, <a href="https://servicios.idee.es/wcs-inspire/mdt">WCS</a>.</li>
+<li>IECA, Datos Espaciales de Referencia de Andalucía. <a href="https://www.ideandalucia.es/services/DERA_g12_servicios/wfs">Servicios</a>, <a href="https://www.ideandalucia.es/services/DERA_g7_sistema_urbano/wfs">núcleos</a>, <a href="https://www.ideandalucia.es/services/DERA_g11_patrimonio/wfs">patrimonio natural</a>.</li>
+<li>IGAE, Base de Datos Nacional de Subvenciones. <a href="https://www.infosubvenciones.es/bdnstrans/api">API de la BDNS</a>.</li>
+<li>Proveedores del mapa base. <a href="https://openfreemap.org/">OpenFreeMap y OpenMapTiles</a>.</li>
+</ul>
+  </main>
+  <footer class="rf-pie-sitio">
+    <nav class="rf-enlaces-pie" aria-label="Información del sitio"><a href="./metodologia.html">Metodología</a><a href="./accesibilidad.html">Accesibilidad</a><a href="./aviso-legal.html">Aviso legal y privacidad</a></nav>
+    <p class="rf-aviso-legal">Herramienta de apoyo. No sustituye la revisión de las bases oficiales de cada convocatoria.</p>
+  </footer>
+</body>
+</html>

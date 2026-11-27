@@ -11,13 +11,17 @@
   <meta property="og:image" content="./marca/og.svg">
   <meta property="og:image:alt" content="Radar de Fondos · Convocatorias para ayuntamientos de Málaga">
   <link rel="icon" href="./favicon.svg">
-  <script type="module" crossorigin src="./assets/index-DwLIR0so.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/tema-DuPszt7j.js">
-  <link rel="modulepreload" crossorigin href="./assets/cabecera-qXjWhS2d.js">
+  <script type="module" crossorigin src="./assets/index-BZUpTSsl.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/tema-ClLoiGf1.js">
+  <link rel="modulepreload" crossorigin href="./assets/cabecera-BJ9TVFEk.js">
+  <link rel="modulepreload" crossorigin href="./assets/datos-Dh2ERBxC.js">
+  <link rel="modulepreload" crossorigin href="./assets/serie-texto-DQ6uFByG.js">
+  <link rel="modulepreload" crossorigin href="./assets/simbolo-BO8ohF-1.js">
   <link rel="modulepreload" crossorigin href="./assets/sparkline-DPR83VF5.js">
-  <link rel="stylesheet" crossorigin href="./assets/tema-CuRVCQpk.css">
-  <link rel="stylesheet" crossorigin href="./assets/cabecera-DkM7dmI9.css">
-  <link rel="stylesheet" crossorigin href="./assets/index-CRgSShzX.css">
+  <link rel="stylesheet" crossorigin href="./assets/tema-BFaaTR_Y.css">
+  <link rel="stylesheet" crossorigin href="./assets/cabecera-DP0sC7Kz.css">
+  <link rel="stylesheet" crossorigin href="./assets/simbolo-DYGRoBpw.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-u0FmDrPb.css">
 </head>
 <body>
   <a class="rf-saltar" href="#contenido">Saltar al contenido</a>
@@ -29,8 +33,8 @@
         <span id="tema"></span>
         <button type="button" id="menu-boton" class="rf-boton rf-boton--secundario" aria-label="Menú" aria-expanded="false" aria-controls="menu-portada"><i data-lucide="menu" class="rf-icono" aria-hidden="true"></i></button>
       </div>
-      <nav id="menu-portada" aria-label="Secciones de la portada">
-        <a href="#problema">Problema</a><a href="#motores">Cómo funciona</a><a href="#perfiles">Para quién</a><a href="#demo">Demo</a><a href="#metodologia">Metodología</a>
+      <nav id="menu-portada" aria-label="Navegación principal">
+        <a href="#problema">Problema</a><a href="#motores">Cómo funciona</a><a href="#perfiles">Para quién</a><a href="#demo">Demo</a><a href="#metodologia">Metodología</a><a class="rf-enlace-cabecera" href="./accesibilidad.html">Accesibilidad</a><a class="rf-enlace-cabecera" href="./aviso-legal.html">Aviso legal</a>
       </nav>
     </div>
   </header>
@@ -40,7 +44,7 @@
         <p class="rf-overline" id="provincia">Convocatorias municipales</p>
         <div class="hero-dato">
           <div><strong class="rf-cifra" id="importe">—</strong><span id="unidad" hidden> €</span></div>
-          <p>Importe total de las convocatorias analizadas en los últimos 12 meses</p>
+          <p>Presupuesto total de las convocatorias de los últimos 12 meses con importe válido y al menos un municipio que cumple o casi cumple las condiciones evaluadas.</p>
           <p class="rf-meta" id="importe-fuente">Fuente: BDNS</p>
         </div>
         <h1 class="rf-display" id="titular">Descubre qué ayudas encajan con tu municipio <em>Comprueba los requisitos en las bases oficiales</em></h1>
@@ -50,7 +54,7 @@
       <figure class="hero-mapa" id="mapa">
         <div class="mapa-cabecera"><span class="rf-overline">Provincia de Málaga</span><button type="button" id="pausa" class="rf-boton rf-boton--secundario" hidden>Pausar barrido</button></div>
         <div id="geometria" class="geometria"><p role="status">Cargando mapa municipal…</p></div>
-        <figcaption><p>El color indica en cuántas convocatorias cumple o casi cumple cada municipio (terciles).</p><ul class="mapa-leyenda" id="mapa-leyenda" aria-label="Recuentos de convocatorias"></ul><p class="rf-meta" id="mapa-fuente">Límites municipales del IGN · Convocatorias de la BDNS</p><a href="./diputacion.html">Consultar municipios en tabla</a></figcaption>
+        <figcaption><p>La leyenda agrupa los municipios en tres intervalos según cuántas convocatorias cumplen o casi cumplen.</p><ul class="mapa-leyenda" id="mapa-leyenda" aria-label="Recuentos de convocatorias"></ul><p class="rf-meta" id="mapa-fuente">Límites municipales del IGN · Convocatorias de la BDNS</p><a href="./diputacion.html">Consultar municipios en tabla</a></figcaption>
       </figure>
     </section>
     <section class="banda" id="problema" aria-labelledby="problema-titulo">
@@ -61,7 +65,9 @@
           <div><dt>Municipios en la provincia</dt><dd class="rf-cifra" id="total-municipios">—</dd><dd class="rf-meta" id="total-fuente"></dd></div>
           <div><dt>Con menos de 1.000 habitantes</dt><dd class="rf-cifra" id="menos-mil">—</dd><dd class="rf-meta" id="menos-fuente"></dd></div>
           <div><dt>Pequeños municipios con pérdida sostenida de población</dt><dd class="rf-cifra" id="perdida">—</dd><dd class="rf-meta" id="perdida-fuente"></dd></div>
-          <div><dt>Convocatorias revisadas en la BDNS para encontrar <span id="aptas">—</span> aptas</dt><dd class="rf-cifra" id="revisadas">—</dd><dd class="rf-meta" id="revisadas-fuente"></dd></div>
+          <div><dt>Convocatorias candidatas en la BDNS</dt><dd class="rf-cifra" id="revisadas">—</dd><dd class="rf-meta" id="revisadas-fuente"></dd></div>
+          <div><dt>Convocatorias leídas con ayuda de IA</dt><dd class="rf-cifra">35</dd><dd class="rf-meta">BDNS · Lectura del 27-11-2026</dd></div>
+          <div><dt>Convocatorias comparadas con los municipios</dt><dd class="rf-cifra" id="comparadas">—</dd><dd class="rf-meta" id="comparadas-fuente"></dd></div>
         </dl>
       </div>
     </section>
@@ -69,7 +75,7 @@
       <h2 class="rf-h2" id="motores-titulo">Cómo funciona</h2>
       <ol class="motores rejilla">
         <li><svg viewBox="0 0 160 100" aria-hidden="true"><circle cx="80" cy="50" r="43"/><path d="M80 7v7m0 72v7M37 50h7m72 0h7M41 41l39-20 39 20-39 20z M41 53l39 20 39-20M41 65l39 20 39-20"/><path class="trazo" d="m56 38 14-5 9 5 13-3 10 7-23 10z"/></svg><div><h3 class="rf-h3">Ficha territorial</h3><p>Reúne población, evolución demográfica y otros indicadores oficiales de cada municipio.</p></div></li>
-        <li><svg viewBox="0 0 160 100" aria-hidden="true"><circle cx="80" cy="50" r="43"/><path d="M58 17h32l12 12v54H58z M90 17v12h12M66 38h27M66 46h22M66 69h27M66 75h17"/><path class="trazo" d="M65 52h30v10H65z M70 57h20m-22 8h24"/></svg><div><h3 class="rf-h3">Lector de convocatorias</h3><p>Extrae los requisitos territoriales y señala la cita literal en las bases oficiales.</p></div></li>
+        <li><svg viewBox="0 0 160 100" aria-hidden="true"><circle cx="80" cy="50" r="43"/><path d="M58 17h32l12 12v54H58z M90 17v12h12M66 38h27M66 46h22M66 69h27M66 75h17"/><path class="trazo" d="M65 52h30v10H65z M70 57h20m-22 8h24"/></svg><div><h3 class="rf-h3">Lector de convocatorias</h3><p>La IA ayuda a extraer los requisitos territoriales. Se comprueba que las citas aparecen en la fuente. Antes de solicitar una ayuda, contrasta la interpretación con las bases oficiales.</p></div></li>
         <li><svg viewBox="0 0 160 100" aria-hidden="true"><circle cx="80" cy="50" r="43"/><path d="m20 51 10-9 14 4 9 10-17 6-16-5zM53 51h15m25 0h15m0-17h25l7 7v25h-32z m25-17v7h7M114 49h19m-19 7h15M68 24h25v52H68z M80 45l5 9H75z"/><circle class="trazo" cx="80" cy="34" r="5"/><path d="M76 64h8v8h-8z"/></svg><div><h3 class="rf-h3">Emparejador</h3><p>Cruza los datos de cada municipio con cada requisito y muestra el resultado con un semáforo.</p></div></li>
         <li><svg viewBox="0 0 160 100" aria-hidden="true"><circle cx="80" cy="50" r="43"/><path d="M54 16h52v68H54z M61 25h37M61 34h37v31H61z M61 73h37m-37 5h24"/><path class="trazo" d="m66 53 7-12 9 5 7-3 5 9-12 3-8 6z M82 48v6m-3-3h6"/></svg><div><h3 class="rf-h3">Diagnóstico</h3><p>Genera un informe con el mapa, los datos y las citas que justifican la elegibilidad territorial.</p></div></li>
       </ol>
@@ -94,29 +100,21 @@
     <section class="banda" id="metodologia" aria-labelledby="metodologia-titulo">
       <div class="marco rejilla seccion partida" data-revelar>
         <div><h2 class="rf-h2" id="metodologia-titulo">Metodología y fuentes</h2>
-          <ul class="garantias"><li>Cada requisito con cita literal</li><li>Nunca se adivina: sin datos es sin datos</li><li>Método documentado y revisado</li></ul>
-          <a class="rf-boton rf-boton--secundario" href="./metodologia.md">Leer la metodología</a>
+          <ul class="garantias"><li>Se comprueba que las citas aparecen en la fuente</li><li>Nunca se adivina: sin datos es sin datos</li><li>Método documentado y revisado</li></ul>
+          <a class="rf-boton rf-boton--secundario" href="./metodologia.html">Leer la metodología</a>
         </div>
         <dl id="fuentes" class="fuentes" aria-label="Fuentes oficiales"><div><dt>Fuentes oficiales</dt><dd>Cargando…</dd></div></dl>
       </div>
     </section>
     <section class="marco rejilla seccion partida" aria-labelledby="solicitar-titulo" data-revelar>
-      <div><h2 class="rf-h2" id="solicitar-titulo">Solicita una demostración</h2><p class="rf-lead" id="form-ayuda">Te enseñamos el radar con los datos de tu municipio. Formulario de muestra: no envía datos.</p>
-        <ul class="garantias"><li>Cada requisito incluye una cita literal.</li><li>Si falta información, se indica «Sin datos».</li><li>Los indicadores y las convocatorias proceden de fuentes oficiales.</li></ul>
-      </div>
-      <form id="solicitud" method="dialog" aria-describedby="form-ayuda" novalidate>
-        <label>Nombre <input required autocomplete="name" placeholder="Ej. Ana García" aria-describedby="error-nombre"><small class="error-campo" id="error-nombre"></small></label>
-        <label>Entidad <input required autocomplete="organization" placeholder="Ej. Ayuntamiento de muestra" aria-describedby="error-entidad"><small class="error-campo" id="error-entidad"></small></label>
-        <label>Municipio <input required autocomplete="address-level2" placeholder="Ej. Málaga" aria-describedby="error-municipio"><small class="error-campo" id="error-municipio"></small></label>
-        <label>Correo <input type="email" required autocomplete="email" placeholder="ana@ejemplo.com" aria-describedby="error-correo"><small class="error-campo" id="error-correo"></small></label>
-        <button class="rf-boton rf-boton--primario" type="submit">Solicitar demostración</button>
-        <p id="confirmacion" role="status"></p>
-      </form>
+      <h2 class="rf-h2" id="solicitar-titulo">Solicitar una demostración</h2>
+      <div><a class="rf-boton rf-boton--primario" href="https://github.com/javiermelladomolina-eng/radar-de-fondos/issues">Contactar a través del repositorio</a></div>
     </section>
   </main>
   <footer class="pie">
     <div class="marco"><a href="./" class="marca"><span data-simbolo></span><span>Radar <i>de</i> Fondos</span></a>
-    <p class="rf-meta">INE · IGN CC BY 4.0 · IECA DERA CC BY 4.0 · BDNS · OpenStreetMap <span id="pie-fecha"></span></p>
+    <nav class="rf-enlaces-pie" aria-label="Información del sitio"><a href="./metodologia.html">Metodología</a><a href="./accesibilidad.html">Accesibilidad</a><a href="./aviso-legal.html">Aviso legal y privacidad</a></nav>
+    <p class="rf-meta"><a href="./aviso-legal.html#fuentes">Fuentes, atribuciones y licencias</a> <span id="pie-fecha"></span></p>
     <p class="rf-aviso-legal">Herramienta de apoyo. No sustituye la revisión de las bases oficiales de cada convocatoria.</p></div>
   </footer>
 </body>

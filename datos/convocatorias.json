@@ -30,6 +30,7 @@
    "id": 1104615,
    "numero": "903054",
    "titulo": "Resolución de la Secretaría de Estado de Cultura por la que se convocan las ayudas, en régimen de concurrencia competitiva, para la promoción de la fotografía, correspondientes al año 2026",
+   "titulo_corto": "Promoción de la fotografía 2026",
    "organo": {
     "nivel1": "ESTADO",
     "nivel2": "MINISTERIO DE CULTURA",
@@ -180,6 +181,7 @@
    "id": 1100050,
    "numero": "898489",
    "titulo": "Resolución de 12 de marzo de 2026 de la Secretaría de Estado de Cultura por la que se convoca el concurso de proyectos de animación a la lectura María Moliner en municipios de menos de 50.000 habitantes, correspondiente al año 2026.",
+   "titulo_corto": "Animación a la lectura María Moliner 2026",
    "organo": {
     "nivel1": "ESTADO",
     "nivel2": "MINISTERIO DE CULTURA",
@@ -467,6 +469,7 @@
    "id": 1073200,
    "numero": "871639",
    "titulo": "ORDEN POR LA QUE SE CONVOCAN SUBVENCIONES PARA LA FINANCIACIÓN DE PROYECTOS INNOVADORES PARA LA TRANSFORMACIÓN TERRITORIAL Y LA LUCHA CONTRA LA DESPOBLACIÓN, PROMOVIDOS POR ENTIDADES LOCALES, DURANTE EL EJERCICIO DE 2025",
+   "titulo_corto": "Proyectos innovadores contra la despoblación 2025",
    "organo": {
     "nivel1": "ESTADO",
     "nivel2": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
@@ -813,6 +816,7 @@
    "id": 1126715,
    "numero": "925154",
    "titulo": "Resolución de 15 de agosto de 2026, Mantenimiento Agrupaciónes Locales Voluntariado de  Protección Civil",
+   "titulo_corto": "Agrupaciones locales de voluntariado de Protección Civil",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -925,6 +929,7 @@
    "id": 1120392,
    "numero": "918831",
    "titulo": "Resolución de 13 de julio de 2026 por la que se convocan  las subvenciones en régimen de concurrencia no competitiva, a municipios de la Comunidad Autónoma de Andalucía adheridos a la Red de Municipios Taurinos para promoción y fomento Tauromaquia",
+   "titulo_corto": "Promoción de la tauromaquia (Red de Municipios Taurinos)",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -1046,6 +1051,7 @@
    "id": 1119423,
    "numero": "917862",
    "titulo": "Resolución de 9 de julio de 2026 de la D.G. de Participación e Inclusión Educativa, por la que se convocan los premios anuales EDUCACIUDAD, que se conceden a los municipios distinguidos por su compromiso con la educación 2026",
+   "titulo_corto": "Premios Educaciudad 2026",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -1168,6 +1174,7 @@
    "id": 1118633,
    "numero": "917072",
    "titulo": "Resolucion de 3 de julio de 2026, Convocatoria Formación para el empleo relacionada con  Base Logistica Ejercito de Tierra Córdoba   Línea 3 Formación profesional grado C desempeados modalidad presencial",
+   "titulo_corto": "Formación para el empleo · Base Logística de Córdoba (línea 3)",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -1345,6 +1352,7 @@
    "id": 1118627,
    "numero": "917066",
    "titulo": "Resolucion de 3 de julio de 2026, Convocatoria Formación para el empleo relacionada con  Base Logistica Ejercito de Tierra Córdoba   Línea 2 Formacion en el trabajo para personas trabajadoras ocupados, en modalidad prsencial",
+   "titulo_corto": "Formación para el empleo · Base Logística de Córdoba (línea 2)",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -1524,6 +1532,7 @@
    "id": 1118622,
    "numero": "917061",
    "titulo": "Resolucion de 3 de julio de 2026, Convocatoria Formación para el empleo relacionada con  Base Logistica Ejercito de Tierra Córdoba   Línea 1 Formacion en el trabajo para personas trabajadoras desempleadas, en modalidad presencial",
+   "titulo_corto": "Formación para el empleo · Base Logística de Córdoba (línea 1)",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -1701,6 +1710,7 @@
    "id": 1108808,
    "numero": "907247",
    "titulo": "Orden de 20 de mayo de 2026,Consejería de Inclusión Social, Juventud, Familias e Igualdad, conc.competitiva 2026, L.4: Subvenciones destinadas a Entidades Locales Andaluzas para el desarrollo de programas dirigidos a la Comunidad Gitana.",
+   "titulo_corto": "Programas para la comunidad gitana 2026",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -1835,6 +1845,7 @@
    "id": 1105684,
    "numero": "904123",
    "titulo": "Resolución de 11 de mayo de 2026, de la D.G. de Ordenación y Evaluación Educativa, por la que se efectúa convocatoria pública para la concesión de subvenciones a Escuelas de Música y Danza dependientes de entidades locales para 2026",
+   "titulo_corto": "Escuelas municipales de música y danza 2026",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -1938,6 +1949,7 @@
    "id": 1099488,
    "numero": "897927",
    "titulo": "Resolución de 8 de abril de 2026 por la que se convoca la linea 2 de subvenciones competiitivas en materia de adicciones dirigidas a entidades locales para prevención comunitaria \"ciudades ante las drogas\"",
+   "titulo_corto": "Prevención comunitaria de adicciones «Ciudades ante las drogas»",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -2091,6 +2103,7 @@
    "id": 1098527,
    "numero": "896966",
    "titulo": "Resolución de 6 de abril de 2026, de la Dirección General de Comercio, por la que se convoca la X Edición de los Premios del Comercio Interior de Andalucía: ENTIDADES LOCALES",
+   "titulo_corto": "Premios del Comercio Interior de Andalucía (entidades locales)",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -2213,6 +2226,7 @@
    "id": 1095453,
    "numero": "893892",
    "titulo": "Resolución de 18 de marzo de 2026 de la D.G. de Comercio. Convocatoria 2026 de subvenciones en rég. de conc. competitiv. a Ayuntamientos y destinadas a impulsar la mejora, modernización y promoción del comercio y la artesanía en Andalucía.",
+   "titulo_corto": "Modernización del comercio y la artesanía 2026",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -2359,6 +2373,7 @@
    "id": 1090895,
    "numero": "889334",
    "titulo": "Resolución de 23 de Febrero de 2026,de la D.G.del Instituto And.de la Juventud, por la que se convocan subvenciones en rég.de conc.comp.,a Entid.Locales Andaluzas,para la realización de actuaciones en materia de juventud en el ejercicio 2026",
+   "titulo_corto": "Actuaciones en materia de juventud 2026",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -2472,6 +2487,7 @@
    "id": 1082890,
    "numero": "881329",
    "titulo": "Orden de 15 de enero 2026 Consejería de Turismo y Andalucía Exterior, por la que se convoca la concesión de subvenciones, en régimen de concurrencia competitiva, dirigidas a la recuperación medioambiental y uso sostenible de las playas del litoral Andaluz",
+   "titulo_corto": "Recuperación y uso sostenible de las playas",
    "organo": {
     "nivel1": "AUTONOMICA",
     "nivel2": "ANDALUCÍA",
@@ -2812,6 +2828,7 @@
    "id": 1143888,
    "numero": "942327",
    "titulo": "Acuerdo de Junta de Gobierno de 11 de noviembre de 2026, punto 4.1.1., de aprobación de la Convocatoria para la concesión del VII Premio de Emprendimiento Social, La Noria, de la Diputación de Málaga.",
+   "titulo_corto": "VII Premio de Emprendimiento Social «La Noria»",
    "organo": {
     "nivel1": "LOCAL",
     "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
@@ -2966,6 +2983,7 @@
    "id": 1108650,
    "numero": "907089",
    "titulo": "Acuerdo de Junta de Gobierno de 6 de mayo de 2026, punto 4.4.1., de aprobación de la Convocatoria del Premio Provincial de Solidaridad Internacional y Derechos Humanos correspondiente al año 2026.",
+   "titulo_corto": "Premio de Solidaridad Internacional y Derechos Humanos 2026",
    "organo": {
     "nivel1": "LOCAL",
     "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
@@ -3100,6 +3118,7 @@
    "id": 1105008,
    "numero": "903447",
    "titulo": "Acuerdo de Junta de Gobierno de 29 de abril de 2026, punto 4.4.1., de aprobación de la Convocatoria de subvenciones a entidades del Tercer Sector de Acción Social para la ejecución de proyectos de atención a la ciudadanía, ejercicio 2026.",
+   "titulo_corto": "Proyectos del Tercer Sector de Acción Social 2026",
    "organo": {
     "nivel1": "LOCAL",
     "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
@@ -3390,6 +3409,7 @@
    "id": 1099564,
    "numero": "898003",
    "titulo": "Acuerdo de Junta de Gobierno de 8 de abril  de 2026, punto 1.3.1., referente a Aprobación de la convocatoria para la concesión de las líneas 1 y 2 de subvenciones en régimen de concurrencia no competitiva \"Málaga Compite\", anualidad 2026.",
+   "titulo_corto": "«Málaga Compite» (líneas 1 y 2) 2026",
    "organo": {
     "nivel1": "LOCAL",
     "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
@@ -3599,6 +3619,7 @@
    "id": 1092860,
    "numero": "891299",
    "titulo": "Resolución de Presidencia 2026/1473 de 3 de marzo, referente a aprobación de la Convocatoria de concesión de subvenciones en materia de igualdad de género, anualidad 2026.",
+   "titulo_corto": "Subvenciones de igualdad de género 2026",
    "organo": {
     "nivel1": "LOCAL",
     "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
@@ -3763,6 +3784,7 @@
    "id": 1090588,
    "numero": "889027",
    "titulo": "Acuerdo de Junta de Gobierno de 4 de febrero de 2026 de Aprobación de la Convocatoria para la concesión de los IX Premios Málaga Viva, de lucha contra el cambio climático 2026.",
+   "titulo_corto": "IX Premios Málaga Viva (cambio climático)",
    "organo": {
     "nivel1": "LOCAL",
     "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
@@ -3895,6 +3917,7 @@
    "id": 1074687,
    "numero": "873126",
    "titulo": "Acuerdo de Junta de Gobierno de 3 de diciembre de 2025 de aprobación de la Convocatoria del Premio provincial Diputación por la participación social, correspondiente al año 2025.",
+   "titulo_corto": "Premio provincial por la participación social 2025",
    "organo": {
     "nivel1": "LOCAL",
     "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",

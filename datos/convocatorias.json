@@ -1,0 +1,4311 @@
+{
+ "fecha_descarga": "2026-11-27",
+ "desde": "27/11/2025",
+ "hasta": "27/11/2026",
+ "fecha_proceso": "2026-11-27",
+ "recuentos": {
+  "estatal": {
+   "total_api": 1531,
+   "candidatas": 1531,
+   "incluidas": 15
+  },
+  "andalucia": {
+   "total_api": 10533,
+   "candidatas": 433,
+   "incluidas": 13
+  },
+  "diputacion_malaga": {
+   "total_api": 41223,
+   "candidatas": 154,
+   "incluidas": 7
+  }
+ },
+ "descartes_por_motivo": {
+  "Concesión directa": 1686,
+  "Sin mención a entidades locales (metadatos ni documentos)": 340,
+  "Ámbito fuera de Málaga": 57
+ },
+ "convocatorias": [
+  {
+   "id": 1104615,
+   "numero": "903054",
+   "titulo": "Resolución de la Secretaría de Estado de Cultura por la que se convocan las ayudas, en régimen de concurrencia competitiva, para la promoción de la fotografía, correspondientes al año 2026",
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE CULTURA",
+    "nivel3": "DIRECCIÓN GENERAL DE PATRIMONIO CULTURAL Y BELLAS ARTES"
+   },
+   "ambito": "estatal",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Cultura",
+   "presupuesto_total": 1000000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-05-06",
+   "fecha_fin": "2026-06-01",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/903054",
+   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-17455",
+   "documentos": [
+    {
+     "id": 1563929,
+     "nombre": "RESOLUCION AMPLIACION PLAZO.pdf.xsig.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1561208,
+     "nombre": "06. RESOLUCIÓN DE CONCESIÓN FOTO 2026.pdf.xsig.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1447050,
+     "nombre": "Convocatoria Ayudas promoción fotografía 2026.pdf.xsig.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1447057,
+     "nombre": "PF 2026 ANEXO I y II.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 1000000,
+     "unidad": "euros",
+     "cita": "1000000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-05-06",
+     "unidad": null,
+     "cita": "2026-05-06",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-06-01",
+     "unidad": null,
+     "cita": "2026-06-01",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES - ESPAÑA",
+     "unidad": null,
+     "cita": "ES - ESPAÑA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "todo el territorio nacional",
+     "unidad": null,
+     "cita": "La gestión directa y centralizada de estas subvenciones se fundamenta, como ha venido estableciendo una consolidada jurisprudencia del Tribunal Constitucional, en la responsabilidad que asume el Estado de preservar el patrimonio cultural comœn, y en la necesidad de garantizar iguales posibilidades d",
+     "fuente": "doc:1447050:Convocatoria Ayudas promoción fotografía 2026.pdf.xsig.pdf",
+     "pagina": 2,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "No podrÆn obtener la condición de entidades beneficiarias de las ayudas convocadas por la presente Resolución ni las Entidades que integran el Sector Pœblico, entendidas en el sentido previsto en el artículo 2 de la Ley 40/2015, de 1 de octubre, de RØgimen Jurídico del Sector Pœblico, ni los consorc",
+     "fuente": "doc:1447050:Convocatoria Ayudas promoción fotografía 2026.pdf.xsig.pdf",
+     "pagina": 4,
+     "confianza": "media",
+     "regla": "mención a entidades locales como beneficiarias"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Proyectos de promoción de la fotografía.",
+     "cita": "Resolución de la Secretaría de Estado de Cultura por la que se convocan las ayudas, en régimen de concurrencia competitiva, para la promoción de la fotografía, correspondientes al año 2026",
+     "fuente": "bdns:descripcion",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 50000,
+     "unidad": "euros por proyecto de tipo A",
+     "cita": "La ayuda concedida tendrÆ como límite: - 50.000 euros para los proyectos que se enmarquen en la línea Tipo A: entidades sin Ænimo de lucro.",
+     "fuente": "doc:1447050:Convocatoria Ayudas promoción fotografía 2026.pdf.xsig.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 20000,
+     "unidad": "euros por proyecto de tipo B",
+     "cita": "- 20.000 euros para los proyectos que se enmarquen en la línea Tipo B: entidades con Ænimo de lucro.",
+     "fuente": "doc:1447050:Convocatoria Ayudas promoción fotografía 2026.pdf.xsig.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [
+    "La lectura asistida indica que puede no ser apta para entidades locales"
+   ],
+   "inclusion": "documento",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 3,
+    "descartados": 0,
+    "es_para_entidades_locales": false
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1100050,
+   "numero": "898489",
+   "titulo": "Resolución de 12 de marzo de 2026 de la Secretaría de Estado de Cultura por la que se convoca el concurso de proyectos de animación a la lectura María Moliner en municipios de menos de 50.000 habitantes, correspondiente al año 2026.",
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE CULTURA",
+    "nivel3": "DIRECCIÓN GENERAL DEL LIBRO, DEL CÓMIC Y DE LA LECTURA"
+   },
+   "ambito": "estatal",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Cultura",
+   "presupuesto_total": 1100000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-04-16",
+   "fecha_fin": "2026-05-07",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/898489",
+   "url_bases": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2010-17455",
+   "documentos": [
+    {
+     "id": 1558989,
+     "nombre": "report_RES CONC MOL26.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1434279,
+     "nombre": "report_Convocatoria María Moliner 2026.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "poblacion_max",
+     "valor": 50000,
+     "unidad": "habitantes",
+     "cita": "Resolución de 12 de marzo de 2026 de la Secretaría de Estado de Cultura por la que se convoca el concurso de proyectos de animación a la lectura María Moliner en municipios de menos de 50.000 habitantes, correspondiente al año 2026.",
+     "fuente": "bdns:descripcion",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false,
+     "sustituido": true
+    },
+    {
+     "tipo": "presupuesto_total",
+     "valor": 1100000,
+     "unidad": "euros",
+     "cita": "1100000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-04-16",
+     "unidad": null,
+     "cita": "2026-04-16",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-05-07",
+     "unidad": null,
+     "cita": "2026-05-07",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES - ESPAÑA",
+     "unidad": null,
+     "cita": "ES - ESPAÑA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 50000,
+     "unidad": "habitantes",
+     "cita": "Mediante Resolución de la Secretaría de Estado de Cultura de 12 de marzo de 2026 fue convocado el Concurso de proyectos de animación a la lectura María Moliner en municipios de menos de 50.000 habitantes, correspondiente al año 2026.",
+     "fuente": "doc:1558989:report_RES CONC MOL26.pdf",
+     "pagina": 1,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false,
+     "sustituido": true
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 50000,
+     "unidad": "habitantes",
+     "cita": "CONVOCA EL CONCURSO DE PROYECTOS DE ANIMACIÓN A LA LECTURA MARÍA MOLINER EN MUNICIPIOS DE MENOS DE 50.000 HABITANTES, CORRESPONDIENTE AL AÑO 2026.",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "pagina": 1,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false,
+     "sustituido": true
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 50000,
+     "unidad": "habitantes",
+     "cita": "En este caso, la existencia de un régimen de ayudas públicas para proyectos de animación a la lectura para municipios de menos de 50.000 habitantes se justifica por el hecho de que la lectura es una herramienta básica para el desarrollo personal y social, tal y como se recoge en el preámbulo de la L",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "pagina": 1,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false,
+     "sustituido": true
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 50000,
+     "unidad": "habitantes",
+     "cita": "En cumplimiento de ello, con fecha 21 de julio de 2020 el Ministerio de Cultura y la Federación Española de Municipios y Provincias firmaron un Convenio para la celebración de la campaña María Moliner de animación lectora en municipios de menos de 50.000 habitantes, que consiste en la organización d",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "pagina": 1,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false,
+     "sustituido": true
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 50000,
+     "unidad": "habitantes",
+     "cita": "De conformidad con lo recogido en el Plan Estratégico de Subvenciones de este Ministerio, con lo previsto en el artículo 3.2 de la anterior Orden, y en cumplimiento de lo establecido en el artículo 23.2 de la citada Ley 38/2003, de 17 de noviembre, se procede a aprobar la convocatoria del concurso d",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "pagina": 2,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false,
+     "sustituido": true
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 50000,
+     "unidad": "habitantes",
+     "cita": "Mediante la presente Resolución se convoca, para el año 2026, de conformidad con lo establecido en el artículo 23 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, el concurso de proyectos de la XXVI Campaña de animación lectora “María Moliner”, que premia a los mejores proyectos de an",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "pagina": 2,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false,
+     "sustituido": true
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 50000,
+     "unidad": "habitantes",
+     "cita": "Podrán acceder a la presente convocatoria aquellos ayuntamientos de menos de 50.000 habitantes que tengan una biblioteca pública.",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "pagina": 3,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false,
+     "sustituido": true
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 50000,
+     "unidad": "habitantes",
+     "cita": "Podrán presentar su propio proyecto también, las entidades locales menores, siempre que tengan ayuntamiento propio y que el municipio al que pertenezcan tenga menos de 50.000 habitantes.",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "pagina": 3,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false,
+     "sustituido": true
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 25000,
+     "unidad": "habitantes",
+     "cita": "Se priorizan especialmente aquellas actividades realizadas en municipios de menos de 25.000 habitantes, apoyando así las zonas con baja densidad poblacional.",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "pagina": 9,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false,
+     "sustituido": true
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 10,
+     "unidad": "puntos",
+     "cita": "Este criterio se valorará: con 10 puntos para municipios de menos de 5.000 habitantes, 7 puntos para",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 7,
+     "unidad": "puntos",
+     "cita": "Este criterio se valorará: con 10 puntos para municipios de menos de 5.000 habitantes, 7 puntos para",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 5,
+     "unidad": "puntos",
+     "cita": "municipios de entre 5.000 y 15.000 habitantes, y 5 puntos para municipios de entre 15.001 y 25.000 habitantes.",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "pagina": 10,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Animación a la lectura en bibliotecas públicas municipales.",
+     "cita": "Resolución de 12 de marzo de 2026 de la Secretaría de Estado de Cultura por la que se convoca el concurso de proyectos de animación a la lectura María Moliner en municipios de menos de 50.000 habitantes, correspondiente al año 2026.",
+     "fuente": "bdns:descripcion",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 50000,
+     "incluye_limite": false,
+     "cita": "1. Podrán acceder a la presente convocatoria aquellos ayuntamientos de menos de 50.000 habitantes que tengan una biblioteca pública. Podrán presentar su propio proyecto también, las entidades locales menores, siempre que tengan ayuntamiento propio y que el municipio al que pertenezcan tenga menos de 50.000 habitantes. Tales requisitos se deberán cumplir en la fecha en que se presente la solicitud.",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Prioridad a municipios de menos de 25.000 habitantes",
+     "cita": "Se priorizan especialmente aquellas actividades realizadas en municipios de menos de 25.000 habitantes, apoyando así las zonas con baja densidad poblacional.",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 10000,
+     "unidad": "euros por cada uno de los diez proyectos mejor puntuados",
+     "cita": "Las diez bibliotecas que hayan obtenido la mejor puntuación recibirán un premio de 10.000 euros.",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 2777.77,
+     "unidad": "euros por cada uno de los 360 proyectos siguientes, con posible incremento por remanente",
+     "cita": "Los 360 proyectos siguientes por orden de puntuación recibirán un premio por un importe individual de 2.777,77 euros.",
+     "fuente": "doc:1434279:report_Convocatoria María Moliner 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 7,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1073200,
+   "numero": "871639",
+   "titulo": "ORDEN POR LA QUE SE CONVOCAN SUBVENCIONES PARA LA FINANCIACIÓN DE PROYECTOS INNOVADORES PARA LA TRANSFORMACIÓN TERRITORIAL Y LA LUCHA CONTRA LA DESPOBLACIÓN, PROMOVIDOS POR ENTIDADES LOCALES, DURANTE EL EJERCICIO DE 2025",
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+    "nivel3": "DIRECCIÓN GENERAL DE POLÍTICAS CONTRA LA DESPOBLACIÓN"
+   },
+   "ambito": "estatal",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Otras actuaciones de carácter económico",
+   "presupuesto_total": 40000000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": null,
+   "fecha_fin": "2026-01-20",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/871639",
+   "url_bases": "https://www.boe.es/eli/es/o/2021/12/01/ted1358 modificada por https://www.boe.es/eli/es/o/2025/09/24/ted1074",
+   "documentos": [
+    {
+     "id": 1363963,
+     "nombre": "report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 40000000,
+     "unidad": "euros",
+     "cita": "40000000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-01-20",
+     "unidad": null,
+     "cita": "2026-01-20",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES - ESPAÑA",
+     "unidad": null,
+     "cita": "ES - ESPAÑA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "despoblación",
+     "unidad": null,
+     "cita": "La presente orden tiene por objeto convocar, para el ejercicio 2025, las subvenciones para la financiación de proyectos innovadores para la transformación territorial y la lucha contra la despoblación promovidos por entidades locales, que tengan estas características: a) Los proyectos deberán aporta",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 4,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "zonas rurales",
+     "unidad": null,
+     "cita": "La presente orden tiene por objeto convocar, para el ejercicio 2025, las subvenciones para la financiación de proyectos innovadores para la transformación territorial y la lucha contra la despoblación promovidos por entidades locales, que tengan estas características: a) Los proyectos deberán aporta",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 4,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "despoblación",
+     "unidad": null,
+     "cita": "b) Los proyectos deberán tener como objetivo propiciar la reactivación social y económica de zonas con problemas de despoblación, mediante la revalorización del espacio rural;",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 4,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 5000,
+     "unidad": "habitantes",
+     "cita": "Los proyectos podrán desarrollarse en: a) Municipios de menos de 5.000 habitantes.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 4,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 5000,
+     "unidad": "habitantes",
+     "cita": "b) Municipios de entre 5.000 y 20.000 habitantes, siempre que tengan una densidad de población inferior a los 100 habitantes por kilómetro cuadrado y que se prevea el desarrollo del proyecto en núcleos de población (tales como pedanías, parroquias, concejos, aldeas u otros análogos) que cuenten con ",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 4,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "densidad de población",
+     "unidad": null,
+     "cita": "b) Municipios de entre 5.000 y 20.000 habitantes, siempre que tengan una densidad de población inferior a los 100 habitantes por kilómetro cuadrado y que se prevea el desarrollo del proyecto en núcleos de población (tales como pedanías, parroquias, concejos, aldeas u otros análogos) que cuenten con ",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 4,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 15000,
+     "unidad": "habitantes",
+     "cita": "Estas áreas deberán tener, en su conjunto, menos de 15.000 habitantes siempre que todos los municipios que la componen tengan menos de 5.000 habitantes salvo uno de ellos, que podrá",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 4,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 5000,
+     "unidad": "habitantes",
+     "cita": "Estas áreas deberán tener, en su conjunto, menos de 15.000 habitantes siempre que todos los municipios que la componen tengan menos de 5.000 habitantes salvo uno de ellos, que podrá",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 4,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 5000,
+     "unidad": "habitantes",
+     "cita": "En el caso de proyectos de ámbito supramunicipal, estos deberán estar destinados a municipios de menos de 5.000 habitantes.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 5,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 30000,
+     "unidad": "habitantes",
+     "cita": "No obstante, siempre que las actuaciones principales del proyecto se dirijan y desarrollen en una pluralidad de municipios que cumplan los requisitos establecidos en las letras a), b) o c), se permitirá que determinadas actividades vinculadas a la coordinación, comunicación, formación u otras actuac",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 5,
+     "confianza": "alta",
+     "regla": "hasta",
+     "incluye_limite": true
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "Podrán ser beneficiarias, para actuaciones que se desarrollen en su ámbito territorial, las siguientes entidades: a) Las entidades locales recogidas en el artículo 3 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, con excepción de las áreas metropolitanas.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 6,
+     "confianza": "media",
+     "regla": "mención a beneficiarios"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "No podrán ser beneficiarias de las ayudas aquellas entidades solicitantes que no estén al corriente de las obligaciones tributarias y frente a la Seguridad Social o en las que concurra alguna de las restantes prohibiciones relacionadas en el artículo 13 de la Ley 38/2003, de 17 de noviembre. 3.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 7,
+     "confianza": "media",
+     "regla": "mención a beneficiarios"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "despoblación",
+     "unidad": null,
+     "cita": "Se valorará que el proyecto, sin perjuicio de que contribuya a la lucha contra la despoblación, resulte novedoso para el territorio en el que se implementa y aporte valor respecto a iniciativas ya en desarrollo. 5 10",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 19,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": null,
+     "unidad": "puntos",
+     "cita": "Se valorará que el proyecto, sin perjuicio de que contribuya a la lucha contra la despoblación, resulte novedoso para el territorio en el que se implementa y aporte valor respecto a iniciativas ya en desarrollo. 5 10",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 19,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "despoblación",
+     "unidad": null,
+     "cita": "Idoneidad del proyecto, se valorará que el proyecto pertenezca a la tipología de proyecto prioritaria. 30 2.2 Impacto del proyecto en la despoblación.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 19,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": null,
+     "unidad": "puntos",
+     "cita": "Idoneidad del proyecto, se valorará que el proyecto pertenezca a la tipología de proyecto prioritaria. 30 2.2 Impacto del proyecto en la despoblación.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 19,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "despoblación",
+     "unidad": null,
+     "cita": "b) Aquella que haya obtenido mayor puntuación en la valoración de impacto en la despoblación.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 20,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": null,
+     "unidad": "puntos",
+     "cita": "b) Aquella que haya obtenido mayor puntuación en la valoración de impacto en la despoblación.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "pagina": 20,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Proyectos innovadores de transformación territorial y lucha contra la despoblación.",
+     "cita": "ORDEN POR LA QUE SE CONVOCAN SUBVENCIONES PARA LA FINANCIACIÓN DE PROYECTOS INNOVADORES PARA LA TRANSFORMACIÓN TERRITORIAL Y LA LUCHA CONTRA LA DESPOBLACIÓN, PROMOVIDOS POR ENTIDADES LOCALES, DURANTE EL EJERCICIO DE 2025",
+     "fuente": "bdns:descripcion",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 300000,
+     "unidad": "euros para diputaciones, cabildos, consejos insulares y autonomías uniprovinciales con competencias provinciales",
+     "cita": "competencias que corresponden a las diputaciones provinciales: la ayuda concedida no podrá ser inferior a 50.000 euros ni superar el importe de 300.000 euros.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 300000,
+     "unidad": "euros para consejos comarcales, mancomunidades, consorcios y agrupaciones locales",
+     "cita": "mancomunidades de municipios, y consorcios adscritos a la Administración Local, así como agrupaciones de entidades locales que estén constituidas conforme al artículo 11.3 de la Ley 38/2003, de 17 de noviembre: la ayuda concedida no podrá ser inferior a 25.000 euros ni superar el importe de 300.000 euros.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 200000,
+     "unidad": "euros para ayuntamientos y otras entidades locales autonómicas no incluidas en el tramo anterior",
+     "cita": "c) En el caso de ayuntamientos y otras entidades locales reguladas por la normativa autonómica no comprendidas en la letra anterior: la ayuda concedida no podrá ser inferior a 25.000 euros ni superar el importe de 200.000 euros.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "cofinanciacion_min_pct",
+     "valor": 10,
+     "cita": "Las ayudas concedidas no podrán superar el 90 % del total de gasto subvencionable del proyecto para cada beneficiaria.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Actuaciones en municipios de menos de 5.000 habitantes o núcleos pequeños en municipios de 5.000 a 20.000 con densidad inferior a 100 hab./km²",
+     "cita": "Los proyectos podrán desarrollarse en: a) Municipios de menos de 5.000 habitantes. b)",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Áreas funcionales no urbanas de menos de 15.000 habitantes, con municipios de menos de 5.000 salvo posible cabecera",
+     "cita": "c) Áreas funcionales no urbanas, definidas como agrupaciones de municipios que cuenten con una estrategia territorial integrada para llevar a cabo proyectos en beneficio del área en su conjunto. Estas áreas deberán tener, en su conjunto, menos de 15.000 habitantes siempre que todos los municipios que la componen tengan menos de 5.000 habitantes salvo uno de ellos, que podrá",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Repercusión supramunicipal",
+     "cita": "Ámbito, se valorará la repercusión supramunicipal.",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 20,
+     "unidad": "puntos",
+     "detalle": "Máximo por impacto del proyecto sobre la despoblación",
+     "cita": "Se valorará que el proyecto tenga impacto en hacer más atractivos los territorios, mediante la provisión de servicios o infraestructuras deficitarios, la generación de actividad económica y potencial para la creación de empleo, empresas o emprendimiento, o la construcción de un relato positivo. 20",
+     "fuente": "doc:1363963:report_Orden_CONVOCATORIA_2025_Mod_A_FIRMA VP3.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 10,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1126715,
+   "numero": "925154",
+   "titulo": "Resolución de 15 de agosto de 2026, Mantenimiento Agrupaciónes Locales Voluntariado de  Protección Civil",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "AGENCIA DE EMERGENCIAS DE ANDALUCÍA"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Servicios Sociales y Promoción Social",
+   "presupuesto_total": 1000000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-08-20",
+   "fecha_fin": "2026-09-09",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/925154",
+   "url_bases": "https://juntadeandalucia.es/boja/2026/138/c01/1",
+   "documentos": [
+    {
+     "id": 1511032,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "Orden de 15 de julio de 2026, por la que se aprueban las bases reguladoras para la concesión de subvenciones a municipios y entidades locales autónomas de la Comunidad Autónoma de Andalucía, en régimen de concurrencia no competitiva, destinadas al manteni",
+     "fuente": "bdns:bases",
+     "pagina": null,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "presupuesto_total",
+     "valor": 1000000,
+     "unidad": "euros",
+     "cita": "1000000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-08-20",
+     "unidad": null,
+     "cita": "2026-08-20",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-09-09",
+     "unidad": null,
+     "cita": "2026-09-09",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Gastos corrientes e inventariables de mantenimiento de agrupaciones locales de Protección Civil.",
+     "cita": "Línea 1. Gastos corrientes para el mantenimiento de las agrupaciones inscritas,",
+     "fuente": "doc:1511032:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Municipios y entidades locales autónomas de Andalucía",
+     "cita": "Podrán participar en la presente convocatoria y resultar beneficiarias de esta subvención todos los municipios y entidades locales autónomas de Andalucía",
+     "fuente": "doc:1511032:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 2,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1120392,
+   "numero": "918831",
+   "titulo": "Resolución de 13 de julio de 2026 por la que se convocan  las subvenciones en régimen de concurrencia no competitiva, a municipios de la Comunidad Autónoma de Andalucía adheridos a la Red de Municipios Taurinos para promoción y fomento Tauromaquia",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE PRESIDENCIA, SANIDAD Y EMERGENCIAS"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Cultura",
+   "presupuesto_total": 195000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-07-21",
+   "fecha_fin": "2026-08-10",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/918831",
+   "url_bases": "https://juntadeandalucia.es/eboja/2024/47/BOJA24-047-00015-41496-01_00298106.pdf",
+   "documentos": [
+    {
+     "id": 1497277,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "Resolución de 13 de julio de 2026 por la que se convocan las subvenciones en régimen de concurrencia no competitiva, a municipios de la Comunidad Autónoma de Andalucía adheridos a la Red de Municipios Taurinos para promoción y fomento Tauromaquia",
+     "fuente": "bdns:descripcion",
+     "pagina": null,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "presupuesto_total",
+     "valor": 195000,
+     "unidad": "euros",
+     "cita": "195000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-07-21",
+     "unidad": null,
+     "cita": "2026-07-21",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-08-10",
+     "unidad": null,
+     "cita": "2026-08-10",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Promoción de la tauromaquia y actuaciones para acercarla a la ciudadanía y a la juventud.",
+     "cita": "Actuaciones para la promoción y fomento de la tauromaquia, consistentes en: 1.º Acercar la tauromaquia a la ciudadanía, y mostrar su diversidad cultural y artística,",
+     "fuente": "doc:1497277:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Adhesión a la Red de Municipios Taurinos de Andalucía",
+     "cita": "Las subvenciones concedidas a municipios de la Comunidad Autónoma de Andalucía adheridos a la Red de Municipios Taurinos de Andalucía para actuaciones de promoción y fomento de la tauromaquia",
+     "fuente": "doc:1497277:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "cofinanciacion_min_pct",
+     "valor": 20,
+     "cita": "Asimismo, para favorecer y facilitar el ejercicio de la actividad de fomento de la tauromaquia se han modificado los porcentajes de financiación que deben aportar los Ayuntamientos para que sea menos oneroso para éstos, pasando del cincuenta por ciento al veinte por ciento.",
+     "fuente": "doc:1497277:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 3,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1119423,
+   "numero": "917862",
+   "titulo": "Resolución de 9 de julio de 2026 de la D.G. de Participación e Inclusión Educativa, por la que se convocan los premios anuales EDUCACIUDAD, que se conceden a los municipios distinguidos por su compromiso con la educación 2026",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EDUCACIÓN"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Educación",
+   "presupuesto_total": 90000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-07-17",
+   "fecha_fin": "2026-09-30",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/917862",
+   "url_bases": "www.juntadeandalucia.es/boja",
+   "documentos": [
+    {
+     "id": 1495805,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": ", por la que se establecen las bases reguladoras de los premios anuales¬«Educaciudad» a los municipios distinguidos por su compromiso con la educación en Andalucía, y se efectúa la convocatoria para el aÑo 2011.",
+     "fuente": "bdns:bases",
+     "pagina": null,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "presupuesto_total",
+     "valor": 90000,
+     "unidad": "euros",
+     "cita": "90000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-07-17",
+     "unidad": null,
+     "cita": "2026-07-17",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-09-30",
+     "unidad": null,
+     "cita": "2026-09-30",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Premia actuaciones municipales destacadas en educación.",
+     "cita": "El objeto de la presente resolución es convocar para el año 2026 los Premios anuales Educaciudad que se conceden a los municipios distinguidos por su compromiso con la educación en Andalucía (Código de Procedimiento 5315).",
+     "fuente": "doc:1495805:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 8000,
+     "unidad": "euros por municipio premiado",
+     "cita": "Ochenta mil euros, destinados a los diez premios de ocho mil euros cada uno.",
+     "fuente": "doc:1495805:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Ámbito de competitividad andaluz",
+     "cita": "El ámbito territorial y/o funcional de competitividad está establecido para la Comunidad Autónoma Andaluza,",
+     "fuente": "doc:1495805:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 3,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1118633,
+   "numero": "917072",
+   "titulo": "Resolucion de 3 de julio de 2026, Convocatoria Formación para el empleo relacionada con  Base Logistica Ejercito de Tierra Córdoba   Línea 3 Formación profesional grado C desempeados modalidad presencial",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Fomento del Empleo",
+   "presupuesto_total": 2559633.43,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-07-10",
+   "fecha_fin": "2026-07-31",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/917072",
+   "url_bases": "https://juntadeandalucia.es/eboja/2023/214/BOJA23-214-00022-17024-01_00292019.pdf",
+   "documentos": [
+    {
+     "id": 1558774,
+     "nombre": "Corrección de errores de la Resolución de 3 de julio de 2026.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1500188,
+     "nombre": "Resolu 23 julio Amplian plazoBLET.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1500190,
+     "nombre": "Modific extracto resol 3 julio.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1491018,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 2559633.43,
+     "unidad": "euros",
+     "cita": "2559633.43",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-07-10",
+     "unidad": null,
+     "cita": "2026-07-10",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-07-31",
+     "unidad": null,
+     "cita": "2026-07-31",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "00346357 Número 224 - Jueves, 19 de noviembre de 2026 página 15131/1 Boletín Oficial de la Junta de Andalucía",
+     "fuente": "doc:1558774:Corrección de errores de la Resolución de 3 de julio de 2026.pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 50,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491018:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 15,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491018:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 20,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491018:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 5,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491018:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "b) Las entidades de formación públicas de corporaciones locales, de las recogidas en el apartado 4.a).1.º del Cuadro Resumen de las bases reguladoras, a las que se refiere el",
+     "fuente": "doc:1491018:TextoConvocatoria.pdf",
+     "pagina": 3,
+     "confianza": "media",
+     "regla": "mención a entidades locales como beneficiarias"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Formación profesional de grado C presencial vinculada a la Base Logística del Ejército de Tierra en Córdoba.",
+     "cita": "Resolucion de 3 de julio de 2026, Convocatoria Formación para el empleo relacionada con Base Logistica Ejercito de Tierra Córdoba Línea 3 Formación profesional grado C desempeados modalidad presencial",
+     "fuente": "bdns:descripcion",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Centros autorizados en Andalucía para la oferta de la línea 3",
+     "cita": "b) En la Línea 3, las entidades que cuenten con centros del Sistema de Formación Profesional autorizados en Andalucía para la oferta formativa solicitada,",
+     "fuente": "doc:1491018:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "documento",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 2,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1118627,
+   "numero": "917066",
+   "titulo": "Resolucion de 3 de julio de 2026, Convocatoria Formación para el empleo relacionada con  Base Logistica Ejercito de Tierra Córdoba   Línea 2 Formacion en el trabajo para personas trabajadoras ocupados, en modalidad prsencial",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Fomento del Empleo",
+   "presupuesto_total": 377010,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-07-10",
+   "fecha_fin": "2026-07-31",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/917066",
+   "url_bases": "https://juntadeandalucia.es/eboja/2023/214/BOJA23-214-00022-17024-01_00292019.pdf",
+   "documentos": [
+    {
+     "id": 1558772,
+     "nombre": "Corrección de errores de la Resolución de 3 de julio de 2026.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1500186,
+     "nombre": "Resolu 23 julio Amplian plazoBLET.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1500187,
+     "nombre": "Modific extracto resol 3 julio.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1491007,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 377010,
+     "unidad": "euros",
+     "cita": "377010",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-07-10",
+     "unidad": null,
+     "cita": "2026-07-10",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-07-31",
+     "unidad": null,
+     "cita": "2026-07-31",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "00346357 Número 224 - Jueves, 19 de noviembre de 2026 página 15131/1 Boletín Oficial de la Junta de Andalucía",
+     "fuente": "doc:1558772:Corrección de errores de la Resolución de 3 de julio de 2026.pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 50,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491007:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 15,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491007:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 20,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491007:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 5,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491007:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "b) Las entidades de formación públicas de corporaciones locales, de las recogidas en el apartado 4.a).1.º del Cuadro Resumen de las bases reguladoras, a las que se refiere el",
+     "fuente": "doc:1491007:TextoConvocatoria.pdf",
+     "pagina": 3,
+     "confianza": "media",
+     "regla": "mención a entidades locales como beneficiarias"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Formación presencial para personas ocupadas vinculada a la Base Logística del Ejército de Tierra en Córdoba.",
+     "cita": "Resolucion de 3 de julio de 2026, Convocatoria Formación para el empleo relacionada con Base Logistica Ejercito de Tierra Córdoba Línea 2 Formacion en el trabajo para personas trabajadoras ocupados, en modalidad prsencial",
+     "fuente": "bdns:descripcion",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Centro inscrito para la oferta solicitada en Andalucía",
+     "cita": "a) En las Líneas 1 y 2, las entidades que cuenten con centros del Sistema de Formación en el Trabajo que figuren inscritos para la oferta formativa solicitada en el Registro de Centros y Entidades de Formación Profesional para el Empleo en Andalucía,",
+     "fuente": "doc:1491007:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [
+    "La lectura asistida indica que puede no ser apta para entidades locales"
+   ],
+   "inclusion": "documento",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 2,
+    "descartados": 0,
+    "es_para_entidades_locales": false
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1118622,
+   "numero": "917061",
+   "titulo": "Resolucion de 3 de julio de 2026, Convocatoria Formación para el empleo relacionada con  Base Logistica Ejercito de Tierra Córdoba   Línea 1 Formacion en el trabajo para personas trabajadoras desempleadas, en modalidad presencial",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Fomento del Empleo",
+   "presupuesto_total": 1951620.99,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-07-10",
+   "fecha_fin": "2026-07-31",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/917061",
+   "url_bases": "https://juntadeandalucia.es/eboja/2023/214/BOJA23-214-00022-17024-01_00292019.pdf",
+   "documentos": [
+    {
+     "id": 1558771,
+     "nombre": "Corrección de errores de la Resolución de 3 de julio de 2026.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1500048,
+     "nombre": "Resolu 23 julio Amplian plazo BLET Cordobs.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1500099,
+     "nombre": "Modific extracto resol 3 julio.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1491003,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 1951620.99,
+     "unidad": "euros",
+     "cita": "1951620.99",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-07-10",
+     "unidad": null,
+     "cita": "2026-07-10",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-07-31",
+     "unidad": null,
+     "cita": "2026-07-31",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "00346357 Número 224 - Jueves, 19 de noviembre de 2026 página 15131/1 Boletín Oficial de la Junta de Andalucía",
+     "fuente": "doc:1558771:Corrección de errores de la Resolución de 3 de julio de 2026.pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 50,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491003:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 15,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491003:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 20,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491003:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 5,
+     "unidad": "puntos",
+     "cita": "De los criterios de valoración de solicitudes previstos en el apartado 12.a) del Cuadro Resumen de las bases reguladoras serán de aplicación a todas las líneas los que a continuación se relacionan: 12.a).1.a) Adecuación a los sectores y especialidades formativas prioritarias (hasta 50 puntos). 12.a)",
+     "fuente": "doc:1491003:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "b) Las entidades de formación públicas de corporaciones locales, de las recogidas en el apartado 4.a).1.º del Cuadro Resumen de las bases reguladoras, a las que se refiere el",
+     "fuente": "doc:1491003:TextoConvocatoria.pdf",
+     "pagina": 3,
+     "confianza": "media",
+     "regla": "mención a entidades locales como beneficiarias"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Formación presencial para personas desempleadas vinculada a la Base Logística del Ejército de Tierra en Córdoba.",
+     "cita": "Resolucion de 3 de julio de 2026, Convocatoria Formación para el empleo relacionada con Base Logistica Ejercito de Tierra Córdoba Línea 1 Formacion en el trabajo para personas trabajadoras desempleadas, en modalidad presencial",
+     "fuente": "bdns:descripcion",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Centro inscrito para la oferta solicitada en Andalucía",
+     "cita": "a) En las Líneas 1 y 2, las entidades que cuenten con centros del Sistema de Formación en el Trabajo que figuren inscritos para la oferta formativa solicitada en el Registro de Centros y Entidades de Formación Profesional para el Empleo en Andalucía,",
+     "fuente": "doc:1491003:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "documento",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 2,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1108808,
+   "numero": "907247",
+   "titulo": "Orden de 20 de mayo de 2026,Consejería de Inclusión Social, Juventud, Familias e Igualdad, conc.competitiva 2026, L.4: Subvenciones destinadas a Entidades Locales Andaluzas para el desarrollo de programas dirigidos a la Comunidad Gitana.",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE SERVICIOS SOCIALES, FAMILIAS E IGUALDAD"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Servicios Sociales y Promoción Social",
+   "presupuesto_total": 1020000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-05-27",
+   "fecha_fin": "2026-06-17",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/907247",
+   "url_bases": "https://juntadeandalucia.es/eboja/2021/146/BOJA21-146-00176-12425-01_00196223.pdf",
+   "documentos": [
+    {
+     "id": 1464669,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 1020000,
+     "unidad": "euros",
+     "cita": "1020000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-05-27",
+     "unidad": null,
+     "cita": "2026-05-27",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-06-17",
+     "unidad": null,
+     "cita": "2026-06-17",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "00338310 Número 99 C1 - Martes, 26 de mayo de 2026 página 7074/1 Boletín Oficial de la Junta de Andalucía",
+     "fuente": "doc:1464669:TextoConvocatoria.pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 20000,
+     "unidad": "habitantes",
+     "cita": "Se destinará una cuantía máxima de 246.150,00 euros, con la siguiente distribución funcional, imputándose el gasto exclusivamente al ejercicio presupuestario 2026, a gestionar en su totalidad desde servicios centrales: Municipios con población inferior a 20.000 habitantes Diputaciones provinciales y",
+     "fuente": "doc:1464669:TextoConvocatoria.pdf",
+     "pagina": 6,
+     "confianza": "alta",
+     "regla": "inferior a",
+     "incluye_limite": false
+    },
+    {
+     "tipo": "poblacion_min",
+     "valor": 20000,
+     "unidad": "habitantes",
+     "cita": "Se destinará una cuantía máxima de 246.150,00 euros, con la siguiente distribución funcional, imputándose el gasto exclusivamente al ejercicio presupuestario 2026, a gestionar en su totalidad desde servicios centrales: Municipios con población inferior a 20.000 habitantes Diputaciones provinciales y",
+     "fuente": "doc:1464669:TextoConvocatoria.pdf",
+     "pagina": 6,
+     "confianza": "alta",
+     "regla": "igual o superior a",
+     "incluye_limite": true
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Programas dirigidos a la comunidad gitana.",
+     "cita": "Subvenciones destinadas a Entidades Locales Andaluzas para el desarrollo de programas dirigidos a la Comunidad Gitana.",
+     "fuente": "doc:1464669:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Entidades locales andaluzas",
+     "cita": "Subvenciones destinadas a Entidades Locales Andaluzas para el desarrollo de programas dirigidos a la Comunidad Gitana.",
+     "fuente": "doc:1464669:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 2,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1105684,
+   "numero": "904123",
+   "titulo": "Resolución de 11 de mayo de 2026, de la D.G. de Ordenación y Evaluación Educativa, por la que se efectúa convocatoria pública para la concesión de subvenciones a Escuelas de Música y Danza dependientes de entidades locales para 2026",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EDUCACIÓN"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Educación",
+   "presupuesto_total": 336535,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-05-16",
+   "fecha_fin": "2026-06-15",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/904123",
+   "url_bases": "www.juntadeandalucia.es/boja",
+   "documentos": [
+    {
+     "id": 1455369,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 336535,
+     "unidad": "euros",
+     "cita": "336535",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-05-16",
+     "unidad": null,
+     "cita": "2026-05-16",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-06-15",
+     "unidad": null,
+     "cita": "2026-06-15",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "00337707 Número 92 - Viernes, 15 de mayo de 2026 página 6472/1 Boletín Oficial de la Junta de Andalucía",
+     "fuente": "doc:1455369:TextoConvocatoria.pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Subvenciona las escuelas de música y danza dependientes de entidades locales.",
+     "cita": "Convocar para el año 2026 las subvenciones a las Escuelas de Música y Danza dependientes de entidades locales.",
+     "fuente": "doc:1455369:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 1,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1099488,
+   "numero": "897927",
+   "titulo": "Resolución de 8 de abril de 2026 por la que se convoca la linea 2 de subvenciones competiitivas en materia de adicciones dirigidas a entidades locales para prevención comunitaria \"ciudades ante las drogas\"",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE SALUD Y CONSUMO"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Sanidad",
+   "presupuesto_total": 1217000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-04-21",
+   "fecha_fin": "2026-05-12",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/897927",
+   "url_bases": "https://juntadeandalucia.es/boja/2020/130/4",
+   "documentos": [
+    {
+     "id": 1438695,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 1217000,
+     "unidad": "euros",
+     "cita": "1217000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-04-21",
+     "unidad": null,
+     "cita": "2026-04-21",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-05-12",
+     "unidad": null,
+     "cita": "2026-05-12",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "00336353 Número 74 - Lunes, 20 de abril de 2026 página 5116/1 Boletín Oficial de la Junta de Andalucía",
+     "fuente": "doc:1438695:TextoConvocatoria.pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "ALMERÍA 1300020000 G/31B/ 48202 / 04 01 54.500,00 € CÁDIZ 1300020000 G/31B/ 48202 / 11 01 54.500,00 € CÓRDOBA 1300020000 G/31B/ 48202 / 14 01 54.500,00 € GRANADA 1300020000 G/31B/ 48202 / 18 01 54.500,00 € HUELVA 1300020000 G/31B/ 48202 / 21 01 54.500,00 € JAÉN 1300020000 G/31B/ 48202 / 23 01 54.500",
+     "fuente": "doc:1438695:TextoConvocatoria.pdf",
+     "pagina": 3,
+     "confianza": "media",
+     "regla": "mención a beneficiarios"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "TERRITORIAL Importe PARTIDAS PRESUPUESTARIAS Importe total CÓRDOBA 116.290,25 € 1300020000 G/31B/ 48202 / 14 01 217.600,00 €101.309,75 € 1300180000 G/31B/ 48200 / 14 S0066 GRANADA 80.635,71 € 1300020000 G/31B/ 48202 / 18 01 136.724,81 €56.089,10 € 1300180000 G/31B/ 48200 / 18 S0066 HUELVA 88.500,30 ",
+     "fuente": "doc:1438695:TextoConvocatoria.pdf",
+     "pagina": 5,
+     "confianza": "media",
+     "regla": "mención a beneficiarios"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "Número de personas previstas 0 - 25 años 26 - 50 años 51 - 65 años Más de 65 años Hombre Mujer Hombre Mujer Hombre Mujer Hombre Mujer SUMA: Hombres Mujeres TOTAL PERSONAS BENEFICIARIAS: CRITERIO 4.",
+     "fuente": "doc:1438695:TextoConvocatoria.pdf",
+     "pagina": 12,
+     "confianza": "media",
+     "regla": "mención a beneficiarios"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": null,
+     "unidad": "puntos",
+     "cita": "Número de habitantes de la población o agrupación (0-2%) Menos de 25.000 habitantes: 0,75% De 25.000 a 50.000 habitantes: 1% De 50.001 a 125.000 habitantes: 1,25% Más de 125.000 habitantes: 2% 003163/1W 8 13 ANEXO I",
+     "fuente": "doc:1438695:TextoConvocatoria.pdf",
+     "pagina": 27,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "NÚMERO DE PERSONAS PREVISTAS A LAS QUE VAN DIRIGIDAS LAS ACTUACIONES SUBVENCIONADAS (0-15 puntos) 0 - 25 años 26 - 50 años 51 - 65 años Más de 65 años Hombre Mujer Hombre Mujer Hombre Mujer Hombre Mujer SUMA: Hombres Mujeres TOTAL PERSONAS BENEFICIARIAS: CRITERIO 4.",
+     "fuente": "doc:1438695:TextoConvocatoria.pdf",
+     "pagina": 43,
+     "confianza": "media",
+     "regla": "mención a beneficiarios"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Prevención comunitaria de las adicciones mediante el programa Ciudades ante las drogas.",
+     "cita": "El objeto de las subvenciones de esta línea lo constituye el desarrollo de programas de prevención comunitaria «Ciudades ante las drogas», mediante el desarrollo de actuaciones dirigidas a toda la Comunidad, enmarcadas entre las Estrategias del Plan Andaluz sobre Drogas y Adicciones vigente.",
+     "fuente": "doc:1438695:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 1,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1098527,
+   "numero": "896966",
+   "titulo": "Resolución de 6 de abril de 2026, de la Dirección General de Comercio, por la que se convoca la X Edición de los Premios del Comercio Interior de Andalucía: ENTIDADES LOCALES",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Comercio, Turismo y Pymes",
+   "presupuesto_total": 4800,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-04-11",
+   "fecha_fin": "2026-05-10",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/896966",
+   "url_bases": "https://juntadeandalucia.es/boja/2024/106/1",
+   "documentos": [
+    {
+     "id": 1432697,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "Resolución de 6 de abril de 2026, de la Dirección General de Comercio, por la que se convoca la X Edición de los Premios del Comercio Interior de Andalucía: ENTIDADES LOCALES",
+     "fuente": "bdns:descripcion",
+     "pagina": null,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "presupuesto_total",
+     "valor": 4800,
+     "unidad": "euros",
+     "cita": "4800",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-04-11",
+     "unidad": null,
+     "cita": "2026-04-11",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-05-10",
+     "unidad": null,
+     "cita": "2026-05-10",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Premio a iniciativas de entidades locales en materia de comercio interior.",
+     "cita": "Resolución de 6 de abril de 2026, de la Dirección General de Comercio, por la que se convoca la X Edición de los Premios del Comercio Interior de Andalucía: ENTIDADES LOCALES",
+     "fuente": "bdns:descripcion",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 4800,
+     "unidad": "euros por modalidad premiada",
+     "cita": "A cada modalidad de premio se le asigna la cantidad de 4.800 euros.",
+     "fuente": "doc:1432697:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Entidades locales de Andalucía",
+     "cita": "c) Al Premio del Comercio Interior de Andalucía a las entidades locales de la Comunidad Autónoma de Andalucía: los Ayuntamientos, diputaciones provinciales, mancomunidades de municipios, Entidades Locales Autónomas, consorcios y áreas metropolitanas.",
+     "fuente": "doc:1432697:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 3,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1095453,
+   "numero": "893892",
+   "titulo": "Resolución de 18 de marzo de 2026 de la D.G. de Comercio. Convocatoria 2026 de subvenciones en rég. de conc. competitiv. a Ayuntamientos y destinadas a impulsar la mejora, modernización y promoción del comercio y la artesanía en Andalucía.",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Comercio, Turismo y Pymes",
+   "presupuesto_total": 1225000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-03-31",
+   "fecha_fin": "2026-04-30",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/893892",
+   "url_bases": "https://juntadeandalucia.es/eboja/2021/154/BOJA21-154-00030-13407-01_00197213.pdf",
+   "documentos": [
+    {
+     "id": 1426381,
+     "nombre": "Corrección de erratas Resolucion de 18 de marzo de .pdf",
+     "descargado": true
+    },
+    {
+     "id": 1425734,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "a Ayuntamientos y destinadas a impulsar la mejora, modernización y promoción del comercio y la artesanía en Andalucía.",
+     "fuente": "bdns:descripcion",
+     "pagina": null,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "presupuesto_total",
+     "valor": 1225000,
+     "unidad": "euros",
+     "cita": "1225000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-03-31",
+     "unidad": null,
+     "cita": "2026-03-31",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-04-30",
+     "unidad": null,
+     "cita": "2026-04-30",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "Según lo previsto en el artículo 4.2.d) de las bases reguladoras, no podrán ser beneficiarios de las subvenciones reguladas en la presente convocatoria, aquellos Ayuntamientos que hayan resultado beneficiarios de estas subvenciones en la convocatoria del ejercicio 2025, aprobada mediante Resolución ",
+     "fuente": "doc:1425734:TextoConvocatoria.pdf",
+     "pagina": 3,
+     "confianza": "media",
+     "regla": "mención a beneficiarios"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Modernización, digitalización y promoción del comercio local y la artesanía en Andalucía.",
+     "cita": "Resolución de 18 de marzo de 2026 de la D.G. de Comercio. Convocatoria 2026 de subvenciones en rég. de conc. competitiv. a Ayuntamientos y destinadas a impulsar la mejora, modernización y promoción del comercio y la artesanía en Andalucía.",
+     "fuente": "bdns:descripcion",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Ayuntamientos de Andalucía",
+     "cita": "Conforme a lo establecido en el artículo 4.1 de las bases reguladoras, pueden participar en esta convocatoria los Ayuntamientos de la Comunidad Autónoma de Andalucía.",
+     "fuente": "doc:1425734:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 60000,
+     "unidad": "euros por entidad",
+     "cita": "La cuantía total máxima a subvencionar por entidad no excederá en ningún caso de 60.000 €.",
+     "fuente": "doc:1425734:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "cofinanciacion_min_pct",
+     "valor": 25,
+     "cita": "Se subvencionará un porcentaje máximo del 75% del coste de las actuaciones.",
+     "fuente": "doc:1425734:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 4,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1090895,
+   "numero": "889334",
+   "titulo": "Resolución de 23 de Febrero de 2026,de la D.G.del Instituto And.de la Juventud, por la que se convocan subvenciones en rég.de conc.comp.,a Entid.Locales Andaluzas,para la realización de actuaciones en materia de juventud en el ejercicio 2026",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "INSTITUTO ANDALUZ DE LA JUVENTUD"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Servicios Sociales y Promoción Social",
+   "presupuesto_total": 569879,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-03-05",
+   "fecha_fin": "2026-03-25",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/889334",
+   "url_bases": "https://juntadeandalucia.es/boja/2021/71/BOJA21-071-00016-6291-01_00190179.pdf",
+   "documentos": [
+    {
+     "id": 1411748,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 569879,
+     "unidad": "euros",
+     "cita": "569879",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-03-05",
+     "unidad": null,
+     "cita": "2026-03-05",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-03-25",
+     "unidad": null,
+     "cita": "2026-03-25",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "00333969 Número 43 - Miércoles, 4 de marzo de 2026 página 2747/1 Boletín Oficial de la Junta de Andalucía",
+     "fuente": "doc:1411748:TextoConvocatoria.pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "Podrán ser beneficiarios de estas ayudas: a) Municipios, a través de sus respectivos Ayuntamientos o, en su caso, a través de la fórmula de gestión señalada en la letra d) de este apartado.",
+     "fuente": "doc:1411748:TextoConvocatoria.pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "mención a beneficiarios"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Actuaciones juveniles de empleo, participación, igualdad, cultura, vida saludable y sostenibilidad.",
+     "cita": "Las subvenciones a Entidades Locales Andaluzas tienen por objeto la realización de actuaciones, en materia de juventud, en algunos de los siguientes ámbitos:",
+     "fuente": "doc:1411748:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 1,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1082890,
+   "numero": "881329",
+   "titulo": "Orden de 15 de enero 2026 Consejería de Turismo y Andalucía Exterior, por la que se convoca la concesión de subvenciones, en régimen de concurrencia competitiva, dirigidas a la recuperación medioambiental y uso sostenible de las playas del litoral Andaluz",
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE TURISMO, JUSTICIA, DESREGULACIÓN Y ADMINISTRACIÓN LOCAL"
+   },
+   "ambito": "andalucia",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Comercio, Turismo y Pymes",
+   "presupuesto_total": 6064188,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-01-27",
+   "fecha_fin": "2026-03-13",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/881329",
+   "url_bases": "https://juntadeandalucia.es/eboja/2025/235/BOJA25-235-00053-16306-01_00329904.pdf",
+   "documentos": [
+    {
+     "id": 1407284,
+     "nombre": "TextoConvocatoria.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1407299,
+     "nombre": "Orden de 16 de febrero de 2026 apmpliacion plazo.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "Orden de 15 de enero 2026 Consejería de Turismo y Andalucía Exterior, por la que se convoca la concesión de subvenciones, en régimen de concurrencia competitiva, dirigidas a la recuperación medioambiental y uso sostenible de las playas del litoral Andaluz",
+     "fuente": "bdns:descripcion",
+     "pagina": null,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "presupuesto_total",
+     "valor": 6064188,
+     "unidad": "euros",
+     "cita": "6064188",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-01-27",
+     "unidad": null,
+     "cita": "2026-01-27",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-03-13",
+     "unidad": null,
+     "cita": "2026-03-13",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES61 - ANDALUCIA",
+     "unidad": null,
+     "cita": "ES61 - ANDALUCIA",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "zonas rurales",
+     "unidad": null,
+     "cita": "De conformidad con el apartado 3.a) del cuadro resumen de las bases reguladoras (en adelante, cuadro resumen), serán objeto de subvención las inversiones realizadas en zonas rurales que fomenten la competitividad de las playas de Andalucía, diversifiquen su oferta turística, contribuyan a la adaptac",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 2,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "litoral",
+     "unidad": null,
+     "cita": "De conformidad con el apartado 3.a) del cuadro resumen de las bases reguladoras (en adelante, cuadro resumen), serán objeto de subvención las inversiones realizadas en zonas rurales que fomenten la competitividad de las playas de Andalucía, diversifiquen su oferta turística, contribuyan a la adaptac",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 2,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "costa",
+     "unidad": null,
+     "cita": "De conformidad con el apartado 3.a) del cuadro resumen de las bases reguladoras (en adelante, cuadro resumen), serán objeto de subvención las inversiones realizadas en zonas rurales que fomenten la competitividad de las playas de Andalucía, diversifiquen su oferta turística, contribuyan a la adaptac",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 2,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "litoral",
+     "unidad": null,
+     "cita": "b) Accesibilidad a playas del litoral: Acondicionamiento de infraestructuras y adquisición de bienes muebles (sillas anfibias, pasarelas, elementos de orientación) para la mejora de la accesibilidad cognitiva y física.",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 2,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "litoral",
+     "unidad": null,
+     "cita": "c) Seguridad: Adquisición de bienes muebles (torres de vigilancia, puestos de socorro, señalización) y sistemas de alerta o comunicación para la seguridad del litoral.",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 2,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "litoral",
+     "unidad": null,
+     "cita": "f) Eficiencia energética: Mejoras en infraestructuras turísticas del litoral.",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 2,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "litoral",
+     "unidad": null,
+     "cita": "Podrán solicitar las subvenciones objeto de la presente convocatoria los Municipios y Entidades Locales Autónomas (ELAs) del litoral andaluz que cumplan los siguientes",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 3,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "poblacion_min",
+     "valor": 100000,
+     "unidad": "habitantes",
+     "cita": "d) Disponer de los fondos propios necesarios para la cofinanciación de la actividad en los porcentajes establecidos en el apartado 8.a) del cuadro resumen, en función de la población del municipio (30% para municipios de más de 100.000 habitantes; 15% para municipios entre 20.001 y 100.000 habitante",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 3,
+     "confianza": "alta",
+     "regla": "más de",
+     "incluye_limite": false
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 20000,
+     "unidad": "habitantes",
+     "cita": "y sin exigencia de aportación para municipios de hasta 20.000 habitantes).",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 3,
+     "confianza": "alta",
+     "regla": "hasta",
+     "incluye_limite": true
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "litoral",
+     "unidad": null,
+     "cita": "VALORACIÓN EN FUNCIÓN DE LA LOCALIZACIÓN DEL PROYECTO Y DE LAS CARACTERÍSTICAS DEL SOLICITANTE (MÁX.12 P.) A) En función de la cantidad total recibida por la entidad local a través la/s subvención/es concedida/s a a través de las diferentes convocatorias efectuadas en base a las ayudas previstas en ",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "palabra clave territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 4,
+     "unidad": "puntos",
+     "cita": "VALORACIÓN EN FUNCIÓN DE LA LOCALIZACIÓN DEL PROYECTO Y DE LAS CARACTERÍSTICAS DEL SOLICITANTE (MÁX.12 P.) A) En función de la cantidad total recibida por la entidad local a través la/s subvención/es concedida/s a a través de las diferentes convocatorias efectuadas en base a las ayudas previstas en ",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 3.5,
+     "unidad": "puntos",
+     "cita": "VALORACIÓN EN FUNCIÓN DE LA LOCALIZACIÓN DEL PROYECTO Y DE LAS CARACTERÍSTICAS DEL SOLICITANTE (MÁX.12 P.) A) En función de la cantidad total recibida por la entidad local a través la/s subvención/es concedida/s a a través de las diferentes convocatorias efectuadas en base a las ayudas previstas en ",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 3,
+     "unidad": "puntos",
+     "cita": "B) En función del número de habitantes del municipio o ELA donde se va a realizar la actividad: Si el término municipal cuenta con menos de de 2.000 habitantes. 3 puntos Si el término municipal cuenta entre 2.000 y 5.000 habitantes. 2,5 puntos.",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 2.5,
+     "unidad": "puntos",
+     "cita": "B) En función del número de habitantes del municipio o ELA donde se va a realizar la actividad: Si el término municipal cuenta con menos de de 2.000 habitantes. 3 puntos Si el término municipal cuenta entre 2.000 y 5.000 habitantes. 2,5 puntos.",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 2,
+     "unidad": "puntos",
+     "cita": "Si el término municipal cuenta entre 5.001 y 10.000 habitantes. 2 puntos.",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": null,
+     "unidad": "puntos",
+     "cita": "Si el término municipal cuenta entre 10.001 y 25.000 habitantes. 1 punto.",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 0,
+     "unidad": "puntos",
+     "cita": "Si el término municipal cuenta con más de 25.000 habitantes: 0 puntos.",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "Podrán solicitar las subvenciones objeto de la presente convocatoria los Municipios y Entidades Locales Autónomas (ELAs) del litoral andaluz que cumplan los siguientes",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "pagina": 3,
+     "confianza": "media",
+     "regla": "mención a entidades locales como beneficiarias"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Recuperación ambiental y uso sostenible de playas del litoral andaluz.",
+     "cita": "Orden de 15 de enero 2026 Consejería de Turismo y Andalucía Exterior, por la que se convoca la concesión de subvenciones, en régimen de concurrencia competitiva, dirigidas a la recuperación medioambiental y uso sostenible de las playas del litoral Andaluz",
+     "fuente": "bdns:descripcion",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Litoral andaluz y actuación rural cuando el municipio es densamente poblado",
+     "cita": "En el caso de los municipios clasificados como densamente poblados según el apartado anterior, la actuación deberá realizarse necesariamente en una zona rural.",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 500000,
+     "unidad": "euros por entidad beneficiaria",
+     "cita": "La cuantía de la subvención solicitada no podrá ser, en ningún caso, superior a 500.000,00 euros por entidad beneficiaria, conforme a lo establecido en el apartado 5.a) del cuadro resumen.",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "cofinanciacion_min_pct",
+     "valor": 15,
+     "detalle": "Municipios de 20.001 a 100.000 habitantes",
+     "cita": "15% para municipios entre 20.001 y 100.000 habitantes;",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "cofinanciacion_min_pct",
+     "valor": 30,
+     "detalle": "Municipios de más de 100.000 habitantes",
+     "cita": "30% para municipios de más de 100.000 habitantes;",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 1,
+     "unidad": "puntos",
+     "detalle": "Municipios o ELA de entre 10.001 y 25.000 habitantes",
+     "cita": "entre 10.001 y 25.000 habitantes. 1 punto.",
+     "fuente": "doc:1407284:TextoConvocatoria.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "documento",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 10,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1143888,
+   "numero": "942327",
+   "titulo": "Acuerdo de Junta de Gobierno de 11 de noviembre de 2026, punto 4.1.1., de aprobación de la Convocatoria para la concesión del VII Premio de Emprendimiento Social, La Noria, de la Diputación de Málaga.",
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "ambito": "diputacion_malaga",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Servicios Sociales y Promoción Social",
+   "presupuesto_total": 10000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-11-21",
+   "fecha_fin": "2026-12-22",
+   "estado": "abierta",
+   "abierto_bdns": false,
+   "dias_restantes": 25,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942327",
+   "url_bases": "https://www.bopmalaga.es/edicto.php?edicto=20240430-01616-2024-00",
+   "documentos": [
+    {
+     "id": 1556271,
+     "nombre": "20261111 Convocatoria VII PREMIO EMPRENDIMIENTO SOCIAL, LA NORIA .pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 10000,
+     "unidad": "euros",
+     "cita": "10000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-11-21",
+     "unidad": null,
+     "cita": "2026-11-21",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-12-22",
+     "unidad": null,
+     "cita": "2026-12-22",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES617 - Málaga",
+     "unidad": null,
+     "cita": "ES617 - Málaga",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "provincia de Málaga",
+     "unidad": null,
+     "cita": "Anexo V.8, y, por el que se aprueban las Bases Reguladoras para la concesión del VII Premio de Emprendimiento Social La Noria, de la Diputación de Málaga, competencias y funciones en materia de Innovación Social que están siendo asumidas por la Diputación Provincial de Málaga, así como las disposici",
+     "fuente": "doc:1556271:20261111 Convocatoria VII PREMIO EMPRENDIMIENTO SOCIAL, LA NORIA .pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "del Decreto Ley 7/2014, de 20 de mayo de la Consej Relaciones Institucionales de la Junta de Andalucía, y le es de aplicación en materia de competencias lo previsto en el Artículo 7.4 de la Ley 7/1985, de Bases del Régimen Local, en su nueva redacción dada por la Ley 27/2013 la Administración Local,",
+     "fuente": "doc:1556271:20261111 Convocatoria VII PREMIO EMPRENDIMIENTO SOCIAL, LA NORIA .pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Premia el emprendimiento empresarial de alto impacto social.",
+     "cita": "dirigido a personas físicas o jurídicas con una actividad empresarial de alto impacto social y que tengan, y/o puedan tener réplica en la provincia de Málaga,",
+     "fuente": "doc:1556271:20261111 Convocatoria VII PREMIO EMPRENDIMIENTO SOCIAL, LA NORIA .pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Actividad existente o replicable en la provincia de Málaga",
+     "cita": "dirigido a personas físicas o jurídicas con una actividad empresarial de alto impacto social y que tengan, y/o puedan tener réplica en la provincia de Málaga,",
+     "fuente": "doc:1556271:20261111 Convocatoria VII PREMIO EMPRENDIMIENTO SOCIAL, LA NORIA .pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 5000,
+     "unidad": "euros para la candidatura de mayor valoración",
+     "cita": "cinco mil euros (5.000€) se concederán a la candidatura que obtenga la mayor valoración del jurado,",
+     "fuente": "doc:1556271:20261111 Convocatoria VII PREMIO EMPRENDIMIENTO SOCIAL, LA NORIA .pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 3000,
+     "unidad": "euros para la segunda candidatura",
+     "cita": "tres mil euros (3.000€) a la candidatura que le siga en valoración",
+     "fuente": "doc:1556271:20261111 Convocatoria VII PREMIO EMPRENDIMIENTO SOCIAL, LA NORIA .pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 2000,
+     "unidad": "euros para la tercera candidatura",
+     "cita": "un tercer premio de dos mil euros (2.000€) que será concedido a la candidatura siguiente por orden en valoración.",
+     "fuente": "doc:1556271:20261111 Convocatoria VII PREMIO EMPRENDIMIENTO SOCIAL, LA NORIA .pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [
+    "La lectura asistida indica que puede no ser apta para entidades locales"
+   ],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 5,
+    "descartados": 0,
+    "es_para_entidades_locales": false
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1108650,
+   "numero": "907089",
+   "titulo": "Acuerdo de Junta de Gobierno de 6 de mayo de 2026, punto 4.4.1., de aprobación de la Convocatoria del Premio Provincial de Solidaridad Internacional y Derechos Humanos correspondiente al año 2026.",
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "ambito": "diputacion_malaga",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Cooperación internacional para el desarrollo y cultural",
+   "presupuesto_total": 10000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-05-28",
+   "fecha_fin": "2026-06-17",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/907089",
+   "url_bases": "https://www.bopmalaga.es/edicto.php?edicto=20240430-01616-2024-00",
+   "documentos": [
+    {
+     "id": 1459211,
+     "nombre": "20260506 Convocatoria PREMIO PROVINCIAL DE SOLIDARIDAD INT Y DCHOS HUMANOS 2026.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 10000,
+     "unidad": "euros",
+     "cita": "10000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-05-28",
+     "unidad": null,
+     "cita": "2026-05-28",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-06-17",
+     "unidad": null,
+     "cita": "2026-06-17",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES617 - Málaga",
+     "unidad": null,
+     "cita": "ES617 - Málaga",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "provincia de Málaga",
+     "unidad": null,
+     "cita": "La concesión del presente premio, que se realizará mediante el régimen de concurrencia competitiva, tiene como objeto distinguir y reconocer a aquellas personas y organizaciones, relacionadas con la provincia de Málaga, que, a nivel individual o colectivo hayan contribuido de forma relevante a la pr",
+     "fuente": "doc:1459211:20260506 Convocatoria PREMIO PROVINCIAL DE SOLIDARIDAD INT Y DCHOS HUMANOS 2026.pdf",
+     "pagina": 2,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "La entidad que represento no se encuentra incursa en ninguno de los supuestos contemplados en el artículo 13.2 de la Ley de la Ley 12/2007, de 26 de noviembre, para la Promoción de la Igualdad de Género en Andalucía.",
+     "fuente": "doc:1459211:20260506 Convocatoria PREMIO PROVINCIAL DE SOLIDARIDAD INT Y DCHOS HUMANOS 2026.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Premia contribuciones destacadas a la solidaridad internacional y los derechos humanos.",
+     "cita": "Acuerdo de Junta de Gobierno de 6 de mayo de 2026, punto 4.4.1., de aprobación de la Convocatoria del Premio Provincial de Solidaridad Internacional y Derechos Humanos correspondiente al año 2026.",
+     "fuente": "bdns:descripcion",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Vinculación con la provincia de Málaga",
+     "cita": "distinguir y reconocer a aquellas personas y organizaciones, relacionadas con la provincia de Málaga,",
+     "fuente": "doc:1459211:20260506 Convocatoria PREMIO PROVINCIAL DE SOLIDARIDAD INT Y DCHOS HUMANOS 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 10000,
+     "unidad": "euros por premio",
+     "cita": "El premio consistirá en una dotación, en metálico, de diez mil euros (10.000,00€) y en un distintivo del mismo.",
+     "fuente": "doc:1459211:20260506 Convocatoria PREMIO PROVINCIAL DE SOLIDARIDAD INT Y DCHOS HUMANOS 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [
+    "La lectura asistida indica que puede no ser apta para entidades locales"
+   ],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 3,
+    "descartados": 0,
+    "es_para_entidades_locales": false
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1105008,
+   "numero": "903447",
+   "titulo": "Acuerdo de Junta de Gobierno de 29 de abril de 2026, punto 4.4.1., de aprobación de la Convocatoria de subvenciones a entidades del Tercer Sector de Acción Social para la ejecución de proyectos de atención a la ciudadanía, ejercicio 2026.",
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "ambito": "diputacion_malaga",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Servicios Sociales y Promoción Social",
+   "presupuesto_total": 996600,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-05-19",
+   "fecha_fin": "2026-06-02",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/903447",
+   "url_bases": "https://www.bopmalaga.es/edicto.php?edicto=20250711-02700-2025-01",
+   "documentos": [
+    {
+     "id": 1448399,
+     "nombre": "20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "ambito_territorial",
+     "valor": "provincia de Málaga",
+     "unidad": null,
+     "cita": "Bases reguladoras para la concesión de subvenciones, en régimen de concurrencia competitiva, a entidades del tercer sector de acción social para la ejecución de proyectos de atención a la ciudadanía en la provincia de Málaga.",
+     "fuente": "bdns:bases",
+     "pagina": null,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "presupuesto_total",
+     "valor": 996600,
+     "unidad": "euros",
+     "cita": "996600",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-05-19",
+     "unidad": null,
+     "cita": "2026-05-19",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-06-02",
+     "unidad": null,
+     "cita": "2026-06-02",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES617 - Málaga",
+     "unidad": null,
+     "cita": "ES617 - Málaga",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 20000,
+     "unidad": "habitantes",
+     "cita": "La convocatoria actual tiene por finalidad, a través de las diferentes líneas objeto de subvención definidas en el apartado 2 del presente artículo, potenciar proyectos y/o actuaciones de acción social que vayan destinados a mejorar la calidad de vida de la población en los municipios de menos de 20",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "pagina": 3,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 20000,
+     "unidad": "habitantes",
+     "cita": "b) Disponer de domicilio social, sede o delegación activa en la provincia de Málaga y desarrollar acciones para municipios de menos de 20 000 habitantes.",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "pagina": 3,
+     "confianza": "alta",
+     "regla": "menos de",
+     "incluye_limite": false
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "c) Haber sido condenadas por alentar o tolerar prácticas laborales consideradas discriminatorias por la legislación vigente, durante un plazo de cinco años desde la fecha de la condena por sentencia firme, conforme al artículo 13.2 de la Ley 12/2007, de 26 de noviembre, para la promoción de la igual",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "pagina": 4,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": null,
+     "unidad": "puntos",
+     "cita": "En cuanto a la procedencia geográfica de la población diana, se valorará especialmente el porcentaje de población atendida de municipios menores de 20 000 habitantes respecto al total de beneficiarios del proyecto. 15 Hash: 0c7c7c529aa65d2779374b028303ded9ebcc3ef78ebde68a22a1c4da5093ef7736e057e8cb11",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "pagina": 7,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": null,
+     "unidad": "puntos",
+     "cita": "Subcriterios para determinar el impacto potencial del proyecto Puntuación máxima Impacto territorial: Se valorará la realización de actuaciones estables, eficientes y/o con continuidad en municipios menores de 20 000 habitantes, de acuerdo a la siguiente tabla:",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "pagina": 8,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": null,
+     "unidad": "puntos",
+     "cita": "Por cada municipio de: puntos menos de 2000 habitantes hasta 4 de 2001 a 5000 habitantes hasta 3 de 5001 a 10 000 habitantes hasta 2 de 10 001 a 20 000 habitantes hasta 1",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "pagina": 8,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": null,
+     "unidad": "puntos",
+     "cita": "En caso de que la entidad tenga su sede principal o delegación activa en un municipio menor de 20 000 habitantes, y aún realizando las actuaciones únicamente en éste, se le otorgará directamente la máxima puntuación en el subcriterio de impacto territorial. 17 Impacto en el voluntariado: se valorará",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "pagina": 8,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": null,
+     "unidad": "puntos",
+     "cita": "En cuanto a la procedencia geográfica de la población diana, se valorará especialmente el porcentaje de población atendida de municipios menores de 20 000 habitantes respecto al total de beneficiarios del proyecto.",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": null,
+     "unidad": "puntos",
+     "cita": "Inversión en municipio de: puntos menos de 20 000 habitantes 10 Mayores de 20 000 habitantes que desarrollen actuaciones que benefician o mejoren la calidad de vida de la población de municipios menores de 20 000 habitantes. 5",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "pagina": 9,
+     "confianza": "media",
+     "regla": "valoración territorial"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "*2 No indicar entidades territoriales de ámbito inferior ni superior al municipio.",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "pagina": 36,
+     "confianza": "media",
+     "regla": "mención a entidades locales como beneficiarias"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Intervención social, obras, equipamiento y vehículos para entidades del Tercer Sector.",
+     "cita": "A) Desarrollo de proyectos de intervención social vinculados con el programa social de la entidad. 20 000,00 € B) Inversión en materia de obras, equipamiento y vehículos para el cumplimiento de los fines sociales de la entidad. B2 Equipamiento. 18 000,00 € B3 Adquisición y/o adaptación de vehículos de transporte. 40 000,00 €",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Sede o delegación en Málaga y actuaciones en municipios de menos de 20.000 habitantes",
+     "cita": "b) Disponer de domicilio social, sede o delegación activa en la provincia de Málaga y desarrollar acciones para municipios de menos de 20 000 habitantes.",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 20000,
+     "unidad": "euros para proyectos de intervención social de la línea A",
+     "cita": "A) Desarrollo de proyectos de intervención social vinculados con el programa social de la entidad. 20 000,00 €",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 18000,
+     "unidad": "euros para equipamiento B2",
+     "cita": "B2 Equipamiento. 18 000,00 €",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 40000,
+     "unidad": "euros para adquisición o adaptación de vehículos B3",
+     "cita": "B3 Adquisición y/o adaptación de vehículos de transporte. 40 000,00 €",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 4,
+     "unidad": "puntos",
+     "detalle": "Hasta 4 puntos por municipio menos de 2000 habitantes",
+     "cita": "menos de 2000 habitantes hasta 4",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 3,
+     "unidad": "puntos",
+     "detalle": "Hasta 3 puntos por municipio de 2001 a 5000 habitantes",
+     "cita": "de 2001 a 5000 habitantes hasta 3",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 2,
+     "unidad": "puntos",
+     "detalle": "Hasta 2 puntos por municipio de 5001 a 10 000 habitantes",
+     "cita": "de 5001 a 10 000 habitantes hasta 2",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "puntuacion_territorial",
+     "valor": 1,
+     "unidad": "puntos",
+     "detalle": "Hasta 1 puntos por municipio de 10 001 a 20 000 habitantes",
+     "cita": "de 10 001 a 20 000 habitantes hasta 1",
+     "fuente": "doc:1448399:20260429 Aprobación Convocatoria Tercer Sector 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [
+    "La lectura asistida indica que puede no ser apta para entidades locales"
+   ],
+   "inclusion": "documento",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 9,
+    "descartados": 0,
+    "es_para_entidades_locales": false
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1099564,
+   "numero": "898003",
+   "titulo": "Acuerdo de Junta de Gobierno de 8 de abril  de 2026, punto 1.3.1., referente a Aprobación de la convocatoria para la concesión de las líneas 1 y 2 de subvenciones en régimen de concurrencia no competitiva \"Málaga Compite\", anualidad 2026.",
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "ambito": "diputacion_malaga",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Otras actuaciones de carácter económico",
+   "presupuesto_total": 352000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-04-18",
+   "fecha_fin": "2026-05-04",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/898003",
+   "url_bases": "https://www.bopmalaga.es/edicto.php?edicto=20250827-03341-2025-01",
+   "documentos": [
+    {
+     "id": 1508659,
+     "nombre": "20260730 Declaración crédito disponible MÁLAGA COMPITE.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1432692,
+     "nombre": "ANEXO I Línea 2.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1432691,
+     "nombre": "ANEXO I Línea 1.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1432694,
+     "nombre": "ANEXO 2.Transporte_Alojamiento.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1432695,
+     "nombre": "ANEXO 3 Justificación.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1432618,
+     "nombre": "20260408 Convocatoria concesión líneas 1 y 2 MÁLAGA COMPITE.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 352000,
+     "unidad": "euros",
+     "cita": "352000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-04-18",
+     "unidad": null,
+     "cita": "2026-04-18",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-05-04",
+     "unidad": null,
+     "cita": "2026-05-04",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES617 - Málaga",
+     "unidad": null,
+     "cita": "ES617 - Málaga",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "provincia de Málaga",
+     "unidad": null,
+     "cita": "Considerando que por acuerdo de la Junta de Gobierno de la Diputación Provincial de Málaga de fecha 8 de abril de 2026 al punto 1.3.1, se aprueba la correspondiente Convocatoria de las líneas 1 y 2 de subvenciones en régimen de concurrencia no competitiva “Málaga Compite”, destinadas a entidades dep",
+     "fuente": "doc:1508659:20260730 Declaración crédito disponible MÁLAGA COMPITE.pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "Diputación Provincial de Málaga al convenio de colaboración entre la Administración General del Estado (MINHAP) y la Comunidad Autónoma de Andalucía para la prestación mutua de soluciones básicas de Administración Electrónica de fecha 11 de mayo de 2016: https://sede.malaga.es/normativa/ae_convenio_",
+     "fuente": "doc:1508659:20260730 Declaración crédito disponible MÁLAGA COMPITE.pdf",
+     "pagina": 3,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "beneficiarios",
+     "valor": null,
+     "unidad": null,
+     "cita": "Podrán ser beneficiarios de esta convocatoria las siguientes entidades deportivas: clubes deportivos, secciones deportivas, sociedades anónimas deportivas y asociaciones deportivas de la provincia de Málaga que a fecha de publicación de esta convocatoria cumplan con los siguientes requisitos en las ",
+     "fuente": "doc:1432618:20260408 Convocatoria concesión líneas 1 y 2 MÁLAGA COMPITE.pdf",
+     "pagina": 2,
+     "confianza": "media",
+     "regla": "mención a beneficiarios"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Apoyo a entidades deportivas que compiten en categoría máxima o submáxima.",
+     "cita": "Acuerdo de Junta de Gobierno de 8 de abril de 2026, punto 1.3.1., referente a Aprobación de la convocatoria para la concesión de las líneas 1 y 2 de subvenciones en régimen de concurrencia no competitiva \"Málaga Compite\", anualidad 2026.",
+     "fuente": "bdns:descripcion",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Entidades deportivas de la provincia de Málaga",
+     "cita": "Podrán ser beneficiarios de esta convocatoria las siguientes entidades deportivas: clubes deportivos, secciones deportivas, sociedades anónimas deportivas y asociaciones deportivas de la provincia de Málaga",
+     "fuente": "doc:1432618:20260408 Convocatoria concesión líneas 1 y 2 MÁLAGA COMPITE.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 9000,
+     "unidad": "euros para un equipo en categoría máxima",
+     "cita": "a) En caso de tener un solo equipo en categoría máxima: la cuantía máxima a conceder no podrá ser superior a nueve mil euros (9.000,00 €).",
+     "fuente": "doc:1432618:20260408 Convocatoria concesión líneas 1 y 2 MÁLAGA COMPITE.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 18000,
+     "unidad": "euros para varios equipos en categoría máxima",
+     "cita": "b) En caso de tener más de un equipo en categoría máxima: la cuantía máxima a conceder no podrá ser superior a dieciocho mil euros (18.000,00 €).",
+     "fuente": "doc:1432618:20260408 Convocatoria concesión líneas 1 y 2 MÁLAGA COMPITE.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 6000,
+     "unidad": "euros para un equipo en categoría submáxima",
+     "cita": "a) En caso de tener un solo equipo en categoría submáxima: la cuantía máxima a conceder no podrá ser superior a seis mil euros (6.000,00 €).",
+     "fuente": "doc:1432618:20260408 Convocatoria concesión líneas 1 y 2 MÁLAGA COMPITE.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 12000,
+     "unidad": "euros para varios equipos en categoría submáxima",
+     "cita": "b) En caso de tener más de un equipo en categoría submáxima: la cuantía máxima a conceder no podrá ser superior a doce mil euros (12.000,00 €).",
+     "fuente": "doc:1432618:20260408 Convocatoria concesión líneas 1 y 2 MÁLAGA COMPITE.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 15000,
+     "unidad": "euros para un equipo en cada línea",
+     "cita": "2. En caso de presentar solicitudes de ambas líneas, máxima y submáxima, solo se podrá solicitar subvención por un único equipo en cada línea, en ese caso la cuantía máxima a conceder seria de 15.000 €.",
+     "fuente": "doc:1432618:20260408 Convocatoria concesión líneas 1 y 2 MÁLAGA COMPITE.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [
+    "La lectura asistida indica que puede no ser apta para entidades locales"
+   ],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 7,
+    "descartados": 0,
+    "es_para_entidades_locales": false
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1092860,
+   "numero": "891299",
+   "titulo": "Resolución de Presidencia 2026/1473 de 3 de marzo, referente a aprobación de la Convocatoria de concesión de subvenciones en materia de igualdad de género, anualidad 2026.",
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "ambito": "diputacion_malaga",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Servicios Sociales y Promoción Social",
+   "presupuesto_total": 350000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-03-14",
+   "fecha_fin": "2026-04-07",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/891299",
+   "url_bases": "https://www.bopmalaga.es/edicto.php?edicto=20240430-01616-2024-00",
+   "documentos": [
+    {
+     "id": 1412810,
+     "nombre": "20250303 Resolución aprobación Convocatoria IGUALDAD 2026.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1412815,
+     "nombre": "Anexo de Subsanación Línea A y B.pdf",
+     "descargado": true
+    },
+    {
+     "id": 1412814,
+     "nombre": "Anexos Convocatoria de Subvenciones de Igualdad 2026.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 350000,
+     "unidad": "euros",
+     "cita": "350000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-03-14",
+     "unidad": null,
+     "cita": "2026-03-14",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-04-07",
+     "unidad": null,
+     "cita": "2026-04-07",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES617 - Málaga",
+     "unidad": null,
+     "cita": "ES617 - Málaga",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "provincia de Málaga",
+     "unidad": null,
+     "cita": "Con el fin de alcanzar los objetivos, metas y resultados programados con la convocatoria y así evitar un perjuicio a los Ayuntamientos y Asociaciones y Federaciones de Mujeres destinatarios de estas ayudas, para promover la Igualdad de Género en la Provincia de Málaga y, en última instancia, a la ci",
+     "fuente": "doc:1412810:20250303 Resolución aprobación Convocatoria IGUALDAD 2026.pdf",
+     "pagina": 2,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "La Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía, sobre el papel que deben desempeñar los poderes públicos, y en concreto su Art. 54 relativo a la participación social donde se considera que las Administraciones Públicas de Andalucía impulsarán medidas para",
+     "fuente": "doc:1412810:20250303 Resolución aprobación Convocatoria IGUALDAD 2026.pdf",
+     "pagina": 3,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 20000,
+     "unidad": "habitantes",
+     "cita": "Para la realización de los proyectos establecidos en la línea A, y dirigido a las entidades anteriormente expuestas se requerirá que el proyecto a realizar tenga repercusión en al menos un municipio de la provincia de población inferior a 20000 habitantes, siendo requisito para su admisión.",
+     "fuente": "doc:1412810:20250303 Resolución aprobación Convocatoria IGUALDAD 2026.pdf",
+     "pagina": 40,
+     "confianza": "alta",
+     "regla": "inferior a",
+     "incluye_limite": false,
+     "sustituido": true
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Proyectos que fomenten la igualdad de género y la integren en las políticas públicas municipales.",
+     "cita": "dirigidas a las Asociaciones de Mujeres y Federaciones de Asociaciones de Mujeres, que tengan su sede social en la provincia de Málaga y vayan a desarrollar sus proyectos en los municipios menores de 20000 habitantes; y a los Ayuntamientos menores de 20000 habitantes de la provincia de Málaga, que integren la Igualdad de Género en sus políticas públicas,",
+     "fuente": "doc:1412810:20250303 Resolución aprobación Convocatoria IGUALDAD 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "poblacion_max",
+     "valor": 20000,
+     "incluye_limite": false,
+     "cita": "B) Subvenciones dirigidas a los Ayuntamientos menores de 20000 habitantes de la provincia de Málaga, que integren la Igualdad de Género en sus políticas públicas.",
+     "fuente": "doc:1412810:20250303 Resolución aprobación Convocatoria IGUALDAD 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Municipios de la provincia de Málaga",
+     "cita": "a los Ayuntamientos menores de 20000 habitantes de la provincia de Málaga, que integren la Igualdad de Género en sus políticas públicas,",
+     "fuente": "doc:1412810:20250303 Resolución aprobación Convocatoria IGUALDAD 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 8000,
+     "unidad": "euros por proyecto",
+     "cita": "cada entidad podrá presentar sólo un proyecto cuyo importe máximo a subvencionar no podrá exceder de 8000 euros.",
+     "fuente": "doc:1412810:20250303 Resolución aprobación Convocatoria IGUALDAD 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 4,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1090588,
+   "numero": "889027",
+   "titulo": "Acuerdo de Junta de Gobierno de 4 de febrero de 2026 de Aprobación de la Convocatoria para la concesión de los IX Premios Málaga Viva, de lucha contra el cambio climático 2026.",
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "ambito": "diputacion_malaga",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Investigación, desarrollo e innovación",
+   "presupuesto_total": 12000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2026-03-03",
+   "fecha_fin": "2026-04-04",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/889027",
+   "url_bases": "https://www.bopmalaga.es/edicto.php?edicto=20240430-01616-2024-00",
+   "documentos": [
+    {
+     "id": 1406843,
+     "nombre": "20260204 Aprobación de la Convocatoria de los IX Premios Malaga Viva 2026.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 12000,
+     "unidad": "euros",
+     "cita": "12000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-03-03",
+     "unidad": null,
+     "cita": "2026-03-03",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2026-04-04",
+     "unidad": null,
+     "cita": "2026-04-04",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES617 - Málaga",
+     "unidad": null,
+     "cita": "ES617 - Málaga",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "provincia de Málaga",
+     "unidad": null,
+     "cita": "“Considerando que entre los fines de esta Delegación de Delegación gestora) de la Diputación provincial de Málaga, se encuentran la promoción y sensibilización ambiental así como la contribución al Medio ambiente y concretamente en la lucha contra el Cambio climático, funciones atribuidas por la nor",
+     "fuente": "doc:1406843:20260204 Aprobación de la Convocatoria de los IX Premios Malaga Viva 2026.pdf",
+     "pagina": 1,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": " Excepción (candidaturas de los Centros educativos públicos de la Junta de Andalucía): Las candidaturas deberán ser formuladas y presentadas por Director/a del centro educativo autor de la buena práctica, trabajo o actuación, utilizando su certificado digital de persona física, habida cuenta de la ",
+     "fuente": "doc:1406843:20260204 Aprobación de la Convocatoria de los IX Premios Malaga Viva 2026.pdf",
+     "pagina": 5,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Premia buenas prácticas locales de lucha contra el cambio climático.",
+     "cita": "1. “CLIMA” Buenas prácticas locales, que reconocerá las buenas prácticas en materia de lucha contra el cambio climático a municipios y ELAs, mancomunidades y/o grupos de desarrollo rural (GDR) de la provincia de Málaga.",
+     "fuente": "doc:1406843:20260204 Aprobación de la Convocatoria de los IX Premios Malaga Viva 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Provincia de Málaga para la modalidad CLIMA",
+     "cita": "1. “CLIMA” Buenas prácticas locales, que reconocerá las buenas prácticas en materia de lucha contra el cambio climático a municipios y ELAs, mancomunidades y/o grupos de desarrollo rural (GDR) de la provincia de Málaga.",
+     "fuente": "doc:1406843:20260204 Aprobación de la Convocatoria de los IX Premios Malaga Viva 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 3000,
+     "unidad": "euros por candidatura premiada",
+     "cita": "Las candidaturas premiadas de todas las modalidades percibirán una cuantía económica (3.000,00 euros), además de un galardón, pudiendo hacer mención del reconocimiento en sus acciones de promoción y publicidad.",
+     "fuente": "doc:1406843:20260204 Aprobación de la Convocatoria de los IX Premios Malaga Viva 2026.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 3,
+    "descartados": 0,
+    "es_para_entidades_locales": true
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  },
+  {
+   "id": 1074687,
+   "numero": "873126",
+   "titulo": "Acuerdo de Junta de Gobierno de 3 de diciembre de 2025 de aprobación de la Convocatoria del Premio provincial Diputación por la participación social, correspondiente al año 2025.",
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "ambito": "diputacion_malaga",
+   "tipo_convocatoria": "Concurrencia competitiva - canónica",
+   "instrumentos": [
+    "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN "
+   ],
+   "finalidad": "Servicios Sociales y Promoción Social",
+   "presupuesto_total": 10000,
+   "presupuesto_bdns": null,
+   "fecha_inicio": "2025-12-12",
+   "fecha_fin": "2025-12-18",
+   "estado": "cerrada",
+   "abierto_bdns": false,
+   "dias_restantes": null,
+   "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/873126",
+   "url_bases": "https://www.bopmalaga.es/edicto.php?edicto=20240430-01616-2024-00",
+   "documentos": [
+    {
+     "id": 1365519,
+     "nombre": "aprobacion JG.pdf",
+     "descargado": true
+    }
+   ],
+   "requisitos": [
+    {
+     "tipo": "presupuesto_total",
+     "valor": 10000,
+     "unidad": "euros",
+     "cita": "10000",
+     "fuente": "bdns:presupuestoTotal",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "presupuesto BDNS"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2025-12-12",
+     "unidad": null,
+     "cita": "2025-12-12",
+     "fuente": "bdns:fechaInicioSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaInicioSolicitud"
+    },
+    {
+     "tipo": "plazo",
+     "valor": "2025-12-18",
+     "unidad": null,
+     "cita": "2025-12-18",
+     "fuente": "bdns:fechaFinSolicitud",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "fechaFinSolicitud"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "ES617 - Málaga",
+     "unidad": null,
+     "cita": "ES617 - Málaga",
+     "fuente": "bdns:regiones",
+     "pagina": null,
+     "confianza": "alta",
+     "regla": "regiones BDNS"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "provincia de Málaga",
+     "unidad": null,
+     "cita": "El premio tiene como objetivo reconocer la excelencia y premiar las mejores iniciativas, acciones y proyectos llevados a cabo a favor de la participación e inclusión de la población por personas físicas o asociaciones, fundaciones y entidades sin ánimo de lucro que tengan su ámbito de actuación y do",
+     "fuente": "doc:1365519:aprobacion JG.pdf",
+     "pagina": 2,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "ambito_territorial",
+     "valor": "Andalucía",
+     "unidad": null,
+     "cita": "La entidad que represento no se encuentra incursa en ninguno de los supuestos contemplados en el artículo 13.2 de la Ley de la Ley 12/2007, de 26 de noviembre, para la Promoción de la Igualdad de Género en Andalucía.",
+     "fuente": "doc:1365519:aprobacion JG.pdf",
+     "pagina": 10,
+     "confianza": "media",
+     "regla": "ámbito en texto"
+    },
+    {
+     "tipo": "actuaciones",
+     "valor": "Premia iniciativas de participación e inclusión social.",
+     "cita": "El premio tiene como objetivo reconocer la excelencia y premiar las mejores iniciativas, acciones y proyectos llevados a cabo a favor de la participación e inclusión de la población",
+     "fuente": "doc:1365519:aprobacion JG.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "criterio_territorial",
+     "valor": "Sede en Málaga y actuaciones en municipios de menos de 20.000 habitantes",
+     "cita": "Podrán ser candidatas al premio las personas físicas mayores de edad, asociaciones, fundaciones y entidades sin ánimo de lucro con sede en la provincia de Málaga y que desarrollan acciones en municipios menores de 20.000 habitantes,",
+     "fuente": "doc:1365519:aprobacion JG.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    },
+    {
+     "tipo": "importe_max_beneficiario",
+     "valor": 10000,
+     "unidad": "euros por premio",
+     "cita": "El premio consistirá en una dotación, en metálico, de diez mil euros (10.000,00 euros),",
+     "fuente": "doc:1365519:aprobacion JG.pdf",
+     "origen": "ia",
+     "confianza": "media",
+     "regla": "extracción asistida (Codex)"
+    }
+   ],
+   "avisos": [
+    "La lectura asistida indica que puede no ser apta para entidades locales"
+   ],
+   "inclusion": "metadatos",
+   "extraccion_ia": {
+    "usada": true,
+    "validos": 3,
+    "descartados": 0,
+    "es_para_entidades_locales": false
+   },
+   "fecha_descarga": "2026-11-27",
+   "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
+  }
+ ],
+ "metadatos": {
+  "931934": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+    "nivel3": "DIRECCIÓN GENERAL DE POLÍTICAS CONTRA LA DESPOBLACIÓN"
+   },
+   "fecha_inicio": null
+  },
+  "917873": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+    "nivel3": "DIRECCIÓN GENERAL DE AGENDA 2030"
+   },
+   "fecha_inicio": null
+  },
+  "912935": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+    "nivel3": "CONSEJO SUPERIOR DE DEPORTES"
+   },
+   "fecha_inicio": null
+  },
+  "909909": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+    "nivel3": "SECRETARÍA GENERAL DE FORMACIÓN PROFESIONAL"
+   },
+   "fecha_inicio": null
+  },
+  "906134": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE SANIDAD",
+    "nivel3": "DELEGACIÓN DEL GOBIERNO PARA EL PLAN NACIONAL SOBRE DROGAS"
+   },
+   "fecha_inicio": null
+  },
+  "905730": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE CULTURA",
+    "nivel3": "DIRECCIÓN GENERAL DE DERECHOS CULTURALES"
+   },
+   "fecha_inicio": null
+  },
+  "904194": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE CULTURA",
+    "nivel3": "DIRECCIÓN GENERAL DEL LIBRO, DEL CÓMIC Y DE LA LECTURA"
+   },
+   "fecha_inicio": null
+  },
+  "903054": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE CULTURA",
+    "nivel3": "DIRECCIÓN GENERAL DE PATRIMONIO CULTURAL Y BELLAS ARTES"
+   },
+   "fecha_inicio": "2026-05-06"
+  },
+  "900955": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE CULTURA",
+    "nivel3": "DIRECCIÓN GENERAL DEL LIBRO, DEL CÓMIC Y DE LA LECTURA"
+   },
+   "fecha_inicio": null
+  },
+  "898489": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE CULTURA",
+    "nivel3": "DIRECCIÓN GENERAL DEL LIBRO, DEL CÓMIC Y DE LA LECTURA"
+   },
+   "fecha_inicio": "2026-04-16"
+  },
+  "897468": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030",
+    "nivel3": "DIRECCIÓN GENERAL DE DERECHOS DE LOS ANIMALES"
+   },
+   "fecha_inicio": null
+  },
+  "896067": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA",
+    "nivel3": "DIRECCIÓN GENERAL DE COOPERACIÓN AUTONÓMICA Y LOCAL"
+   },
+   "fecha_inicio": null
+  },
+  "891848": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE CULTURA",
+    "nivel3": "DIRECCIÓN GENERAL DE PATRIMONIO CULTURAL Y BELLAS ARTES"
+   },
+   "fecha_inicio": null
+  },
+  "890566": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+    "nivel3": "SECRETARÍA GENERAL DE INNOVACIÓN"
+   },
+   "fecha_inicio": null
+  },
+  "871639": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+    "nivel3": "DIRECCIÓN GENERAL DE POLÍTICAS CONTRA LA DESPOBLACIÓN"
+   },
+   "fecha_inicio": null
+  },
+  "925154": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "AGENCIA DE EMERGENCIAS DE ANDALUCÍA"
+   },
+   "fecha_inicio": "2026-08-20"
+  },
+  "918831": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE PRESIDENCIA, SANIDAD Y EMERGENCIAS"
+   },
+   "fecha_inicio": "2026-07-21"
+  },
+  "917862": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EDUCACIÓN"
+   },
+   "fecha_inicio": "2026-07-17"
+  },
+  "917072": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO"
+   },
+   "fecha_inicio": "2026-07-10"
+  },
+  "917066": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO"
+   },
+   "fecha_inicio": "2026-07-10"
+  },
+  "917061": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO"
+   },
+   "fecha_inicio": "2026-07-10"
+  },
+  "907247": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE SERVICIOS SOCIALES, FAMILIAS E IGUALDAD"
+   },
+   "fecha_inicio": "2026-05-27"
+  },
+  "904123": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EDUCACIÓN"
+   },
+   "fecha_inicio": "2026-05-16"
+  },
+  "897927": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE SALUD Y CONSUMO"
+   },
+   "fecha_inicio": "2026-04-21"
+  },
+  "896966": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO"
+   },
+   "fecha_inicio": "2026-04-11"
+  },
+  "893892": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE EMPLEO, EMPRESA Y TRABAJO AUTÓNOMO"
+   },
+   "fecha_inicio": "2026-03-31"
+  },
+  "889334": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "INSTITUTO ANDALUZ DE LA JUVENTUD"
+   },
+   "fecha_inicio": "2026-03-05"
+  },
+  "881329": {
+   "organo": {
+    "nivel1": "AUTONOMICA",
+    "nivel2": "ANDALUCÍA",
+    "nivel3": "CONSEJERÍA DE TURISMO, JUSTICIA, DESREGULACIÓN Y ADMINISTRACIÓN LOCAL"
+   },
+   "fecha_inicio": "2026-01-27"
+  },
+  "942327": {
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "fecha_inicio": "2026-11-21"
+  },
+  "907089": {
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "fecha_inicio": "2026-05-28"
+  },
+  "903447": {
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "fecha_inicio": "2026-05-19"
+  },
+  "898003": {
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "fecha_inicio": "2026-04-18"
+  },
+  "891299": {
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "fecha_inicio": "2026-03-14"
+  },
+  "889027": {
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "fecha_inicio": "2026-03-03"
+  },
+  "873126": {
+   "organo": {
+    "nivel1": "LOCAL",
+    "nivel2": "DIPUTACIÓN PROV. DE MÁLAGA",
+    "nivel3": "DIPUTACIÓN PROVINCIAL DE MÁLAGA"
+   },
+   "fecha_inicio": "2025-12-12"
+  }
+ }
+}

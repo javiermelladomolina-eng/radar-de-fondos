@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F8F5EF"/>
+  <path d="M75 132h80" stroke="#AA4B2D" stroke-width="5"/>
+  <g fill="#0F1B2D">
+    <text x="75" y="225" font-family="Georgia,serif" font-size="66">Radar de Fondos</text>
+    <text x="75" y="308" font-family="Georgia,serif" font-size="38">Tu territorio ya cumple</text>
+    <text x="75" y="355" font-family="Georgia,serif" font-size="38">los requisitos.</text>
+    <text x="75" y="492" font-family="sans-serif" font-size="23">Convocatorias para ayuntamientos de Málaga</text>
+  </g>
+  <g transform="translate(900 315)" fill="none" stroke="#195587">
+    <circle r="202" stroke-width="3"/><circle r="152"/><circle r="102"/><circle r="52"/>
+    <path d="M-202 0h404M0-202v404"/>
+    <path d="M-157 48l13-47 52-50 55 3 28-24 45 22 71-16 46 51-48 31-58-4-50 22-57-18-61 31z" fill="#EDE4D3" stroke-width="3"/>
+    <path d="M0 0l59-193a202 202 0 0 1 96 63z" fill="#AA4B2D" fill-opacity=".19" stroke="none"/>
+    <path d="M0 0l155-130" stroke="#AA4B2D" stroke-width="4"/>
+    <circle cx="52" cy="-44" r="8" fill="#AA4B2D" stroke="none"/>
+  </g>
+</svg>

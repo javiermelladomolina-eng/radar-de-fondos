@@ -6,10 +6,10 @@
   <title>Metodología de Radar de Fondos · Radar de Fondos</title>
   <link rel="icon" href="./favicon.svg">
   <script type="module" crossorigin src="./assets/tema-ClLoiGf1.js"></script>
-  <script type="module" crossorigin src="./assets/cabecera-BJ9TVFEk.js"></script>
-  <script type="module" crossorigin src="./assets/documento-D1TumNlE.js"></script>
+  <script type="module" crossorigin src="./assets/cabecera-D2JcO8QC.js"></script>
+  <script type="module" crossorigin src="./assets/documento-CUFvyH4p.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/tema-BFaaTR_Y.css">
-  <link rel="stylesheet" crossorigin href="./assets/cabecera-DP0sC7Kz.css">
+  <link rel="stylesheet" crossorigin href="./assets/cabecera-BTCnPLK0.css">
 </head>
 <body>
   <a class="rf-saltar" href="#contenido">Saltar al contenido</a>
@@ -36,6 +36,7 @@
 <li><a href="#9-limitaciones">Limitaciones</a></li>
 <li><a href="#10-trabajo-futuro">Trabajo futuro</a></li>
 <li><a href="#11-referencias">Referencias</a></li>
+<li><a href="#elegibilidad-completa-y-dictamen">Elegibilidad completa y dictamen</a></li>
 </ol>
 <h2 class="rf-h2" id="1-objeto-y-ámbito">1. Objeto y ámbito</h2>
 <p>Radar de Fondos cruza requisitos de convocatorias públicas con indicadores territoriales para apoyar la revisión de oportunidades. El piloto abarca 103 municipios de Málaga y convocatorias de ámbito estatal, autonómico andaluz y provincial. La unidad de evaluación es la pareja municipio–convocatoria. El encaje y el semáforo describen el resultado de los criterios que se han podido extraer y comprobar.</p>
@@ -315,7 +316,7 @@
 <p>El motor cruza los municipios de Málaga con las fichas de la BDNS e ignora los requisitos sustituidos. Las convocatorias marcadas por la lectura asistida como no aptas para entidades locales se listan aparte con su aviso.</p>
 <p>El semáforo comprueba población y ámbito. Un incumplimiento da <strong>NO CUMPLE</strong>, seguido en orden de prioridad por <strong>CASI CUMPLE</strong>, <strong>SIN DATOS</strong> y <strong>CUMPLE</strong>. Las regiones de la BDNS son destinos alternativos. Un ámbito ambiguo queda en <strong>SIN DATOS</strong>. Si faltan requisitos de población, el resultado favorable remite a las bases.</p>
 <p>El máximo respeta el carácter inclusivo o estricto del límite. El mínimo se evalúa con P ≥ umbral. Se marca <strong>CASI CUMPLE</strong> hasta un 10 % por encima del máximo o un 10 % por debajo del mínimo. Si el municipio queda más lejos del mínimo, se suman hasta tres vecinos colindantes, de menor a mayor población y, en caso de empate, por código INE. Se consideran el contacto entre polígonos y la intersección de sus bordes en EPSG:25830. Si el grupo alcanza el mínimo, se indican los vecinos y la población conjunta. Esta comprobación geométrica carece de información sobre si las bases permiten agrupaciones.</p>
-<p>Los criterios de despoblación, ruralidad, Red Natura, envejecimiento y baja densidad se evalúan con las etiquetas municipales correspondientes. Montaña y costa quedan en <strong>SIN DATOS</strong> por falta de capas. Se aplican los umbrales de población del baremo cuando pueden vincularse con la puntuación citada. Estos criterios aportan encaje. El semáforo depende de los requisitos de elegibilidad.</p>
+<p>Los criterios de despoblación, ruralidad, Red Natura, envejecimiento y baja densidad se evalúan con las etiquetas municipales correspondientes. Montaña queda en <strong>SIN DATOS</strong> por falta de capa; la costa se calcula con el límite provincial y el MDT200 del IGN (ver «Elegibilidad completa»). Se aplican los umbrales de población del baremo cuando pueden vincularse con la puntuación citada. Estos criterios aportan encaje. El semáforo depende de los requisitos de elegibilidad.</p>
 <p>El encaje es una heurística sin calibración probabilística. Su base es 0,8 para <strong>CUMPLE</strong>, 0,4 para <strong>CASI CUMPLE</strong>, 0,2 para <strong>SIN DATOS</strong> y 0 para <strong>NO CUMPLE</strong>. Si B es la base y F el número de evaluaciones favorables, encaje = mín(1, B + 0,05 × mín(4, F)), redondeado a dos decimales.</p>
 <p>El importe de referencia es el menor máximo por beneficiario entre los tramos aplicables. Si ningún tramo se identifica como aplicable se toma el menor de todos los importes por beneficiario extraídos. Sin importe por beneficiario, el importe de referencia y la prioridad quedan vacíos. <strong>Prioridad = importe de referencia × grado de cumplimiento (encaje)</strong>. Sirve para ordenar y no es una previsión de ingresos. El ranking prioriza abiertas, próximas, sin datos y cerradas. Dentro de cada grupo ordena por prioridad descendente, con valores vacíos al final, y por encaje descendente en los empates.</p>
 <p>La cifra principal de la portada suma una vez el presupuesto total de cada convocatoria analizada en los últimos 12 meses con al menos un municipio en <strong>CUMPLE</strong> o <strong>CASI CUMPLE</strong> y con presupuesto válido. La suma usa las convocatorias emparejables del catálogo y deja fuera los presupuestos dudosos. Es el presupuesto total de las convocatorias, no el importe que correspondería a los municipios malagueños, y no equivale a financiación obtenible. El importe de las abiertas o próximas se calcula aparte. El recuento de convocatorias candidatas suma los resultados de los tres ámbitos antes del filtrado.</p>
@@ -401,6 +402,28 @@
 <li>IGAE, Base de Datos Nacional de Subvenciones. <a href="https://www.infosubvenciones.es/bdnstrans/api">API de la BDNS</a>.</li>
 <li>Proveedores del mapa base. <a href="https://openfreemap.org/">OpenFreeMap y OpenMapTiles</a>.</li>
 </ul>
+<h2 class="rf-h2" id="elegibilidad-completa-y-dictamen">Elegibilidad completa y dictamen</h2>
+<p>La elegibilidad completa reúne los requisitos <strong>A</strong> (territoriales), <strong>B</strong> (tipo de entidad), <strong>C</strong> (administrativos), <strong>D</strong> (específicos de la convocatoria), <strong>E</strong> (económicos) y <strong>F</strong> (del proyecto). El dictamen muestra las citas de las bases, los datos oficiales disponibles y las comprobaciones que debe hacer el ayuntamiento. El mapa de Diputación muestra la elegibilidad territorial según población y ámbito.</p>
+<p>Cada requisito se marca como <strong>Cumple</strong>, <strong>Casi cumple</strong>, <strong>No cumple</strong>, <strong>Lo confirma el ayuntamiento</strong>, <strong>Para la solicitud</strong> (requisitos del proyecto, categoría F), <strong>Sin datos</strong> o <strong>Informativo</strong>.</p>
+<p>Reglas de evaluación:</p>
+<ul>
+<li><strong>Población (padrón INE):</strong> los umbrales son normativos y se aplican de forma estricta; no hay «Casi cumple». Si el municipio queda a menos del 10 % del umbral se indica en la explicación. Cuando la cita fija un rango («entre 5.000 y 20.000 habitantes») se exigen los dos extremos, aunque la lectura asistida solo haya registrado uno. Si las bases prevén una excepción («salvo uno de ellos… como cabecera»), el requisito pasa a «Lo confirma el ayuntamiento».</li>
+<li><strong>Otros umbrales numéricos</strong> (densidad, renta, envejecimiento…): tolerancia del 10 % para señalar «Casi cumple».</li>
+<li><strong>Alternativas:</strong> las condiciones agrupadas como «Supuesto a/b/c», «Modalidad» o «Línea» se evalúan por bloques; un bloque vale si ninguna de sus condiciones falla y al menos una se cumple. Si un bloque se cumple entero, los demás quedan como informativos. Las condiciones de población incompatibles entre sí sin etiqueta de bloque también se tratan como alternativas.</li>
+<li><strong>No obligan al ayuntamiento</strong> (quedan informativas): las condiciones de otros beneficiarios (diputaciones, mancomunidades, asociaciones, federaciones, empresas, proyectos supramunicipales), las cláusulas «Por excepción…», los importes mínimos y máximos, y las condiciones de otro tramo de población o de otras regiones (p. ej. cofinanciación de «regiones más desarrolladas»).</li>
+<li><strong>Litoral:</strong> un municipio es costero si al menos 1 km del límite exterior provincial de su término (IGN) está a cota ≤ 2 m en el MDT200 del IGN (cálculo propio, <code>python -m radar.litoral</code>). Resultado: los 14 municipios costeros de la provincia.</li>
+<li><strong>Criterios sin dato público</strong> (p. ej. distancia a la sala de cine más próxima, clasificación DEGURBA de la zona): «Lo confirma el ayuntamiento». Algunos pueden ser exigentes aunque el veredicto sea «Puede presentarse si confirma».</li>
+</ul>
+<p>El veredicto sigue este orden para los requisitos obligatorios:</p>
+<ol>
+<li><strong>No puede presentarse</strong> si alguno no se cumple.</li>
+<li><strong>Casi: revisar requisitos al límite</strong> si alguno queda dentro de la tolerancia.</li>
+<li><strong>Sin datos suficientes</strong> si falta algún dato oficial o si no se han podido leer requisitos obligatorios.</li>
+<li><strong>Puede presentarse si confirma</strong> si quedan comprobaciones a cargo del ayuntamiento.</li>
+<li><strong>Puede presentarse</strong> si cumple todos los requisitos obligatorios leídos.</li>
+</ol>
+<p>Cuando se puede estimar la puntuación territorial, el nivel es <strong>favorable</strong> a partir del 70 % de los puntos territoriales, <strong>intermedio</strong> desde el 40 % hasta menos del 70 % y <strong>desfavorable</strong> por debajo del 40 %. Se indica <strong>no competitiva</strong> cuando corresponde al procedimiento y <strong>no estimable</strong> cuando los datos públicos no permiten calcular la puntuación. Las concesiones de la BDNS muestran quién obtuvo la ayuda. El registro carece de información sobre quién se presentó. <strong>Estimación orientativa: no garantiza la concesión.</strong></p>
+<p>Los requisitos y criterios proceden de la lectura asistida de las bases con Codex y la comprobación literal de las citas. Se descartaron 21 de 1.086 citas. El histórico procede de las concesiones de la BDNS. <a href="https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal">Aviso legal de la BDNS</a></p>
   </main>
   <footer class="rf-pie-sitio">
     <nav class="rf-enlaces-pie" aria-label="Información del sitio"><a href="./metodologia.html">Metodología</a><a href="./accesibilidad.html">Accesibilidad</a><a href="./aviso-legal.html">Aviso legal y privacidad</a></nav>

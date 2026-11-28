@@ -8,7 +8,7 @@ import{p as g}from"./tema-ClLoiGf1.js";import{s as M}from"./simbolo-B9RpmjhV.js"
       <a class="rf-enlace-cabecera" href="./aviso-legal.html">Aviso legal</a>
     </nav>
     <div class="app-acciones">
-      <button class="${$}" id="buscar" aria-label="Buscar" aria-haspopup="dialog" aria-keyshortcuts="${e?"Meta":"Control"}+K">${d("search")}<span class="app-accion-texto">Buscar</span> <kbd class="rf-kbd">${t} K</kbd></button>
+      <button class="${$}" id="buscar" aria-label="Buscar ${t} K" aria-haspopup="dialog" aria-keyshortcuts="${e?"Meta":"Control"}+K">${d("search")}<span class="app-accion-texto">Buscar</span> <kbd class="rf-kbd">${t} K</kbd></button>
       ${q}
     </div>`,w(document.querySelector(".app-tema")),g()}function L(a,e){const t=v(a).indexOf(e);if(!e||t<0)return p(a);const n=t+e.length;return`${p(a.slice(0,t))}<strong>${p(a.slice(t,n))}</strong>${p(a.slice(n))}`}function E(a,e){if(!a)return 0;const t=e.indexOf(a);if(t>=0)return t;let n=0,c=0;for(const f of a.replaceAll(" ","")){const u=e.indexOf(f,n);if(u<0)return 1/0;c+=u-n,n=u+1}return 100+c}function R(a){const e=document.createElement("dialog");e.className="rf-panel app-paleta",e.setAttribute("aria-label","Buscar municipio o convocatoria"),e.innerHTML=`<div class="app-paleta-campo">${d("search")}
     <input type="search" aria-label="Buscar municipio o convocatoria" placeholder="Municipio o convocatoria" autocomplete="off" autofocus>

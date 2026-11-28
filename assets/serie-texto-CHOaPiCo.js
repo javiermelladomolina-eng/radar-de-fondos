@@ -1,3 +1,0 @@
-import{n as i,b as $}from"./datos-7a9u2_V3.js";function d(t,u,m,v,y){if(!Array.isArray(t))return"";const c=i(m),e=t.map((o,r)=>({valor:i(o),anyo:Array.isArray(u)?i(u[r]):c===null?null:c-t.length+1+r})),n=e.filter(o=>o.valor!==null);if(n.length<2||e.some(o=>o.anyo===null))return"";const a=n[0],l=n[n.length-1],p=l.valor>a.valor?"Aumento":l.valor<a.valor?"Descenso":"Mismo valor",s=o=>$(o,y)+" "+v;return`<details class="serie-texto"><summary>Ver datos por año</summary>
-    <p>${p} entre ${a.anyo} (${s(a.valor)}) y ${l.anyo} (${s(l.valor)}).</p>
-    <ul>${e.map(({anyo:o,valor:r})=>`<li>${o}: ${r===null?"Sin datos":s(r)}</li>`).join("")}</ul></details>`}export{d as s};

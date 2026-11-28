@@ -1,0 +1,3 @@
+import{n as i,a as $}from"./datos-PpBQ1M2R.js";function d(t,u,m,v,y){if(!Array.isArray(t))return"";const c=i(m),e=t.map((o,r)=>({valor:i(o),anyo:Array.isArray(u)?i(u[r]):c===null?null:c-t.length+1+r})),a=e.filter(o=>o.valor!==null);if(a.length<2||e.some(o=>o.anyo===null))return"";const n=a[0],l=a[a.length-1],p=l.valor>n.valor?"Aumento":l.valor<n.valor?"Descenso":"Mismo valor",s=o=>$(o,y)+" "+v;return`<details class="serie-texto"><summary>Ver datos por año</summary>
+    <p>${p} entre ${n.anyo} (${s(n.valor)}) y ${l.anyo} (${s(l.valor)}).</p>
+    <ul>${e.map(({anyo:o,valor:r})=>`<li>${o}: ${r===null?"Sin datos":s(r)}</li>`).join("")}</ul></details>`}export{d as s};

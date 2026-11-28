@@ -1,0 +1,195 @@
+{
+ "fecha": "2026-11-28",
+ "fuentes": [
+  {
+   "fuente": "BDNS",
+   "ultima_descarga": "2026-11-28",
+   "anyo": null,
+   "antiguedad_dias": 0,
+   "caducidad_dias": 2,
+   "registros": 75,
+   "unidad": "convocatorias procesadas",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "BDNS · concesiones",
+   "ultima_descarga": "2026-11-28",
+   "anyo": null,
+   "antiguedad_dias": 0,
+   "caducidad_dias": 7,
+   "registros": 2716,
+   "unidad": "concesiones en el histórico",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "INE, Estadística del Padrón continuo (tabla 2882)",
+   "ultima_descarga": "2026-11-26",
+   "anyo": "2015-2025",
+   "antiguedad_dias": 2,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "Instituto Geográfico Nacional (IGN), Unidades administrativas INSPIRE",
+   "ultima_descarga": "2026-11-26",
+   "anyo": null,
+   "antiguedad_dias": 2,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "INE, ADRH (operación 353, tabla 31106)",
+   "ultima_descarga": "2026-11-27",
+   "anyo": 2024,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "INE, ADRH (operación 353, tabla 31114)",
+   "ultima_descarga": "2026-11-27",
+   "anyo": 2024,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "IGN, Modelo Digital del Terreno MDT200",
+   "ultima_descarga": "2026-11-27",
+   "anyo": null,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "DERA · centros_salud",
+   "ultima_descarga": "2026-11-27",
+   "anyo": null,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "DERA · farmacias",
+   "ultima_descarga": "2026-11-27",
+   "anyo": null,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "DERA · hospitales",
+   "ultima_descarga": "2026-11-27",
+   "anyo": null,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "DERA · centros_educativos",
+   "ultima_descarga": "2026-11-27",
+   "anyo": null,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "DERA · nucleos",
+   "ultima_descarga": "2026-11-27",
+   "anyo": null,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "DERA · rn2000_zec",
+   "ultima_descarga": "2026-11-27",
+   "anyo": null,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "DERA · rn2000_lic",
+   "ultima_descarga": "2026-11-27",
+   "anyo": null,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "DERA · rn2000_zepa",
+   "ultima_descarga": "2026-11-27",
+   "anyo": null,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  },
+  {
+   "fuente": "DERA · enp",
+   "ultima_descarga": "2026-11-27",
+   "anyo": null,
+   "antiguedad_dias": 1,
+   "caducidad_dias": 365,
+   "registros": 103,
+   "unidad": "municipios con datos",
+   "error": null,
+   "estado": "OK"
+  }
+ ],
+ "convocatorias_procesadas": 75,
+ "oportunidades_abiertas": 3,
+ "lecturas_ia_pendientes": 27,
+ "citas_descartadas": 27,
+ "doble_lectura_a_revisar": 19,
+ "validacion_concesiones": {
+  "casos": 147,
+  "aciertos": 147,
+  "errores": 0,
+  "convocatorias": 12
+ },
+ "ultima_actualizacion": null,
+ "consumo_ia": null,
+ "coste_ia": null
+}

@@ -13,6 +13,7 @@
 9. [Limitaciones](#9-limitaciones)
 10. [Trabajo futuro](#10-trabajo-futuro)
 11. [Referencias](#11-referencias)
+12. [Elegibilidad completa y dictamen](#elegibilidad-completa-y-dictamen)
 
 ## 1. Objeto y ámbito
 
@@ -146,7 +147,7 @@ El semáforo comprueba población y ámbito. Un incumplimiento da **NO CUMPLE**,
 
 El máximo respeta el carácter inclusivo o estricto del límite. El mínimo se evalúa con P ≥ umbral. Se marca **CASI CUMPLE** hasta un 10 % por encima del máximo o un 10 % por debajo del mínimo. Si el municipio queda más lejos del mínimo, se suman hasta tres vecinos colindantes, de menor a mayor población y, en caso de empate, por código INE. Se consideran el contacto entre polígonos y la intersección de sus bordes en EPSG:25830. Si el grupo alcanza el mínimo, se indican los vecinos y la población conjunta. Esta comprobación geométrica carece de información sobre si las bases permiten agrupaciones.
 
-Los criterios de despoblación, ruralidad, Red Natura, envejecimiento y baja densidad se evalúan con las etiquetas municipales correspondientes. Montaña y costa quedan en **SIN DATOS** por falta de capas. Se aplican los umbrales de población del baremo cuando pueden vincularse con la puntuación citada. Estos criterios aportan encaje. El semáforo depende de los requisitos de elegibilidad.
+Los criterios de despoblación, ruralidad, Red Natura, envejecimiento y baja densidad se evalúan con las etiquetas municipales correspondientes. Montaña queda en **SIN DATOS** por falta de capa; la costa se calcula con el límite provincial y el MDT200 del IGN (ver «Elegibilidad completa»). Se aplican los umbrales de población del baremo cuando pueden vincularse con la puntuación citada. Estos criterios aportan encaje. El semáforo depende de los requisitos de elegibilidad.
 
 El encaje es una heurística sin calibración probabilística. Su base es 0,8 para **CUMPLE**, 0,4 para **CASI CUMPLE**, 0,2 para **SIN DATOS** y 0 para **NO CUMPLE**. Si B es la base y F el número de evaluaciones favorables, encaje = mín(1, B + 0,05 × mín(4, F)), redondeado a dos decimales.
 
@@ -203,7 +204,7 @@ Las fechas de DERA y MDT200 identifican la descarga. El catálogo carece de un a
 - **Secreto estadístico.** Algunas cifras del ADRH no se publican en municipios pequeños y quedan vacías con su motivo en `sin_datos`; los promedios provinciales se calculan solo con los municipios que tienen dato válido.
 - **Problema de la unidad espacial modificable (MAUP) y forma del término.** Los indicadores municipales ocultan la diversidad interna de municipios grandes como Málaga, Antequera o Ronda. En términos extensos con núcleos dispersos, la densidad del conjunto puede resultar engañosamente baja respecto a la de los núcleos habitados.
 
-- Las distancias se miden en línea recta. Estimar el acceso real requiere tiempos por carretera, un trabajo futuro previsto sin servicios de pago. El rectángulo de búsqueda de servicios (latitud 36,0 a 37,6 y longitud −6,0 a −3,4) incluye provincias vecinas.
+- Las distancias se miden en línea recta. El cálculo por carretera se documenta por separado en los resultados de OSRM. El rectángulo de búsqueda de servicios (latitud 36,0 a 37,6 y longitud −6,0 a −3,4) incluye provincias vecinas.
 - Para institutos se incluyen solo los públicos con código DERA `I.E.S.`. Quedan fuera los centros concertados y privados con ESO (`C.D.P.`) y las secciones de educación secundaria.
 
 Codex (OpenAI) preparó también el conjunto de 20 convocatorias anotadas, por lo que la evaluación no es independiente: las métricas miden la concordancia con una anotación del mismo sistema y, con n = 20 (13 aptas), no deben leerse como exactitud real.
@@ -214,7 +215,7 @@ Las reglas pueden omitir condiciones con redacción atípica, confundir alternat
 
 - Contrastar la anotación del lector con una revisión independiente y ampliar la muestra con convocatorias con requisitos de población mínima y documentos escaneados.
 - Incorporar OCR y evaluar su efecto sobre la exactitud de las citas.
-- Estimar tiempos por carretera. Verificar la cobertura y las descargas de inundabilidad de la cabecera (SNCZI, retorno de 100 años), zonas de montaña o desfavorecidas, y desgloses de menores de 16, mayores de 79 e índice de masculinidad por edad.
+- Verificar la cobertura y las descargas de inundabilidad de la cabecera (SNCZI, retorno de 100 años), zonas de montaña o desfavorecidas, y desgloses de menores de 16, mayores de 79 e índice de masculinidad por edad.
 - Validar fuentes y filtros territoriales antes de incorporar nuevas provincias mediante `PROVINCIA`.
 
 ## 11. Referencias
@@ -227,3 +228,58 @@ Las reglas pueden omitir condiciones con redacción atípica, confundir alternat
 - IECA, Datos Espaciales de Referencia de Andalucía. [Servicios](https://www.ideandalucia.es/services/DERA_g12_servicios/wfs), [núcleos](https://www.ideandalucia.es/services/DERA_g7_sistema_urbano/wfs), [patrimonio natural](https://www.ideandalucia.es/services/DERA_g11_patrimonio/wfs).
 - IGAE, Base de Datos Nacional de Subvenciones. [API de la BDNS](https://www.infosubvenciones.es/bdnstrans/api).
 - Proveedores del mapa base. [OpenFreeMap y OpenMapTiles](https://openfreemap.org/).
+
+## Elegibilidad completa y dictamen
+
+La elegibilidad completa reúne los requisitos **A** (territoriales), **B** (tipo de entidad), **C** (administrativos), **D** (específicos de la convocatoria), **E** (económicos) y **F** (del proyecto). El dictamen muestra las citas de las bases, los datos oficiales disponibles y las comprobaciones que debe hacer el ayuntamiento. El mapa de Diputación muestra la elegibilidad territorial según población y ámbito.
+
+Cada requisito se marca como **Cumple**, **Casi cumple**, **No cumple**, **Lo confirma el ayuntamiento**, **Para la solicitud** (requisitos del proyecto, categoría F), **Sin datos** o **Informativo**.
+
+**Doble lectura.** Una segunda lectura a ciegas comprueba si los ayuntamientos pueden solicitar la ayuda, la población máxima y mínima, el procedimiento, la cofinanciación y el requisito de litoral. Las discrepancias se marcan como «revisar». Solo se avisa de las diferencias que pueden cambiar el veredicto (quiÃ©n puede pedirla, poblaciÃ³n y litoral): 18 de 74 convocatorias. Resultados en docs/DOBLE_LECTURA.md.
+
+**Distancias por carretera.** El servicio público OSRM, con perfil de coche, calcula las rutas a los tres servicios más cercanos en línea recta según las capas DERA. Se muestra la ruta más rápida con datos de © OpenStreetMap (ODbL). También se mantienen las distancias en línea recta.
+
+Reglas de evaluación:
+
+- **Población (padrón INE):** los umbrales son normativos y se aplican de forma estricta; no hay «Casi cumple». Si el municipio queda a menos del 10 % del umbral se indica en la explicación. Cuando la cita fija un rango («entre 5.000 y 20.000 habitantes») se exigen los dos extremos, aunque la lectura asistida solo haya registrado uno. Si las bases prevén una excepción («salvo uno de ellos… como cabecera»), el requisito pasa a «Lo confirma el ayuntamiento».
+- **Otros umbrales numéricos** (densidad, renta, envejecimiento…): tolerancia del 10 % para señalar «Casi cumple».
+- **Alternativas:** las condiciones agrupadas como «Supuesto a/b/c», «Modalidad» o «Línea» se evalúan por bloques; un bloque vale si ninguna de sus condiciones falla y al menos una se cumple. Si un bloque se cumple entero, los demás quedan como informativos. Las condiciones de población incompatibles entre sí sin etiqueta de bloque también se tratan como alternativas.
+- **No obligan al ayuntamiento** (quedan informativas): las condiciones de otros beneficiarios (diputaciones, mancomunidades, asociaciones, federaciones, empresas, proyectos supramunicipales), las cláusulas «Por excepción…», los importes mínimos y máximos, y las condiciones de otro tramo de población o de otras regiones (p. ej. cofinanciación de «regiones más desarrolladas»).
+- **Litoral:** un municipio es costero si al menos 1 km del límite exterior provincial de su término (IGN) está a cota ≤ 2 m en el MDT200 del IGN (cálculo propio, `python -m radar.litoral`). Resultado: los 14 municipios costeros de la provincia.
+- **Criterios sin dato público** (p. ej. distancia a la sala de cine más próxima, clasificación DEGURBA de la zona): «Lo confirma el ayuntamiento». Algunos pueden ser exigentes aunque el veredicto sea «Puede presentarse si confirma».
+
+El veredicto sigue este orden para los requisitos obligatorios:
+
+1. **No puede presentarse** si alguno no se cumple.
+2. **Casi: revisar requisitos al límite** si alguno queda dentro de la tolerancia.
+3. **Sin datos suficientes** si falta algún dato oficial o si no se han podido leer requisitos obligatorios.
+4. **Puede presentarse si confirma** si quedan comprobaciones a cargo del ayuntamiento.
+5. **Puede presentarse** si cumple todos los requisitos obligatorios leídos.
+
+Cuando se puede estimar la puntuación territorial, el nivel es **favorable** a partir del 70 % de los puntos territoriales, **intermedio** desde el 40 % hasta menos del 70 % y **desfavorable** por debajo del 40 %. Se indica **no competitiva** cuando corresponde al procedimiento y **no estimable** cuando los datos públicos no permiten calcular la puntuación. Las concesiones de la BDNS muestran quién obtuvo la ayuda. El registro carece de información sobre quién se presentó. **Estimación orientativa: no garantiza la concesión.**
+
+**Validación con la realidad.** Con las concesiones publicadas en la BDNS se comprueba que el motor no excluye a quien sí obtuvo la ayuda: de 147 casos reales (ayuntamiento de Málaga × convocatoria concedida), el motor considera aptos los 147 (100 %; `python -m radar.validacion`, detalle en docs/VALIDACION_CONCESIONES.md). La prueba no mide los falsos positivos, porque la BDNS no publica quién se presentó y fue rechazado.
+
+**Cobertura del 28-11-2026.** El catálogo BDNS tiene 75 convocatorias. La doble lectura comparó 74 y señaló 18 por diferencias en requisitos decisivos. La ventana histórica dio 32 coincidencias automáticas por organismo y título. Son referencias para preparar una posible edición futura. [Doble lectura](DOBLE_LECTURA.md) · [Revisión de recurrencias](revisiones/recurrencia-revision.md).
+
+Los requisitos y criterios proceden de la lectura asistida de las bases con Codex y la comprobación literal de las citas. Se descartaron 21 de 1.086 citas. El histórico procede de las concesiones de la BDNS. [Aviso legal de la BDNS](https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal)
+
+## Prioridad orientativa
+
+El radar y el dictamen ordenan las oportunidades del municipio por una puntuación de hasta 100. La ficha muestra cuánto aporta cada factor. La puntuación es orientativa (no es una probabilidad) y se calcula con los pesos de `config/priorizacion.json`.
+
+| Factor | Peso inicial | Cálculo antes de aplicar el peso |
+|---|---:|---|
+| Compatibilidad | 40 | Puede presentarse: 1. Si debe confirmar: 0,75. Casi: 0,4. No puede: 0. |
+| Plazo | 25 | Abierta: 1. Próxima: 0,5. Cerrada: 0. |
+| Importe de referencia | 15 | Tope aplicable al municipio dividido por 100.000 €, con máximo de 1. |
+| Cofinanciación | 10 | Uno menos la mayor proporción de aportación mínima obligatoria comprobada en las bases. |
+| Complejidad | 10 | Uno dividido por uno más el número de puntos que el ayuntamiento debe confirmar. |
+
+Los pesos se normalizan para sumar 100. Un factor desconocido se muestra como «No hay datos» y no suma puntos. El importe de referencia por beneficiario se presenta aparte del presupuesto de la convocatoria.
+
+## Salud de las fuentes y seguimiento de las lecturas
+
+El panel usa fechas de las descargas procesadas y recuentos de convocatorias, concesiones o municipios con datos. El umbral de antigüedad es de dos días para el catálogo BDNS, siete para sus concesiones y 365 para los datos territoriales. Sin descarga procesada o si falla la descarga diaria de convocatorias, la fuente queda señalada como «FALLO». El panel muestra la última actualización diaria y las comprobaciones disponibles. El consumo y el coste de IA se muestran como desconocidos cuando no se registran.
+
+La actualización diaria compara el SHA-256 del texto en UTF-8, con saltos de línea normalizados, con el de la última lectura de cada tipo. Las lecturas antiguas con un archivo de texto disponible se toman como punto de partida al crear el registro. Cuando cambia el texto, la lectura anterior queda pendiente de renovación. La segunda lectura se hace a ciegas una vez actualizada la primera.

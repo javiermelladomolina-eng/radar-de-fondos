@@ -1,0 +1,2 @@
+import{a as o}from"./datos-PpBQ1M2R.js";const e={compatibilidad:"Compatibilidad",plazo:"Plazo",importe:"Importe de referencia",cofinanciacion:"Cofinanciación exigida",complejidad:"Puntos a confirmar"};function c(a){if(!a)return"";const n=Object.entries(e).map(([t,r])=>{const i=a.factores[t];return`<li>${r} · ${i==null?"No hay datos":o(i)+" puntos"}</li>`}).join("");return`<details><summary>Prioridad orientativa (no es una probabilidad) · ${o(a.puntos)}/100</summary>
+    <ul>${n}</ul></details>`}export{c as f};

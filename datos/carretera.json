@@ -1,0 +1,1037 @@
+{
+ "fuente": "OSRM (router.project-osrm.org) · © OpenStreetMap contributors (ODbL) · perfil coche",
+ "metodo": "Ruta más rápida a los 3 servicios más cercanos en línea recta (capas DERA, IECA)",
+ "fecha": "2026-11-28",
+ "municipios": {
+  "29001": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 28.0,
+   "hospital_min": 30,
+   "instituto_km": 0.4,
+   "instituto_min": 1,
+   "farmacia_km": 0.4,
+   "farmacia_min": 1
+  },
+  "29002": {
+   "atencion_primaria_km": 0.6,
+   "atencion_primaria_min": 1,
+   "hospital_km": 22.9,
+   "hospital_min": 29,
+   "instituto_km": 12.1,
+   "instituto_min": 21,
+   "farmacia_km": 0.5,
+   "farmacia_min": 1
+  },
+  "29003": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 30.3,
+   "hospital_min": 40,
+   "instituto_km": 19.1,
+   "instituto_min": 25,
+   "farmacia_km": 0.0,
+   "farmacia_min": 0
+  },
+  "29004": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 31.5,
+   "hospital_min": 42,
+   "instituto_km": 12.8,
+   "instituto_min": 22,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29005": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 1,
+   "hospital_km": 9.6,
+   "hospital_min": 12,
+   "instituto_km": 2.9,
+   "instituto_min": 7,
+   "farmacia_km": 0.8,
+   "farmacia_min": 2
+  },
+  "29006": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 28.2,
+   "hospital_min": 32,
+   "instituto_km": 1.9,
+   "instituto_min": 3,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29007": {
+   "atencion_primaria_km": 1.3,
+   "atencion_primaria_min": 3,
+   "hospital_km": 9.6,
+   "hospital_min": 16,
+   "instituto_km": 0.8,
+   "instituto_min": 2,
+   "farmacia_km": 0.7,
+   "farmacia_min": 2
+  },
+  "29008": {
+   "atencion_primaria_km": 0.6,
+   "atencion_primaria_min": 2,
+   "hospital_km": 16.2,
+   "hospital_min": 19,
+   "instituto_km": 1.2,
+   "instituto_min": 3,
+   "farmacia_km": 0.5,
+   "farmacia_min": 1
+  },
+  "29009": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 18.8,
+   "hospital_min": 30,
+   "instituto_km": 10.4,
+   "instituto_min": 17,
+   "farmacia_km": 0.4,
+   "farmacia_min": 1
+  },
+  "29010": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 1,
+   "hospital_km": 34.2,
+   "hospital_min": 39,
+   "instituto_km": 12.1,
+   "instituto_min": 15,
+   "farmacia_km": 0.2,
+   "farmacia_min": 0
+  },
+  "29011": {
+   "atencion_primaria_km": 0.4,
+   "atencion_primaria_min": 1,
+   "hospital_km": 18.0,
+   "hospital_min": 27,
+   "instituto_km": 0.9,
+   "instituto_min": 2,
+   "farmacia_km": 0.5,
+   "farmacia_min": 1
+  },
+  "29012": {
+   "atencion_primaria_km": 0.6,
+   "atencion_primaria_min": 2,
+   "hospital_km": 19.5,
+   "hospital_min": 22,
+   "instituto_km": 0.7,
+   "instituto_min": 2,
+   "farmacia_km": 0.6,
+   "farmacia_min": 2
+  },
+  "29013": {
+   "atencion_primaria_km": 1.3,
+   "atencion_primaria_min": 2,
+   "hospital_km": 28.2,
+   "hospital_min": 30,
+   "instituto_km": 0.9,
+   "instituto_min": 2,
+   "farmacia_km": 0.5,
+   "farmacia_min": 1
+  },
+  "29014": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 17.2,
+   "hospital_min": 23,
+   "instituto_km": 18.2,
+   "instituto_min": 27,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29015": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 1,
+   "hospital_km": 4.5,
+   "hospital_min": 8,
+   "instituto_km": 0.7,
+   "instituto_min": 1,
+   "farmacia_km": 0.4,
+   "farmacia_min": 1
+  },
+  "29016": {
+   "atencion_primaria_km": 0.0,
+   "atencion_primaria_min": 0,
+   "hospital_km": 22.2,
+   "hospital_min": 35,
+   "instituto_km": 3.7,
+   "instituto_min": 6,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29017": {
+   "atencion_primaria_km": 2.0,
+   "atencion_primaria_min": 3,
+   "hospital_km": 21.7,
+   "hospital_min": 22,
+   "instituto_km": 0.4,
+   "instituto_min": 1,
+   "farmacia_km": 0.6,
+   "farmacia_min": 1
+  },
+  "29018": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 29.8,
+   "hospital_min": 28,
+   "instituto_km": 17.8,
+   "instituto_min": 23,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29019": {
+   "atencion_primaria_km": 0.0,
+   "atencion_primaria_min": 0,
+   "hospital_km": 13.7,
+   "hospital_min": 23,
+   "instituto_km": 11.1,
+   "instituto_min": 20,
+   "farmacia_km": 0.7,
+   "farmacia_min": 2
+  },
+  "29020": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 2,
+   "hospital_km": 9.3,
+   "hospital_min": 14,
+   "instituto_km": 0.4,
+   "instituto_min": 1,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29021": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 17.9,
+   "hospital_min": 21,
+   "instituto_km": 9.0,
+   "instituto_min": 11,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29022": {
+   "atencion_primaria_km": 0.4,
+   "atencion_primaria_min": 1,
+   "hospital_km": 23.6,
+   "hospital_min": 27,
+   "instituto_km": 3.8,
+   "instituto_min": 5,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29023": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 12.1,
+   "hospital_min": 16,
+   "instituto_km": 9.2,
+   "instituto_min": 14,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29024": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 27.1,
+   "hospital_min": 32,
+   "instituto_km": 3.5,
+   "instituto_min": 6,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29025": {
+   "atencion_primaria_km": 1.1,
+   "atencion_primaria_min": 2,
+   "hospital_km": 2.3,
+   "hospital_min": 4,
+   "instituto_km": 2.1,
+   "instituto_min": 3,
+   "farmacia_km": 1.0,
+   "farmacia_min": 2
+  },
+  "29026": {
+   "atencion_primaria_km": 0.4,
+   "atencion_primaria_min": 1,
+   "hospital_km": 16.0,
+   "hospital_min": 23,
+   "instituto_km": 11.5,
+   "instituto_min": 17,
+   "farmacia_km": 0.4,
+   "farmacia_min": 1
+  },
+  "29027": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 0,
+   "hospital_km": 10.0,
+   "hospital_min": 15,
+   "instituto_km": 0.2,
+   "instituto_min": 0,
+   "farmacia_km": 0.3,
+   "farmacia_min": 0
+  },
+  "29028": {
+   "atencion_primaria_km": 0.7,
+   "atencion_primaria_min": 2,
+   "hospital_km": 18.6,
+   "hospital_min": 26,
+   "instituto_km": 14.0,
+   "instituto_min": 21,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29029": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 35.6,
+   "hospital_min": 42,
+   "instituto_km": 9.3,
+   "instituto_min": 13,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29030": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 18.8,
+   "hospital_min": 30,
+   "instituto_km": 10.4,
+   "instituto_min": 17,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29031": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 1,
+   "hospital_km": 29.2,
+   "hospital_min": 33,
+   "instituto_km": 9.0,
+   "instituto_min": 15,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29032": {
+   "atencion_primaria_km": 0.7,
+   "atencion_primaria_min": 2,
+   "hospital_km": 37.0,
+   "hospital_min": 36,
+   "instituto_km": 0.5,
+   "instituto_min": 1,
+   "farmacia_km": 0.2,
+   "farmacia_min": 0
+  },
+  "29033": {
+   "atencion_primaria_km": 0.4,
+   "atencion_primaria_min": 1,
+   "hospital_km": 20.6,
+   "hospital_min": 28,
+   "instituto_km": 16.1,
+   "instituto_min": 23,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29034": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 23.5,
+   "hospital_min": 37,
+   "instituto_km": 2.4,
+   "instituto_min": 4,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29035": {
+   "atencion_primaria_km": 0.4,
+   "atencion_primaria_min": 1,
+   "hospital_km": 35.8,
+   "hospital_min": 44,
+   "instituto_km": 19.1,
+   "instituto_min": 25,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29036": {
+   "atencion_primaria_km": 0.4,
+   "atencion_primaria_min": 1,
+   "hospital_km": 24.7,
+   "hospital_min": 26,
+   "instituto_km": 21.9,
+   "instituto_min": 26,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29037": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 14.8,
+   "hospital_min": 22,
+   "instituto_km": 19.6,
+   "instituto_min": 26,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29038": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 1,
+   "hospital_km": 4.6,
+   "hospital_min": 6,
+   "instituto_km": 0.7,
+   "instituto_min": 2,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29039": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 1,
+   "hospital_km": 24.2,
+   "hospital_min": 20,
+   "instituto_km": 0.4,
+   "instituto_min": 1,
+   "farmacia_km": 0.2,
+   "farmacia_min": 0
+  },
+  "29040": {
+   "atencion_primaria_km": 0.0,
+   "atencion_primaria_min": 0,
+   "hospital_km": 23.0,
+   "hospital_min": 26,
+   "instituto_km": 11.2,
+   "instituto_min": 14,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29041": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 1,
+   "hospital_km": 17.7,
+   "hospital_min": 26,
+   "instituto_km": 15.7,
+   "instituto_min": 25,
+   "farmacia_km": 0.2,
+   "farmacia_min": 0
+  },
+  "29042": {
+   "atencion_primaria_km": 1.0,
+   "atencion_primaria_min": 2,
+   "hospital_km": 13.8,
+   "hospital_min": 15,
+   "instituto_km": 0.4,
+   "instituto_min": 1,
+   "farmacia_km": 0.2,
+   "farmacia_min": 0
+  },
+  "29043": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 0,
+   "hospital_km": 30.8,
+   "hospital_min": 34,
+   "instituto_km": 0.2,
+   "instituto_min": 1,
+   "farmacia_km": 0.2,
+   "farmacia_min": 0
+  },
+  "29044": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 1,
+   "hospital_km": 27.2,
+   "hospital_min": 41,
+   "instituto_km": 16.3,
+   "instituto_min": 36,
+   "farmacia_km": 0.6,
+   "farmacia_min": 2
+  },
+  "29045": {
+   "atencion_primaria_km": 0.7,
+   "atencion_primaria_min": 2,
+   "hospital_km": 31.7,
+   "hospital_min": 37,
+   "instituto_km": 0.6,
+   "instituto_min": 2,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29046": {
+   "atencion_primaria_km": 0.7,
+   "atencion_primaria_min": 2,
+   "hospital_km": 32.7,
+   "hospital_min": 43,
+   "instituto_km": 1.2,
+   "instituto_min": 2,
+   "farmacia_km": 0.7,
+   "farmacia_min": 2
+  },
+  "29047": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 1,
+   "hospital_km": 29.4,
+   "hospital_min": 28,
+   "instituto_km": 9.1,
+   "instituto_min": 14,
+   "farmacia_km": 0.6,
+   "farmacia_min": 1
+  },
+  "29048": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 22.7,
+   "hospital_min": 27,
+   "instituto_km": 16.8,
+   "instituto_min": 24,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29049": {
+   "atencion_primaria_km": 0.7,
+   "atencion_primaria_min": 2,
+   "hospital_km": 22.6,
+   "hospital_min": 27,
+   "instituto_km": 1.4,
+   "instituto_min": 3,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29050": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 21.9,
+   "hospital_min": 32,
+   "instituto_km": 16.1,
+   "instituto_min": 25,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29051": {
+   "atencion_primaria_km": 0.4,
+   "atencion_primaria_min": 1,
+   "hospital_km": 2.2,
+   "hospital_min": 3,
+   "instituto_km": 0.6,
+   "instituto_min": 1,
+   "farmacia_km": 0.4,
+   "farmacia_min": 1
+  },
+  "29052": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 20.8,
+   "hospital_min": 29,
+   "instituto_km": 21.8,
+   "instituto_min": 32,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29053": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 27.2,
+   "hospital_min": 26,
+   "instituto_km": 7.2,
+   "instituto_min": 13,
+   "farmacia_km": 0.4,
+   "farmacia_min": 1
+  },
+  "29054": {
+   "atencion_primaria_km": 0.7,
+   "atencion_primaria_min": 2,
+   "hospital_km": 11.3,
+   "hospital_min": 14,
+   "instituto_km": 0.7,
+   "instituto_min": 2,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29055": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 0,
+   "hospital_km": 27.2,
+   "hospital_min": 23,
+   "instituto_km": 4.4,
+   "instituto_min": 8,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29056": {
+   "atencion_primaria_km": 1.6,
+   "atencion_primaria_min": 2,
+   "hospital_km": 37.1,
+   "hospital_min": 42,
+   "instituto_km": 10.8,
+   "instituto_min": 13,
+   "farmacia_km": 0.5,
+   "farmacia_min": 1
+  },
+  "29057": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 2,
+   "hospital_km": 42.1,
+   "hospital_min": 54,
+   "instituto_km": 15.8,
+   "instituto_min": 25,
+   "farmacia_km": 0.6,
+   "farmacia_min": 2
+  },
+  "29058": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 1,
+   "hospital_km": 24.2,
+   "hospital_min": 29,
+   "instituto_km": 11.2,
+   "instituto_min": 16,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29059": {
+   "atencion_primaria_km": 0.4,
+   "atencion_primaria_min": 1,
+   "hospital_km": 23.6,
+   "hospital_min": 23,
+   "instituto_km": 0.4,
+   "instituto_min": 1,
+   "farmacia_km": 0.6,
+   "farmacia_min": 1
+  },
+  "29060": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 0,
+   "hospital_km": 16.8,
+   "hospital_min": 24,
+   "instituto_km": 21.6,
+   "instituto_min": 28,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29061": {
+   "atencion_primaria_km": 0.4,
+   "atencion_primaria_min": 1,
+   "hospital_km": 15.3,
+   "hospital_min": 18,
+   "instituto_km": 17.9,
+   "instituto_min": 22,
+   "farmacia_km": 0.4,
+   "farmacia_min": 1
+  },
+  "29062": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 1,
+   "hospital_km": 14.5,
+   "hospital_min": 22,
+   "instituto_km": 4.7,
+   "instituto_min": 7,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29063": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 23.6,
+   "hospital_min": 29,
+   "instituto_km": 8.3,
+   "instituto_min": 13,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29064": {
+   "atencion_primaria_km": 1.0,
+   "atencion_primaria_min": 2,
+   "hospital_km": 42.1,
+   "hospital_min": 54,
+   "instituto_km": 15.8,
+   "instituto_min": 25,
+   "farmacia_km": 0.6,
+   "farmacia_min": 2
+  },
+  "29065": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 1,
+   "hospital_km": 19.2,
+   "hospital_min": 28,
+   "instituto_km": 24.1,
+   "instituto_min": 33,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29066": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 1,
+   "hospital_km": 14.4,
+   "hospital_min": 21,
+   "instituto_km": 8.2,
+   "instituto_min": 16,
+   "farmacia_km": 2.4,
+   "farmacia_min": 4
+  },
+  "29067": {
+   "atencion_primaria_km": 2.2,
+   "atencion_primaria_min": 3,
+   "hospital_km": 2.7,
+   "hospital_min": 4,
+   "instituto_km": 1.8,
+   "instituto_min": 3,
+   "farmacia_km": 2.3,
+   "farmacia_min": 3
+  },
+  "29068": {
+   "atencion_primaria_km": 1.3,
+   "atencion_primaria_min": 2,
+   "hospital_km": 8.4,
+   "hospital_min": 10,
+   "instituto_km": 1.5,
+   "instituto_min": 3,
+   "farmacia_km": 0.8,
+   "farmacia_min": 1
+  },
+  "29069": {
+   "atencion_primaria_km": 0.8,
+   "atencion_primaria_min": 1,
+   "hospital_km": 2.6,
+   "hospital_min": 5,
+   "instituto_km": 0.9,
+   "instituto_min": 1,
+   "farmacia_km": 1.2,
+   "farmacia_min": 3
+  },
+  "29070": {
+   "atencion_primaria_km": 1.0,
+   "atencion_primaria_min": 3,
+   "hospital_km": 11.1,
+   "hospital_min": 16,
+   "instituto_km": 1.2,
+   "instituto_min": 3,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29071": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 19.7,
+   "hospital_min": 25,
+   "instituto_km": 10.2,
+   "instituto_min": 16,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29072": {
+   "atencion_primaria_km": 1.0,
+   "atencion_primaria_min": 2,
+   "hospital_km": 21.8,
+   "hospital_min": 20,
+   "instituto_km": 0.5,
+   "instituto_min": 1,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29073": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 1,
+   "hospital_km": 18.2,
+   "hospital_min": 23,
+   "instituto_km": 9.4,
+   "instituto_min": 13,
+   "farmacia_km": 0.2,
+   "farmacia_min": 0
+  },
+  "29074": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 25.1,
+   "hospital_min": 30,
+   "instituto_km": 20.5,
+   "instituto_min": 25,
+   "farmacia_km": 0.2,
+   "farmacia_min": 0
+  },
+  "29075": {
+   "atencion_primaria_km": 1.1,
+   "atencion_primaria_min": 3,
+   "hospital_km": 26.7,
+   "hospital_min": 25,
+   "instituto_km": 1.3,
+   "instituto_min": 3,
+   "farmacia_km": 1.0,
+   "farmacia_min": 2
+  },
+  "29076": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 1,
+   "hospital_km": 8.8,
+   "hospital_min": 12,
+   "instituto_km": 8.7,
+   "instituto_min": 11,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29077": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 12.1,
+   "hospital_min": 17,
+   "instituto_km": 16.8,
+   "instituto_min": 21,
+   "farmacia_km": 8.2,
+   "farmacia_min": 13
+  },
+  "29079": {
+   "atencion_primaria_km": 0.4,
+   "atencion_primaria_min": 1,
+   "hospital_km": 26.9,
+   "hospital_min": 35,
+   "instituto_km": 0.5,
+   "instituto_min": 2,
+   "farmacia_km": 0.4,
+   "farmacia_min": 1
+  },
+  "29080": {
+   "atencion_primaria_km": 0.7,
+   "atencion_primaria_min": 1,
+   "hospital_km": 10.0,
+   "hospital_min": 11,
+   "instituto_km": 1.0,
+   "instituto_min": 2,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29081": {
+   "atencion_primaria_km": 0.0,
+   "atencion_primaria_min": 0,
+   "hospital_km": 23.0,
+   "hospital_min": 34,
+   "instituto_km": 27.9,
+   "instituto_min": 38,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29082": {
+   "atencion_primaria_km": 1.0,
+   "atencion_primaria_min": 2,
+   "hospital_km": 10.4,
+   "hospital_min": 12,
+   "instituto_km": 0.5,
+   "instituto_min": 1,
+   "farmacia_km": 0.5,
+   "farmacia_min": 1
+  },
+  "29083": {
+   "atencion_primaria_km": 0.6,
+   "atencion_primaria_min": 2,
+   "hospital_km": 38.9,
+   "hospital_min": 42,
+   "instituto_km": 10.3,
+   "instituto_min": 15,
+   "farmacia_km": 0.6,
+   "farmacia_min": 2
+  },
+  "29084": {
+   "atencion_primaria_km": 0.8,
+   "atencion_primaria_min": 2,
+   "hospital_km": 3.6,
+   "hospital_min": 7,
+   "instituto_km": 0.7,
+   "instituto_min": 2,
+   "farmacia_km": 1.7,
+   "farmacia_min": 4
+  },
+  "29085": {
+   "atencion_primaria_km": 0.0,
+   "atencion_primaria_min": 0,
+   "hospital_km": 28.3,
+   "hospital_min": 45,
+   "instituto_km": 9.8,
+   "instituto_min": 16,
+   "farmacia_km": 0.2,
+   "farmacia_min": 1
+  },
+  "29086": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 15.2,
+   "hospital_min": 23,
+   "instituto_km": 8.8,
+   "instituto_min": 16,
+   "farmacia_km": 0.5,
+   "farmacia_min": 1
+  },
+  "29087": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 28.6,
+   "hospital_min": 40,
+   "instituto_km": 12.7,
+   "instituto_min": 21,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29088": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 1,
+   "hospital_km": 29.7,
+   "hospital_min": 29,
+   "instituto_km": 0.9,
+   "instituto_min": 2,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29089": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 1,
+   "hospital_km": 51.5,
+   "hospital_min": 53,
+   "instituto_km": 0.5,
+   "instituto_min": 2,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29090": {
+   "atencion_primaria_km": 0.6,
+   "atencion_primaria_min": 2,
+   "hospital_km": 38.6,
+   "hospital_min": 48,
+   "instituto_km": 8.6,
+   "instituto_min": 9,
+   "farmacia_km": 0.4,
+   "farmacia_min": 1
+  },
+  "29091": {
+   "atencion_primaria_km": 0.7,
+   "atencion_primaria_min": 2,
+   "hospital_km": 18.4,
+   "hospital_min": 17,
+   "instituto_km": 0.9,
+   "instituto_min": 2,
+   "farmacia_km": 1.0,
+   "farmacia_min": 2
+  },
+  "29092": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 15.0,
+   "hospital_min": 20,
+   "instituto_km": 8.9,
+   "instituto_min": 15,
+   "farmacia_km": 0.2,
+   "farmacia_min": 0
+  },
+  "29093": {
+   "atencion_primaria_km": 0.7,
+   "atencion_primaria_min": 1,
+   "hospital_km": 24.1,
+   "hospital_min": 30,
+   "instituto_km": 18.7,
+   "instituto_min": 21,
+   "farmacia_km": 0.7,
+   "farmacia_min": 1
+  },
+  "29094": {
+   "atencion_primaria_km": 0.9,
+   "atencion_primaria_min": 2,
+   "hospital_km": 3.8,
+   "hospital_min": 7,
+   "instituto_km": 0.7,
+   "instituto_min": 2,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29095": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 30.5,
+   "hospital_min": 28,
+   "instituto_km": 0.3,
+   "instituto_min": 1,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29096": {
+   "atencion_primaria_km": 0.1,
+   "atencion_primaria_min": 0,
+   "hospital_km": 22.3,
+   "hospital_min": 20,
+   "instituto_km": 0.3,
+   "instituto_min": 1,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29097": {
+   "atencion_primaria_km": 0.5,
+   "atencion_primaria_min": 1,
+   "hospital_km": 31.6,
+   "hospital_min": 27,
+   "instituto_km": 0.5,
+   "instituto_min": 1,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29098": {
+   "atencion_primaria_km": 0.6,
+   "atencion_primaria_min": 1,
+   "hospital_km": 25.2,
+   "hospital_min": 26,
+   "instituto_km": 14.0,
+   "instituto_min": 15,
+   "farmacia_km": 0.6,
+   "farmacia_min": 1
+  },
+  "29099": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 1,
+   "hospital_km": 15.2,
+   "hospital_min": 20,
+   "instituto_km": 10.7,
+   "instituto_min": 14,
+   "farmacia_km": 0.4,
+   "farmacia_min": 1
+  },
+  "29100": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 0,
+   "hospital_km": 37.7,
+   "hospital_min": 41,
+   "instituto_km": 0.0,
+   "instituto_min": 0,
+   "farmacia_km": 0.0,
+   "farmacia_min": 0
+  },
+  "29901": {
+   "atencion_primaria_km": 0.6,
+   "atencion_primaria_min": 2,
+   "hospital_km": 2.9,
+   "hospital_min": 6,
+   "instituto_km": 1.8,
+   "instituto_min": 4,
+   "farmacia_km": 0.0,
+   "farmacia_min": 0
+  },
+  "29902": {
+   "atencion_primaria_km": 0.3,
+   "atencion_primaria_min": 1,
+   "hospital_km": 21.2,
+   "hospital_min": 27,
+   "instituto_km": 0.6,
+   "instituto_min": 2,
+   "farmacia_km": 0.3,
+   "farmacia_min": 1
+  },
+  "29903": {
+   "atencion_primaria_km": 0.4,
+   "atencion_primaria_min": 1,
+   "hospital_km": 25.3,
+   "hospital_min": 26,
+   "instituto_km": 15.7,
+   "instituto_min": 15,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  },
+  "29904": {
+   "atencion_primaria_km": 0.2,
+   "atencion_primaria_min": 1,
+   "hospital_km": 30.8,
+   "hospital_min": 36,
+   "instituto_km": 20.0,
+   "instituto_min": 27,
+   "farmacia_km": 0.1,
+   "farmacia_min": 0
+  }
+ }
+}

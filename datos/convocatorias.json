@@ -7,7 +7,7 @@
   "estatal": {
    "total_api": 1534,
    "candidatas": 1534,
-   "incluidas": 39
+   "incluidas": 40
   },
   "andalucia": {
    "total_api": 10550,
@@ -18,12 +18,17 @@
    "total_api": 41187,
    "candidatas": 154,
    "incluidas": 8
+  },
+  "otros": {
+   "total_api": 145,
+   "candidatas": 45,
+   "incluidas": 0
   }
  },
  "descartes_por_motivo": {
-  "Concesión directa": 1690,
-  "Sin mención a entidades locales (metadatos ni documentos)": 300,
-  "Ámbito fuera de Málaga": 56
+  "Concesión directa": 1724,
+  "Sin mención a entidades locales (metadatos ni documentos)": 303,
+  "Ámbito fuera de Málaga": 63
  },
  "pendientes_triaje_ia": [
   "871620",
@@ -9352,6 +9357,14 @@
   }
  ],
  "metadatos": {
+  "945340": {
+   "organo": {
+    "nivel1": "ESTADO",
+    "nivel2": "MINISTERIO DE CULTURA",
+    "nivel3": "DIRECCIÓN GENERAL DEL LIBRO, DEL CÓMIC Y DE LA LECTURA"
+   },
+   "fecha_inicio": null
+  },
   "931934": {
    "organo": {
     "nivel1": "ESTADO",

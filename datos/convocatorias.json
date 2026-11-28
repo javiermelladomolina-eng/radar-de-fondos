@@ -1,29 +1,29 @@
 {
- "fecha_descarga": "2026-11-27",
- "desde": "27/11/2025",
- "hasta": "27/11/2026",
- "fecha_proceso": "2026-11-27",
+ "fecha_descarga": "2026-11-28",
+ "desde": "28/11/2025",
+ "hasta": "28/11/2026",
+ "fecha_proceso": "2026-11-28",
  "recuentos": {
   "estatal": {
-   "total_api": 1531,
-   "candidatas": 1531,
+   "total_api": 1534,
+   "candidatas": 1534,
    "incluidas": 15
   },
   "andalucia": {
-   "total_api": 10533,
-   "candidatas": 433,
+   "total_api": 10550,
+   "candidatas": 432,
    "incluidas": 13
   },
   "diputacion_malaga": {
-   "total_api": 41223,
+   "total_api": 41187,
    "candidatas": 154,
    "incluidas": 7
   }
  },
  "descartes_por_motivo": {
-  "Concesión directa": 1686,
-  "Sin mención a entidades locales (metadatos ni documentos)": 340,
-  "Ámbito fuera de Málaga": 57
+  "Concesión directa": 1690,
+  "Sin mención a entidades locales (metadatos ni documentos)": 339,
+  "Ámbito fuera de Málaga": 56
  },
  "convocatorias": [
   {
@@ -174,7 +174,7 @@
     "descartados": 0,
     "es_para_entidades_locales": false
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -462,7 +462,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -809,7 +809,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -922,7 +922,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -1044,7 +1044,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -1167,7 +1167,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -1345,7 +1345,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -1525,7 +1525,7 @@
     "descartados": 0,
     "es_para_entidades_locales": false
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -1703,7 +1703,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -1838,7 +1838,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -1942,7 +1942,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -2096,7 +2096,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -2219,7 +2219,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -2366,7 +2366,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -2480,7 +2480,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -2821,7 +2821,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -2846,7 +2846,7 @@
    "fecha_fin": "2026-12-22",
    "estado": "abierta",
    "abierto_bdns": false,
-   "dias_restantes": 25,
+   "dias_restantes": 24,
    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942327",
    "url_bases": "https://www.bopmalaga.es/edicto.php?edicto=20240430-01616-2024-00",
    "documentos": [
@@ -2976,7 +2976,7 @@
     "descartados": 0,
     "es_para_entidades_locales": false
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -3111,7 +3111,7 @@
     "descartados": 0,
     "es_para_entidades_locales": false
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -3402,7 +3402,7 @@
     "descartados": 0,
     "es_para_entidades_locales": false
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -3612,7 +3612,7 @@
     "descartados": 0,
     "es_para_entidades_locales": false
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -3777,7 +3777,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -3910,7 +3910,7 @@
     "descartados": 0,
     "es_para_entidades_locales": true
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   },
   {
@@ -4045,7 +4045,7 @@
     "descartados": 0,
     "es_para_entidades_locales": false
    },
-   "fecha_descarga": "2026-11-27",
+   "fecha_descarga": "2026-11-28",
    "fuente": "BDNS (IGAE, Ministerio de Hacienda)"
   }
  ],

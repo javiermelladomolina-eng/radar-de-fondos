@@ -1,4 +1,4 @@
-import{i as l,p as r}from"./tema-ClLoiGf1.js";const c=a=>`<i data-lucide="${a}" class="rf-icono rf-icono--sm" aria-hidden="true"></i>`,p="rf-boton rf-boton--secundario",u={C:["Cumple","cumple","circle-check"],A:["Casi cumple","casi","triangle-alert"],N:["No cumple","no","octagon-x"],S:["Sin datos","sindatos","circle-dashed"]},m=(a,s,e,t)=>{const[o,n,i]=u[a];return`<span class="rf-estado rf-estado--${t??n}">${s??c(i)}${e??o}</span>`},f=`
+import{i as l,p as r}from"./tema-DzFK5VS-.js";const c=a=>`<i data-lucide="${a}" class="rf-icono rf-icono--sm" aria-hidden="true"></i>`,p="rf-boton rf-boton--secundario",u={C:["Cumple","cumple","circle-check"],A:["Casi cumple","casi","triangle-alert"],N:["No cumple","no","octagon-x"],S:["Sin datos","sindatos","circle-dashed"]},m=(a,s,e,t)=>{const[o,n,i]=u[a];return`<span class="rf-estado rf-estado--${t??n}">${s??c(i)}${e??o}</span>`},f=`
       <details class="app-tema">
         <summary class="${p}" aria-label="Tema"><span class="app-tema-icono"></span><span class="app-accion-texto">Tema</span></summary>
         <div class="app-tema-opciones" role="group" aria-label="Tema">

@@ -6,12 +6,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Metodología de Radar de Fondos · Radar de Fondos</title>
+  <meta name="description" content="Consulta cómo Radar de Fondos calcula los indicadores y contrasta los requisitos de las ayudas con información municipal.">
   <link rel="icon" href="./favicon.svg">
   <script type="module" crossorigin src="./assets/tema-DzFK5VS-.js"></script>
   <script type="module" crossorigin src="./assets/cabecera-uBn_TwrW.js"></script>
   <script type="module" crossorigin src="./assets/documento-Dd04bE64.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/tema-BFaaTR_Y.css">
   <link rel="stylesheet" crossorigin href="./assets/cabecera-C85A9zPX.css">
+  <link rel="canonical" href="https://javiermelladomolina-eng.github.io/radar-de-fondos/metodologia.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Metodología de Radar de Fondos · Radar de Fondos">
+  <meta property="og:description" content="Consulta cómo Radar de Fondos calcula los indicadores y contrasta los requisitos de las ayudas con información municipal.">
+  <meta property="og:url" content="https://javiermelladomolina-eng.github.io/radar-de-fondos/metodologia.html">
+  <meta property="og:image" content="https://javiermelladomolina-eng.github.io/radar-de-fondos/marca/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Radar de Fondos · Convocatorias para ayuntamientos de Málaga">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Metodología de Radar de Fondos · Radar de Fondos">
+  <meta name="twitter:description" content="Consulta cómo Radar de Fondos calcula los indicadores y contrasta los requisitos de las ayudas con información municipal.">
+  <meta name="twitter:image" content="https://javiermelladomolina-eng.github.io/radar-de-fondos/marca/og.png">
+  <meta name="twitter:image:alt" content="Radar de Fondos · Convocatorias para ayuntamientos de Málaga">
 </head>
 <body>
   <a class="rf-saltar" href="#contenido">Saltar al contenido</a>
@@ -39,6 +55,8 @@
 <li><a href="#10-trabajo-futuro">Trabajo futuro</a></li>
 <li><a href="#11-referencias">Referencias</a></li>
 <li><a href="#elegibilidad-completa-y-dictamen">Elegibilidad completa y dictamen</a></li>
+<li><a href="#inteligencia-territorial-y-exportaciones-sig">Inteligencia territorial y exportaciones SIG</a></li>
+<li><a href="#deuda-municipal-y-detección-temprana-en-el-boe">Deuda municipal y detección temprana en el BOE</a></li>
 </ol>
 <h2 class="rf-h2" id="1-objeto-y-ámbito">1. Objeto y ámbito</h2>
 <p>Radar de Fondos cruza requisitos de convocatorias públicas con indicadores territoriales para apoyar la revisión de oportunidades. El piloto abarca 103 municipios de Málaga y convocatorias de ámbito estatal, autonómico andaluz y provincial. La unidad de evaluación es la pareja municipio–convocatoria. El encaje y el semáforo describen el resultado de los criterios que se han podido extraer y comprobar.</p>
@@ -472,6 +490,26 @@
 <h2 class="rf-h2" id="salud-de-las-fuentes-y-seguimiento-de-las-lecturas">Salud de las fuentes y seguimiento de las lecturas</h2>
 <p>El panel usa fechas de las descargas procesadas y recuentos de convocatorias, concesiones o municipios con datos. El umbral de antigüedad es de dos días para el catálogo BDNS, siete para sus concesiones y 365 para los datos territoriales. Sin descarga procesada o si falla la descarga diaria de convocatorias, la fuente queda señalada como «FALLO». El panel muestra la última actualización diaria y las comprobaciones disponibles. El consumo y el coste de IA se muestran como desconocidos cuando no se registran.</p>
 <p>La actualización diaria compara el SHA-256 del texto en UTF-8, con saltos de línea normalizados, con el de la última lectura de cada tipo. Las lecturas antiguas con un archivo de texto disponible se toman como punto de partida al crear el registro. Cuando cambia el texto, la lectura anterior queda pendiente de renovación. La segunda lectura se hace a ciegas una vez actualizada la primera.</p>
+<h2 class="rf-h2" id="inteligencia-territorial-y-exportaciones-sig">Inteligencia territorial y exportaciones SIG</h2>
+<p>Las señales usan percentiles lineales de los municipios de la provincia con datos. En la cola baja, P10, P20 y P25 marcan gravedad alta, media y baja. En la cola alta se usan P90, P80 y P75. Se aplica el nivel más alto alcanzado. Las distribuciones constantes no distinguen municipios. La pérdida de población requiere una variación negativa a diez años y al menos tres años consecutivos de descenso. Se omiten las series marcadas para revisión o de baja fiabilidad. La Red Natura 2000 requiere superficie positiva y se interpreta como una necesidad potencial de gestión. Para accesibilidad se usan exclusivamente las rutas por carretera disponibles en la instantánea OSRM, calculadas desde la cabecera hacia los servicios candidatos de DERA.</p>
+<p>Se indica la población municipal como referencia. Para el envejecimiento se estima el número de personas de 65 años o más multiplicando la proporción del ADRH por el padrón del mismo año, si existe. Las diferencias de cobertura entre ambas fuentes y el redondeo hacen que sea aproximado. Los demás indicadores carecen de un recuento de personas afectadas.</p>
+<p>La financiación relacionada se identifica por términos temáticos en título, finalidad o citas de criterios territoriales. Los límites de población pueden complementar una coincidencia en despoblación. El resultado indica el motivo del vínculo, el plazo y el veredicto de elegibilidad. Quedan fuera únicamente los veredictos «No puede presentarse». La relación no acredita que el proyecto concreto sea subvencionable.</p>
+<p>Los municipios parecidos se ordenan por la raíz de la media de las diferencias cuadráticas estandarizadas por la desviación típica provincial. Se aplica logaritmo a la población. Entran también densidad, porcentaje de 65 o más años, renta, variación demográfica a diez años, altitud de la cabecera, Red Natura y distancia por carretera al hospital. Se exigen seis variables comunes con dispersión provincial. Se muestran hasta cinco municipios y las tres variables con menor diferencia. Las concesiones corresponden a ayuntamientos identificados en las descargas locales de BDNS y en las ediciones anteriores enlazadas por el módulo de recurrencia.</p>
+<p>El listado para entrega en mano toma convocatorias con al menos cinco ayuntamientos de Málaga identificados como beneficiarios en el resumen local. Incluye los municipios con veredicto «Puede presentarse» o «Puede si confirma» sin concesión identificada en esa edición. Se entrega en el documento y en el CSV de <code>salidas/</code>.</p>
+<p>La cooperación propone parejas que comparten un tramo de frontera según los límites IGN y tienen un veredicto «Puede» o «Puede si confirma» en una convocatoria no cerrada con evidencia textual de agrupaciones o proyectos supramunicipales. Se indica la cita y, si existe, la necesidad común. Las propuestas requieren comprobar la admisión y las condiciones de la solicitud conjunta.</p>
+<p><code>python tareas.py exportar</code> guarda en <code>salidas/sig/</code> límites, indicadores, señales y recuentos por veredicto para todo el catálogo local. El GeoPackage usa EPSG:25830 y el GeoJSON EPSG:4326. El CSV contiene longitud y latitud de las cabeceras en EPSG:4326. La copia web usa los límites generalizados existentes y omite las series anuales. Los metadatos conservan procedencia, fechas disponibles y límites de uso.</p>
+<h2 class="rf-h2" id="deuda-municipal-y-detección-temprana-en-el-boe">Deuda municipal y detección temprana en el BOE</h2>
+<ul>
+<li>Hacienda publica la deuda viva al cierre del ejercicio en miles de euros. Se leen las dos columnas del PDF por separado y se cruza el código de provincia y municipio con el Padrón INE. En Málaga se comprueba la lista de 103 municipios y se guardan los códigos y nombres que falten. Solo se registra cero cuando figura en el PDF.</li>
+<li>La deuda por habitante usa euros y el último total del Padrón disponible hasta el ejercicio de la deuda. Cada dato indica ambos años. La mediana y el percentil 90 se calculan sobre los municipios de la provincia con cociente válido. El indicador «Endeudamiento alto» se activa desde el percentil 90 cuando hay valores distintos.</li>
+<li>Solo deuda. No hay datos abiertos recientes de inversión por municipio. En las convocatorias con aportación propia obligatoria, el importe por habitante sirve de contexto para valorar la cofinanciación. El veredicto usa los requisitos de las bases.</li>
+<li>Se consultan 14 días naturales, incluido el de la actualización, y se buscan títulos que mencionen subvenciones o ayudas y entidades locales, ayuntamientos o municipios. Se busca el identificador BDNS en el título o en el texto oficial y se comprueba contra el catálogo local. Una detección puede estar fuera del catálogo por el ámbito del piloto, por un desfase temporal o por los filtros. La BDNS sigue siendo la fuente de referencia.</li>
+</ul>
+<h2 class="rf-h2" id="ayudas-anuales-y-calendario-de-2027">Ayudas anuales y calendario de 2027</h2>
+<p>Se parte de las parejas de ediciones de <code>recurrencia.json</code>, contrastadas por organismo, línea, bases y parecido del título en la BDNS. Para estimar la siguiente edición se toma el mes de apertura de la edición más reciente o, en su defecto, el mes de registro en la BDNS o el de cierre, y se añade un año. El mes es orientativo y debe confirmarse cuando se publique la convocatoria. «Mis oportunidades» guarda esa estimación con precisión de mes y permite introducir una fecha confirmada.</p>
+<p>Los veredictos se refieren a las bases analizadas de la edición más reciente. Se cuentan por separado «Puede presentarse» y «Puede si confirma». La condición clave es el primer requisito pendiente de confirmación de categoría D o B en el dictamen de cada municipio. El calendario agrupa los recuentos por condición si hay varias.</p>
+<p>«La obtuvieron» cuenta una vez a cada ayuntamiento con concesión identificada en cualquiera de las dos ediciones. «Oportunidad para 2027» cuenta los municipios de ambos veredictos favorables sin concesión identificada en ninguna. Los resúmenes pueden omitir concesiones pendientes de publicar, denominaciones no reconocidas y otras entidades del municipio. La BDNS publica concesiones. El calendario no permite conocer quién solicitó la ayuda ni inferir que fue denegada.</p>
+<p>El importe es la mediana de las concesiones a entidades locales en la edición actual. Si esa mediana no está disponible, se usa la de la edición anterior y se identifica su BDNS. El calendario y su CSV públicos muestran recuentos agregados.</p>
   </main>
   <footer class="rf-pie-sitio">
     <nav class="rf-enlaces-pie" aria-label="Información del sitio"><a href="./metodologia.html">Metodología</a><a href="./accesibilidad.html">Accesibilidad</a><a href="./aviso-legal.html">Aviso legal y privacidad</a> <a href="./estado.html">Estado del sistema</a></nav>

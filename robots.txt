@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://javiermelladomolina-eng.github.io/radar-de-fondos/sitemap.xml

@@ -2,7 +2,7 @@
  "fecha_descarga": "2026-11-28",
  "desde": "28/11/2025",
  "hasta": "28/11/2026",
- "fecha_proceso": "2026-11-28",
+ "fecha_proceso": "2026-11-29",
  "recuentos": {
   "estatal": {
    "total_api": 1534,
@@ -8038,7 +8038,7 @@
    "fecha_fin": "2026-12-22",
    "estado": "abierta",
    "abierto_bdns": false,
-   "dias_restantes": 24,
+   "dias_restantes": 23,
    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942327",
    "url_bases": "https://www.bopmalaga.es/edicto.php?edicto=20240430-01616-2024-00",
    "documentos": [

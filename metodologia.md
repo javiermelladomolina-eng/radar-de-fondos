@@ -14,6 +14,8 @@
 10. [Trabajo futuro](#10-trabajo-futuro)
 11. [Referencias](#11-referencias)
 12. [Elegibilidad completa y dictamen](#elegibilidad-completa-y-dictamen)
+13. [Inteligencia territorial y exportaciones SIG](#inteligencia-territorial-y-exportaciones-sig)
+14. [Deuda municipal y detección temprana en el BOE](#deuda-municipal-y-detección-temprana-en-el-boe)
 
 ## 1. Objeto y ámbito
 
@@ -260,7 +262,7 @@ Cuando se puede estimar la puntuación territorial, el nivel es **favorable** a 
 
 **Validación con la realidad.** Con las concesiones publicadas en la BDNS se comprueba que el motor no excluye a quien sí obtuvo la ayuda: de 147 casos reales (ayuntamiento de Málaga × convocatoria concedida), el motor considera aptos los 147 (100 %; `python -m radar.validacion`, detalle en docs/VALIDACION_CONCESIONES.md). La prueba no mide los falsos positivos, porque la BDNS no publica quién se presentó y fue rechazado.
 
-**Cobertura del 28-11-2026.** El catálogo BDNS tiene 75 convocatorias. La doble lectura comparó 74 y señaló 18 por diferencias en requisitos decisivos. La ventana histórica dio 32 coincidencias automáticas por organismo y título. Son referencias para preparar una posible edición futura. [Doble lectura](DOBLE_LECTURA.md) · [Revisión de recurrencias](revisiones/recurrencia-revision.md).
+**Cobertura del 28-11-2026.** El catálogo BDNS tiene 75 convocatorias. La doble lectura comparó 74 y señaló 18 por diferencias en requisitos decisivos. La ventana histórica dio 32 coincidencias automáticas por organismo y título. Son referencias para preparar una posible edición futura. Doble lectura (docs/DOBLE_LECTURA.md) · Revisión de recurrencias (docs/revisiones/recurrencia-revision.md).
 
 Los requisitos y criterios proceden de la lectura asistida de las bases con Codex y la comprobación literal de las citas. Se descartaron 21 de 1.086 citas. El histórico procede de las concesiones de la BDNS. [Aviso legal de la BDNS](https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal)
 
@@ -283,3 +285,26 @@ Los pesos se normalizan para sumar 100. Un factor desconocido se muestra como «
 El panel usa fechas de las descargas procesadas y recuentos de convocatorias, concesiones o municipios con datos. El umbral de antigüedad es de dos días para el catálogo BDNS, siete para sus concesiones y 365 para los datos territoriales. Sin descarga procesada o si falla la descarga diaria de convocatorias, la fuente queda señalada como «FALLO». El panel muestra la última actualización diaria y las comprobaciones disponibles. El consumo y el coste de IA se muestran como desconocidos cuando no se registran.
 
 La actualización diaria compara el SHA-256 del texto en UTF-8, con saltos de línea normalizados, con el de la última lectura de cada tipo. Las lecturas antiguas con un archivo de texto disponible se toman como punto de partida al crear el registro. Cuando cambia el texto, la lectura anterior queda pendiente de renovación. La segunda lectura se hace a ciegas una vez actualizada la primera.
+
+## Inteligencia territorial y exportaciones SIG
+
+Las señales usan percentiles lineales de los municipios de la provincia con datos. En la cola baja, P10, P20 y P25 marcan gravedad alta, media y baja. En la cola alta se usan P90, P80 y P75. Se aplica el nivel más alto alcanzado. Las distribuciones constantes no distinguen municipios. La pérdida de población requiere una variación negativa a diez años y al menos tres años consecutivos de descenso. Se omiten las series marcadas para revisión o de baja fiabilidad. La Red Natura 2000 requiere superficie positiva y se interpreta como una necesidad potencial de gestión. Para accesibilidad se usan exclusivamente las rutas por carretera disponibles en la instantánea OSRM, calculadas desde la cabecera hacia los servicios candidatos de DERA.
+
+Se indica la población municipal como referencia. Para el envejecimiento se estima el número de personas de 65 años o más multiplicando la proporción del ADRH por el padrón del mismo año, si existe. Las diferencias de cobertura entre ambas fuentes y el redondeo hacen que sea aproximado. Los demás indicadores carecen de un recuento de personas afectadas.
+
+La financiación relacionada se identifica por términos temáticos en título, finalidad o citas de criterios territoriales. Los límites de población pueden complementar una coincidencia en despoblación. El resultado indica el motivo del vínculo, el plazo y el veredicto de elegibilidad. Quedan fuera únicamente los veredictos «No puede presentarse». La relación no acredita que el proyecto concreto sea subvencionable.
+
+Los municipios parecidos se ordenan por la raíz de la media de las diferencias cuadráticas estandarizadas por la desviación típica provincial. Se aplica logaritmo a la población. Entran también densidad, porcentaje de 65 o más años, renta, variación demográfica a diez años, altitud de la cabecera, Red Natura y distancia por carretera al hospital. Se exigen seis variables comunes con dispersión provincial. Se muestran hasta cinco municipios y las tres variables con menor diferencia. Las concesiones corresponden a ayuntamientos identificados en las descargas locales de BDNS y en las ediciones anteriores enlazadas por el módulo de recurrencia.
+
+El cruce de concesiones toma convocatorias cerradas con concesiones publicadas y municipios con veredicto «Puede» o «Puede si confirma». Excluye a los ayuntamientos identificados como beneficiarios en el resumen local, que puede omitir denominaciones no reconocidas u otras entidades del municipio. La etiqueta «Elegible sin constancia de concesión (no implica que no la solicitara ni que se la denegaran)» expresa el límite de la comparación.
+
+La cooperación propone parejas que comparten un tramo de frontera según los límites IGN y tienen un veredicto «Puede» o «Puede si confirma» en una convocatoria no cerrada con evidencia textual de agrupaciones o proyectos supramunicipales. Se indica la cita y, si existe, la necesidad común. Las propuestas requieren comprobar la admisión y las condiciones de la solicitud conjunta.
+
+`python tareas.py exportar` guarda en `salidas/sig/` límites, indicadores, señales y recuentos por veredicto para todo el catálogo local. El GeoPackage usa EPSG:25830 y el GeoJSON EPSG:4326. El CSV contiene longitud y latitud de las cabeceras en EPSG:4326. La copia web usa los límites generalizados existentes y omite las series anuales. Los metadatos conservan procedencia, fechas disponibles y límites de uso.
+
+## Deuda municipal y detección temprana en el BOE
+
+- Hacienda publica la deuda viva al cierre del ejercicio en miles de euros. Se leen las dos columnas del PDF por separado y se cruza el código de provincia y municipio con el Padrón INE. En Málaga se comprueba la lista de 103 municipios y se guardan los códigos y nombres que falten. Solo se registra cero cuando figura en el PDF.
+- La deuda por habitante usa euros y el último total del Padrón disponible hasta el ejercicio de la deuda. Cada dato indica ambos años. La mediana y el percentil 90 se calculan sobre los municipios de la provincia con cociente válido. El indicador «Endeudamiento alto» se activa desde el percentil 90 cuando hay valores distintos.
+- Solo deuda. No hay datos abiertos recientes de inversión por municipio. En las convocatorias con aportación propia obligatoria, el importe por habitante sirve de contexto para valorar la cofinanciación. El veredicto usa los requisitos de las bases.
+- Se consultan 14 días naturales, incluido el de la actualización, y se buscan títulos que mencionen subvenciones o ayudas y entidades locales, ayuntamientos o municipios. Se busca el identificador BDNS en el título o en el texto oficial y se comprueba contra el catálogo local. Una detección puede estar fuera del catálogo por el ámbito del piloto, por un desfase temporal o por los filtros. La BDNS sigue siendo la fuente de referencia.

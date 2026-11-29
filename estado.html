@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Estado del sistema · Radar de Fondos</title>
   <link rel="icon" href="./favicon.svg">
-  <script type="module" crossorigin src="./assets/estado-D9NT2RBr.js"></script>
+  <script type="module" crossorigin src="./assets/estado-BECuNhpQ.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/tema-DzFK5VS-.js">
   <link rel="modulepreload" crossorigin href="./assets/cabecera-uBn_TwrW.js">
   <link rel="modulepreload" crossorigin href="./assets/datos-PpBQ1M2R.js">
@@ -24,6 +24,11 @@
     <p>«No hay datos» indica que falta información para evaluar el estado. «No hay oportunidades» indica que el catálogo disponible y vigente tiene cero convocatorias abiertas.</p>
     <p id="estado-carga" role="status">Cargando estado del sistema…</p>
     <div id="estado-datos"></div>
+    <section aria-labelledby="boe-titulo">
+      <h2 class="rf-h2" id="boe-titulo">Convocatorias detectadas en el BOE (últimos 14 días)</h2>
+      <p id="boe-carga" role="status">Cargando detecciones…</p>
+      <ul id="boe-detecciones" hidden></ul>
+    </section>
     <noscript><p>No hay datos visibles. Activa JavaScript para consultar el estado.</p></noscript>
   </main>
   <footer class="rf-pie-sitio">

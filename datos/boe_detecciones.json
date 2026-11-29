@@ -1,0 +1,41 @@
+{
+ "fuente": "Agencia Estatal BOE · Sumario diario",
+ "url": "https://www.boe.es/datosabiertos/api/boe/sumario/{fecha}",
+ "licencia": "Según aviso legal",
+ "desde": "2026-11-16",
+ "hasta": "2026-11-29",
+ "anyo": 2026,
+ "fecha_descarga": "2026-11-29",
+ "sumarios": {
+  "2026-11-28": "2026-11-29",
+  "2026-11-27": "2026-11-29",
+  "2026-11-26": "2026-11-29",
+  "2026-11-25": "2026-11-29",
+  "2026-11-24": "2026-11-29",
+  "2026-11-23": "2026-11-29",
+  "2026-11-21": "2026-11-29",
+  "2026-11-20": "2026-11-29",
+  "2026-11-19": "2026-11-29",
+  "2026-11-18": "2026-11-29",
+  "2026-11-17": "2026-11-29",
+  "2026-11-16": "2026-11-29"
+ },
+ "dias_sin_sumario": [
+  "2026-11-29",
+  "2026-11-22"
+ ],
+ "errores": [],
+ "limitacion": "Detección por palabras del título. El catálogo BDNS sigue siendo la referencia.",
+ "detecciones": [
+  {
+   "identificador": "BOE-B-2026-39045",
+   "titulo": "Extracto de la Resolución de 24 de noviembre de 2026, de la Secretaría de Estado de Política Territorial, por la que se declara la disponibilidad de una cuantía adicional para las ayudas a entidades locales previstas en el artículo 7 del Real Decreto-ley 5/2026, de 17 de febrero.",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-B-2026-39045",
+   "fecha_publicacion": "2026-11-26",
+   "fecha_descarga": "2026-11-29",
+   "fecha_descarga_texto": "2026-11-29",
+   "numero_bdns": "896524",
+   "en_catalogo_bdns": false
+  }
+ ]
+}

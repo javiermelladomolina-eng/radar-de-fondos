@@ -1,7 +1,7 @@
 {
  "fuente": "OSRM (router.project-osrm.org) · © OpenStreetMap contributors (ODbL) · perfil coche",
  "metodo": "Ruta más rápida a los 3 servicios más cercanos en línea recta (capas DERA, IECA)",
- "fecha": "2026-11-28",
+ "fecha": "2026-11-29",
  "municipios": {
   "29001": {
    "atencion_primaria_km": 0.3,

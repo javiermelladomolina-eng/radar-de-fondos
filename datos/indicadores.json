@@ -69,7 +69,8 @@
   "cortes_etiquetas": {
    "lejos_hospital_p90": 21.73,
    "lejos_instituto_p90": 10.17
-  }
+  },
+  "deuda_viva_eur_hab": 0.0
  },
  "municipios": [
   {
@@ -178,7 +179,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Entre los más alejados de un hospital (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 5426
   },
   {
    "codigo_ine": "29002",
@@ -289,7 +295,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Muy envejecido",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 2671
   },
   {
    "codigo_ine": "29003",
@@ -399,7 +410,12 @@
     "Muy envejecido",
     "Entre los más alejados de un hospital (10 %)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1034
   },
   {
    "codigo_ine": "29004",
@@ -507,7 +523,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Pequeño municipio con pérdida sostenida",
     "Entre los más alejados de un hospital (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 358
   },
   {
    "codigo_ine": "29005",
@@ -610,7 +631,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 1268000,
+   "deuda_viva_eur_hab": 178.5161199493172,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 7103
   },
   {
    "codigo_ine": "29006",
@@ -717,7 +743,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 816
   },
   {
    "codigo_ine": "29007",
@@ -822,7 +853,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 94000,
+   "deuda_viva_eur_hab": 2.0858296720365685,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 45066
   },
   {
    "codigo_ine": "29008",
@@ -925,7 +961,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 10016000,
+   "deuda_viva_eur_hab": 363.5307781649245,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 27552
   },
   {
    "codigo_ine": "29009",
@@ -1028,7 +1069,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1959
   },
   {
    "codigo_ine": "29010",
@@ -1136,7 +1182,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Pequeño municipio con pérdida sostenida",
     "Entre los más alejados de un hospital (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1876
   },
   {
    "codigo_ine": "29011",
@@ -1242,7 +1293,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 4269
   },
   {
    "codigo_ine": "29012",
@@ -1349,7 +1405,12 @@
    "espacio_natural_relevante": false,
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 13650
   },
   {
    "codigo_ine": "29013",
@@ -1455,7 +1516,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 3048000,
+   "deuda_viva_eur_hab": 1433.0042313117067,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 2127
   },
   {
    "codigo_ine": "29014",
@@ -1565,7 +1631,12 @@
     "Muy baja densidad",
     "Muy envejecido",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 242
   },
   {
    "codigo_ine": "29015",
@@ -1672,7 +1743,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 7012000,
+   "deuda_viva_eur_hab": 167.5547802814882,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 41849
   },
   {
    "codigo_ine": "29016",
@@ -1778,7 +1854,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 441
   },
   {
    "codigo_ine": "29017",
@@ -1886,7 +1967,12 @@
    "espacio_natural_relevante": false,
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 8105
   },
   {
    "codigo_ine": "29018",
@@ -1996,7 +2082,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Entre los más alejados de un hospital (10 %)",
     "Entre los más alejados de un instituto (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 2524
   },
   {
    "codigo_ine": "29019",
@@ -2102,7 +2193,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1291
   },
   {
    "codigo_ine": "29020",
@@ -2205,7 +2301,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 24000,
+   "deuda_viva_eur_hab": 5.927389478883675,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 4049
   },
   {
    "codigo_ine": "29021",
@@ -2311,7 +2412,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 129000,
+   "deuda_viva_eur_hab": 767.8571428571429,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 168
   },
   {
    "codigo_ine": "29022",
@@ -2419,7 +2525,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Baja densidad",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 226
   },
   {
    "codigo_ine": "29023",
@@ -2528,7 +2639,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 9472
   },
   {
    "codigo_ine": "29024",
@@ -2638,7 +2754,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 144000,
+   "deuda_viva_eur_hab": 313.04347826086956,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 460
   },
   {
    "codigo_ine": "29025",
@@ -2741,7 +2862,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 470000,
+   "deuda_viva_eur_hab": 5.999642574484924,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 78338
   },
   {
    "codigo_ine": "29026",
@@ -2844,7 +2970,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1560
   },
   {
    "codigo_ine": "29027",
@@ -2947,7 +3078,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 1363000,
+   "deuda_viva_eur_hab": 425.9375,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3200
   },
   {
    "codigo_ine": "29028",
@@ -3058,7 +3194,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Pequeño municipio con pérdida sostenida",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 294000,
+   "deuda_viva_eur_hab": 206.02662929222146,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1427
   },
   {
    "codigo_ine": "29029",
@@ -3168,7 +3309,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 457
   },
   {
    "codigo_ine": "29030",
@@ -3274,7 +3420,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 57000,
+   "deuda_viva_eur_hab": 59.49895615866388,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 958
   },
   {
    "codigo_ine": "29031",
@@ -3386,7 +3537,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Pequeño municipio con pérdida sostenida",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1761
   },
   {
    "codigo_ine": "29032",
@@ -3495,7 +3651,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Entre los más alejados de un hospital (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 581000,
+   "deuda_viva_eur_hab": 67.8659035159444,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 8561
   },
   {
    "codigo_ine": "29033",
@@ -3605,7 +3766,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Entre los más alejados de un instituto (10 %)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1801
   },
   {
    "codigo_ine": "29034",
@@ -3715,7 +3881,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Muy envejecido",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 194000,
+   "deuda_viva_eur_hab": 240.39653035935564,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 807
   },
   {
    "codigo_ine": "29035",
@@ -3825,7 +3996,12 @@
     "Pequeño municipio con pérdida sostenida",
     "Entre los más alejados de un hospital (10 %)",
     "Entre los más alejados de un instituto (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1569
   },
   {
    "codigo_ine": "29036",
@@ -3933,7 +4109,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Entre los más alejados de un instituto (10 %)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 801
   },
   {
    "codigo_ine": "29037",
@@ -4042,7 +4223,12 @@
     "Baja densidad",
     "Muy envejecido",
     "Entre los más alejados de un instituto (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 234
   },
   {
    "codigo_ine": "29038",
@@ -4145,7 +4331,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 29333
   },
   {
    "codigo_ine": "29039",
@@ -4253,7 +4444,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 4214
   },
   {
    "codigo_ine": "29040",
@@ -4359,7 +4555,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 511000,
+   "deuda_viva_eur_hab": 182.5,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 2800
   },
   {
    "codigo_ine": "29041",
@@ -4467,7 +4668,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 9009
   },
   {
    "codigo_ine": "29042",
@@ -4570,7 +4776,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 8625000,
+   "deuda_viva_eur_hab": 324.5653646421314,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 26574
   },
   {
    "codigo_ine": "29043",
@@ -4678,7 +4889,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 34000,
+   "deuda_viva_eur_hab": 9.376723662437948,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3626
   },
   {
    "codigo_ine": "29044",
@@ -4785,7 +5001,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Muy envejecido"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1354
   },
   {
    "codigo_ine": "29045",
@@ -4894,7 +5115,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3824
   },
   {
    "codigo_ine": "29046",
@@ -5005,7 +5231,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Pequeño municipio con pérdida sostenida",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 3515000,
+   "deuda_viva_eur_hab": 1153.2152230971128,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3048
   },
   {
    "codigo_ine": "29047",
@@ -5112,7 +5343,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Pequeño municipio con pérdida sostenida"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1341
   },
   {
    "codigo_ine": "29048",
@@ -5219,7 +5455,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Entre los más alejados de un instituto (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1617
   },
   {
    "codigo_ine": "29049",
@@ -5328,7 +5569,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Pequeño municipio con pérdida sostenida"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3647
   },
   {
    "codigo_ine": "29050",
@@ -5435,7 +5681,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Muy envejecido"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 603
   },
   {
    "codigo_ine": "29051",
@@ -5542,7 +5793,12 @@
    "espacio_natural_relevante": true,
    "etiquetas": [
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 416000,
+   "deuda_viva_eur_hab": 5.2247522638499895,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 79621
   },
   {
    "codigo_ine": "29052",
@@ -5649,7 +5905,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 285
   },
   {
    "codigo_ine": "29053",
@@ -5758,7 +6019,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 240000,
+   "deuda_viva_eur_hab": 70.94295004433934,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3383
   },
   {
    "codigo_ine": "29054",
@@ -5861,7 +6127,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 18000,
+   "deuda_viva_eur_hab": 0.21124033282087992,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 85211
   },
   {
    "codigo_ine": "29055",
@@ -5970,7 +6241,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 205000,
+   "deuda_viva_eur_hab": 67.32348111658456,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3045
   },
   {
    "codigo_ine": "29056",
@@ -6079,7 +6355,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 897000,
+   "deuda_viva_eur_hab": 553.7037037037037,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1620
   },
   {
    "codigo_ine": "29057",
@@ -6191,7 +6472,12 @@
     "Pequeño municipio con pérdida sostenida",
     "Muy envejecido",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 217000,
+   "deuda_viva_eur_hab": 616.4772727272727,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 352
   },
   {
    "codigo_ine": "29058",
@@ -6294,7 +6580,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 3662000,
+   "deuda_viva_eur_hab": 1388.1728582259286,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 2638
   },
   {
    "codigo_ine": "29059",
@@ -6402,7 +6693,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3373
   },
   {
    "codigo_ine": "29060",
@@ -6514,7 +6810,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Entre los más alejados de un instituto (10 %)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 733
   },
   {
    "codigo_ine": "29061",
@@ -6624,7 +6925,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 3000,
+   "deuda_viva_eur_hab": 1.757469244288225,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1707
   },
   {
    "codigo_ine": "29062",
@@ -6727,7 +7033,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 940
   },
   {
    "codigo_ine": "29063",
@@ -6836,7 +7147,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 399
   },
   {
    "codigo_ine": "29064",
@@ -6943,7 +7259,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 585
   },
   {
    "codigo_ine": "29065",
@@ -7053,7 +7374,12 @@
     "Muy baja densidad",
     "Entre los más alejados de un instituto (10 %)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 208
   },
   {
    "codigo_ine": "29066",
@@ -7159,7 +7485,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 518
   },
   {
    "codigo_ine": "29067",
@@ -7266,7 +7597,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 197253000,
+   "deuda_viva_eur_hab": 329.2692087476609,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 599063
   },
   {
    "codigo_ine": "29068",
@@ -7369,7 +7705,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 14934000,
+   "deuda_viva_eur_hab": 822.130470685384,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 18165
   },
   {
    "codigo_ine": "29069",
@@ -7474,7 +7815,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 80237000,
+   "deuda_viva_eur_hab": 502.1528794762996,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 159786
   },
   {
    "codigo_ine": "29070",
@@ -7577,7 +7923,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 60000,
+   "deuda_viva_eur_hab": 0.6308882907133243,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 95104
   },
   {
    "codigo_ine": "29071",
@@ -7683,7 +8034,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 74000,
+   "deuda_viva_eur_hab": 60.55646481178396,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1222
   },
   {
    "codigo_ine": "29072",
@@ -7788,7 +8144,12 @@
    "espacio_natural_relevante": false,
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)"
-   ]
+   ],
+   "deuda_viva_euros": 2339000,
+   "deuda_viva_eur_hab": 423.11866859623734,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 5528
   },
   {
    "codigo_ine": "29073",
@@ -7898,7 +8259,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 2984
   },
   {
    "codigo_ine": "29074",
@@ -8009,7 +8375,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Muy envejecido",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 945
   },
   {
    "codigo_ine": "29075",
@@ -8117,7 +8488,12 @@
    "espacio_natural_relevante": true,
    "etiquetas": [
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 1157000,
+   "deuda_viva_eur_hab": 52.27724561720586,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 22132
   },
   {
    "codigo_ine": "29076",
@@ -8224,7 +8600,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 4755
   },
   {
    "codigo_ine": "29077",
@@ -8337,7 +8718,12 @@
     "Baja densidad",
     "Muy baja densidad",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 271
   },
   {
    "codigo_ine": "29079",
@@ -8443,7 +8829,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3367
   },
   {
    "codigo_ine": "29080",
@@ -8546,7 +8937,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 8882000,
+   "deuda_viva_eur_hab": 859.4929359396168,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 10334
   },
   {
    "codigo_ine": "29081",
@@ -8656,7 +9052,12 @@
     "Muy envejecido",
     "Entre los más alejados de un instituto (10 %)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 25000,
+   "deuda_viva_eur_hab": 87.71929824561404,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 285
   },
   {
    "codigo_ine": "29082",
@@ -8759,7 +9160,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 44935000,
+   "deuda_viva_eur_hab": 856.655355168338,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 52454
   },
   {
    "codigo_ine": "29083",
@@ -8866,7 +9272,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Entre los más alejados de un hospital (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 2839
   },
   {
    "codigo_ine": "29084",
@@ -8976,7 +9387,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 4462000,
+   "deuda_viva_eur_hab": 132.51759674497342,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 33671
   },
   {
    "codigo_ine": "29085",
@@ -9085,7 +9501,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 194
   },
   {
    "codigo_ine": "29086",
@@ -9192,7 +9613,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Muy envejecido"
-   ]
+   ],
+   "deuda_viva_euros": 145000,
+   "deuda_viva_eur_hab": 86.72248803827752,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1672
   },
   {
    "codigo_ine": "29087",
@@ -9302,7 +9728,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Muy envejecido",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 607
   },
   {
    "codigo_ine": "29088",
@@ -9409,7 +9840,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Entre los más alejados de un hospital (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 604000,
+   "deuda_viva_eur_hab": 176.7115272088941,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3418
   },
   {
    "codigo_ine": "29089",
@@ -9517,7 +9953,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Pequeño municipio con pérdida sostenida",
     "Entre los más alejados de un hospital (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3708
   },
   {
    "codigo_ine": "29090",
@@ -9627,7 +10068,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 169000,
+   "deuda_viva_eur_hab": 68.47649918962723,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 2468
   },
   {
    "codigo_ine": "29091",
@@ -9730,7 +10176,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 41000,
+   "deuda_viva_eur_hab": 1.8623665682489212,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 22015
   },
   {
    "codigo_ine": "29092",
@@ -9836,7 +10287,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 797
   },
   {
    "codigo_ine": "29093",
@@ -9942,7 +10398,12 @@
    "etiquetas": [
     "Pequeño municipio con pérdida sostenida",
     "Entre los más alejados de un instituto (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 67000,
+   "deuda_viva_eur_hab": 27.470274702747027,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 2439
   },
   {
    "codigo_ine": "29094",
@@ -10045,7 +10506,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 41770000,
+   "deuda_viva_eur_hab": 485.4267385645221,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 86048
   },
   {
    "codigo_ine": "29095",
@@ -10152,7 +10618,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Pequeño municipio con pérdida sostenida"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 4084
   },
   {
    "codigo_ine": "29096",
@@ -10258,7 +10729,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3470
   },
   {
    "codigo_ine": "29097",
@@ -10365,7 +10841,12 @@
    "espacio_natural_relevante": false,
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 5521
   },
   {
    "codigo_ine": "29098",
@@ -10472,7 +10953,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Pequeño municipio con pérdida sostenida"
-   ]
+   ],
+   "deuda_viva_euros": 191000,
+   "deuda_viva_eur_hab": 137.31128684399712,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 1391
   },
   {
    "codigo_ine": "29099",
@@ -10579,7 +11065,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Muy envejecido"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 2044
   },
   {
    "codigo_ine": "29100",
@@ -10689,7 +11180,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Red Natura 2000 ≥ 25 % del término"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 2828
   },
   {
    "codigo_ine": "29901",
@@ -10792,7 +11288,12 @@
    "lejos_hospital_p90": false,
    "lejos_instituto_p90": false,
    "espacio_natural_relevante": false,
-   "etiquetas": []
+   "etiquetas": [],
+   "deuda_viva_euros": 45974000,
+   "deuda_viva_eur_hab": 644.5344810666069,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 71329
   },
   {
    "codigo_ine": "29902",
@@ -10900,7 +11401,12 @@
    "etiquetas": [
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 3296
   },
   {
    "codigo_ine": "29903",
@@ -11011,7 +11517,12 @@
     "Rural según criterios de la Ley 45/2007 (aproximación municipal)",
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Baja densidad"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 585
   },
   {
    "codigo_ine": "29904",
@@ -11122,7 +11633,12 @@
     "Pequeño municipio rural (aproximación, Ley 45/2007)",
     "Entre los más alejados de un hospital (10 %)",
     "Entre los más alejados de un instituto (10 %)"
-   ]
+   ],
+   "deuda_viva_euros": 0,
+   "deuda_viva_eur_hab": 0.0,
+   "anyo_deuda": 2025,
+   "anyo_padron_deuda": 2025,
+   "poblacion_padron_deuda": 457
   }
  ],
  "fuentes": {
@@ -11215,6 +11731,13 @@
     0.0018018018018018012,
     0.001801801801801792
    ]
+  },
+  "finanzas": {
+   "fuente": "Ministerio de Hacienda · Deuda viva de las entidades locales",
+   "url": "https://www.hacienda.gob.es/cdi/sist%20financiacion%20y%20deuda/informacioneells/2025/informe-deuda-viva-2025-total.pdf",
+   "anyo": 2025,
+   "fecha_descarga": "2026-11-29",
+   "licencia": "Según aviso legal"
   }
  },
  "aviso": "Herramienta de apoyo. No sustituye la revisión de las bases oficiales de cada convocatoria."

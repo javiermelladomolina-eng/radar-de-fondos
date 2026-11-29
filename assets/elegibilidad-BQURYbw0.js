@@ -3,6 +3,7 @@ import{p as g}from"./tema-ClLoiGf1.js";import{s as M}from"./simbolo-B9RpmjhV.js"
     <nav class="app-vistas" aria-label="Navegación principal">
       <a href="./radar.html" ${a==="radar"?'aria-current="page"':""}>Radar</a>
       <a href="./diputacion.html" ${a==="diputacion"?'aria-current="page"':""}>Vista Diputación</a>
+      <a href="./gestion.html" ${a==="gestion"?'aria-current="page"':""}>Mis oportunidades</a>
       <a class="rf-enlace-cabecera" href="./metodologia.html">Metodología</a>
       <a class="rf-enlace-cabecera" href="./accesibilidad.html">Accesibilidad</a>
       <a class="rf-enlace-cabecera" href="./aviso-legal.html">Aviso legal</a>

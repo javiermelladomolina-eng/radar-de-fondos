@@ -1,4 +1,4 @@
-import{q as w,c as L,e as O}from"./local-D4p4_Ay_.js";import{i as D,c as M,p as k,f as N,a as B,e as C}from"./datos-PpBQ1M2R.js";import{n as A,f as E}from"./inteligencia-CYpYhb62.js";const P="BORRADOR – no es un documento oficial",b="[completar]";function U(o){const n=a=>a!=null&&a.length?a.join(`
+import{q as w,c as L,e as O}from"./local-Dqkdn4BT.js";import{i as D,c as M,p as k,f as N,a as B,e as C}from"./datos-PpBQ1M2R.js";import{n as A,f as E}from"./inteligencia-DFuiYlBP.js";const P="BORRADOR – no es un documento oficial",b="[completar]";function U(o){const n=a=>a!=null&&a.length?a.join(`
 `):b;return[P,"Memoria municipal",`Municipio
 ${o.municipio||b}`,`Convocatoria
 ${o.convocatoria||b}
